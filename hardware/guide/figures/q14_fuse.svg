@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="800" fill="#fff"/>
+<text x="500" y="52" text-anchor="middle" font-size="33" font-weight="bold" fill="#222">퓨즈 바꾸기 (3A) — 원인을 고친 뒤에</text>
+
+<g fill="#fff" stroke="#222" stroke-width="3">
+<rect x="30" y="80" width="455" height="260" rx="18"/>
+<rect x="515" y="80" width="455" height="260" rx="18"/>
+<rect x="30" y="360" width="455" height="260" rx="18"/>
+<rect x="515" y="360" width="455" height="260" rx="18"/>
+</g>
+<g fill="#e8590c">
+<circle cx="70" cy="122" r="25"/>
+<circle cx="555" cy="122" r="25"/>
+<circle cx="70" cy="402" r="25"/>
+<circle cx="555" cy="402" r="25"/>
+</g>
+<g fill="#fff" font-size="29" font-weight="bold" text-anchor="middle">
+<text x="70" y="132">1</text>
+<text x="555" y="132">2</text>
+<text x="70" y="412">3</text>
+<text x="555" y="412">4</text>
+</g>
+<g font-size="27" font-weight="bold" fill="#222">
+<text x="106" y="132">어댑터 뽑기</text>
+<text x="591" y="132">상판 C 열기</text>
+<text x="106" y="412">퓨즈홀더 돌려 열기</text>
+<text x="591" y="412">3A 퓨즈로 바꾸기</text>
+</g>
+
+<!-- 1 어댑터 -->
+<rect x="110" y="175" width="80" height="80" rx="10" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="135" cy="215" r="7" fill="#222"/>
+<circle cx="165" cy="215" r="7" fill="#222"/>
+<rect x="240" y="160" width="66" height="76" rx="10" fill="#222"/>
+<rect x="254" y="236" width="10" height="20" fill="#9aa5b1"/>
+<rect x="282" y="236" width="10" height="20" fill="#9aa5b1"/>
+<text x="215" y="172" text-anchor="middle" font-size="30" font-weight="bold" fill="#d62828">✗</text>
+<text x="60" y="292" font-size="25" fill="#222">SW1 끄고 어댑터를 콘센트에서 뽑기</text>
+<text x="60" y="324" font-size="24" fill="#52606d">(스위치만 끄면 안쪽에 아직 전기)</text>
+
+<!-- 2 상판 C -->
+<rect x="600" y="210" width="260" height="70" fill="#e2e8f0" stroke="#222" stroke-width="3"/>
+<rect x="615" y="160" width="260" height="14" fill="#cbd2d9" stroke="#222" stroke-width="3" transform="rotate(-8 615 174)"/>
+<g fill="#222">
+<circle cx="630" cy="200" r="5"/>
+<circle cx="830" cy="200" r="5"/>
+</g>
+<line x1="900" y1="250" x2="900" y2="170" stroke="#e8590c" stroke-width="5" marker-end="url(#ao)"/>
+<text x="545" y="315" font-size="25" fill="#222">위에서 볼트 4개를 풀고 들어 올림</text>
+
+<!-- 3 퓨즈홀더 -->
+<line x1="60" y1="500" x2="150" y2="500" stroke="#d62828" stroke-width="6"/>
+<rect x="150" y="480" width="90" height="40" rx="14" fill="#222"/>
+<rect x="250" y="480" width="90" height="40" rx="14" fill="#222"/>
+<line x1="340" y1="500" x2="440" y2="500" stroke="#d62828" stroke-width="6"/>
+<path d="M190,455 A50,22 0 0 1 290,455" fill="none" stroke="#e8590c" stroke-width="5" marker-end="url(#ao)"/>
+<text x="60" y="568" font-size="24" fill="#222">뒤판 G 안쪽, 케이블타이로 묶인 것</text>
+<text x="60" y="600" font-size="24" fill="#52606d">(상판을 열면 손이 닿는 곳)</text>
+
+<!-- 4 유리관 퓨즈 -->
+<rect x="610" y="470" width="260" height="50" rx="6" fill="#f0f9ff" stroke="#475569" stroke-width="3"/>
+<rect x="610" y="468" width="48" height="54" rx="4" fill="#9aa5b1" stroke="#222" stroke-width="3"/>
+<rect x="822" y="468" width="48" height="54" rx="4" fill="#9aa5b1" stroke="#222" stroke-width="3"/>
+<line x1="658" y1="495" x2="822" y2="495" stroke="#475569" stroke-width="3"/>
+<text x="740" y="458" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">3A · 5×20 mm 유리관</text>
+<text x="545" y="568" font-size="24" fill="#222">예비 퓨즈(P15)를 넣고 홀더를 닫음</text>
+<text x="545" y="600" font-size="24" fill="#222">→ 상판 C를 덮고 볼트 4개</text>
+
+<!-- 경고 -->
+<rect x="30" y="640" width="940" height="145" rx="18" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<text x="55" y="684" font-size="26" font-weight="bold" fill="#d62828">⚠ 더 큰 퓨즈 · 철사 · 은박지로 바꾸지 않기 (화재 위험)</text>
+<text x="55" y="724" font-size="24" fill="#222">끊어진 원인(다이오드 방향 · 선이 닿음)을 먼저 찾아 고칩니다</text>
+<text x="55" y="760" font-size="24" fill="#222">퓨즈가 멀쩡해도 배선이 맞다는 뜻은 아닙니다 (어댑터가 먼저 끊음)</text>
+</svg>

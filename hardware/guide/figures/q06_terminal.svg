@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1330" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1330" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">블루투스 확인 — Serial Bluetooth Terminal</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">휴대폰 블루투스 켜기 · 블루투스 설정 화면에서 '페어링'하지 않기</text>
+<rect x="40" y="120" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="80" cy="164" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="80" y="174.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="120" y="174" font-size="28" fill="#102a43" font-weight="bold">왼쪽 메뉴 → Devices</text>
+<rect x="115" y="232" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="235" y="246" width="60" height="8" rx="4" fill="#555"/>
+<rect x="129" y="268" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="510" y="120" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="164" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="550" y="174.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="590" y="174" font-size="28" fill="#102a43" font-weight="bold"><tspan x="590" dy="0">BLUETOOTH LE 탭</tspan><tspan x="590" dy="36">→ SCAN</tspan></text>
+<rect x="585" y="232" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="705" y="246" width="60" height="8" rx="4" fill="#555"/>
+<rect x="599" y="268" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="40" y="650" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="80" cy="694" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="80" y="704.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="120" y="704" font-size="28" fill="#102a43" font-weight="bold"><tspan x="120" dy="0">SmartBartender-XXXX</tspan><tspan x="120" dy="36">누르기</tspan></text>
+<rect x="115" y="762" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="235" y="776" width="60" height="8" rx="4" fill="#555"/>
+<rect x="129" y="798" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="510" y="650" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="694" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="550" y="704.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="590" y="704" font-size="28" fill="#102a43" font-weight="bold"><tspan x="590" dy="0">hello 보내기</tspan><tspan x="590" dy="36">→ info 받기</tspan></text>
+<rect x="585" y="762" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="705" y="776" width="60" height="8" rx="4" fill="#555"/>
+<rect x="599" y="798" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="129" y="268" width="272" height="52" fill="#334e68"/>
+<line x1="145" y1="284" x2="171" y2="284" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<line x1="145" y1="294" x2="171" y2="294" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<line x1="145" y1="304" x2="171" y2="304" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<text x="187" y="303" font-size="24" fill="#fff" font-weight="bold">Terminal</text>
+<rect x="339" y="320" width="62" height="272" fill="#9aa5b1" opacity="0.55"/>
+<rect x="129" y="320" width="210" height="272" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="149" y="370" font-size="24" fill="#102a43">Terminal</text>
+<rect x="133" y="396" width="202" height="46" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="149" y="428" font-size="26" fill="#e8590c" font-weight="bold">Devices</text>
+<text x="149" y="486" font-size="24" fill="#102a43">Settings</text>
+<rect x="599" y="268" width="272" height="52" fill="#334e68"/>
+<text x="615" y="303" font-size="24" fill="#fff" font-weight="bold">Devices</text>
+<text x="857" y="303" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">SCAN</text>
+<rect x="783" y="276" width="80" height="38" rx="6" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="599" y="320" width="272" height="54" fill="#eef1f4"/>
+<text x="735" y="356" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">BLUETOOTH LE</text>
+<rect x="649" y="366" width="172" height="6" fill="#e8590c"/>
+<text x="735" y="438" font-size="24" fill="#3e4c59" text-anchor="middle">검색 중 …</text>
+<rect x="129" y="798" width="272" height="52" fill="#334e68"/>
+<text x="145" y="833" font-size="24" fill="#fff" font-weight="bold">Devices</text>
+<rect x="137" y="866" width="256" height="92" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="149" y="902" font-size="24" fill="#102a43" font-weight="bold">SmartBartender-</text>
+<text x="149" y="938" font-size="24" fill="#102a43" font-weight="bold">XXXX</text>
+<rect x="137" y="970" width="256" height="60" rx="8" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="149" y="1008" font-size="24" fill="#9aa5b1">(다른 기기)</text>
+<text x="265" y="1080" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">XXXX 4글자를</text>
+<text x="265" y="1112" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">적어 둡니다</text>
+<text x="611" y="834" font-size="24" fill="#15803d" font-family="Consolas, 'D2Coding', monospace">{"ev":"info",</text>
+<text x="611" y="866" font-size="24" fill="#15803d" font-family="Consolas, 'D2Coding', monospace">"fw":"2.1.2",</text>
+<text x="611" y="898" font-size="24" fill="#15803d" font-family="Consolas, 'D2Coding', monospace">"calSet":</text>
+<text x="611" y="930" font-size="24" fill="#15803d" font-family="Consolas, 'D2Coding', monospace">[0,0,0,0],...}</text>
+<text x="735" y="994" font-size="24" fill="#3e4c59" text-anchor="middle">↑ 받은 줄</text>
+<rect x="605" y="1060" width="214" height="50" rx="6" fill="#fff" stroke="#6b7785" stroke-width="3"/>
+<text x="611" y="1093" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">{"cmd":"hello"}</text>
+<polygon points="827,1068 861,1085 827,1102" fill="#e8590c"/>
+<rect x="40" y="1186" width="920" height="130" rx="14" fill="#fff8db" stroke="#e0a800" stroke-width="3"/>
+<text x="64" y="1226" font-size="26" fill="#102a43" font-weight="bold">hello 보내기 전에: Settings → Send → Newline = LF</text>
+<text x="64" y="1264" font-size="24" fill="#102a43">이름이 안 보이면: 빨간 전원 LED · 2m 이내 · 다른 폰 연결 끊기</text>
+<text x="64" y="1296" font-size="24" fill="#d62828" font-weight="bold">그래도 없으면 펌웨어가 없을 수 있음 → 부록 2</text>
+</svg>

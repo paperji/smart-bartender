@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1245" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs><marker id="dimO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1245" fill="#fff"/>
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">체크밸브 잇기 — 겹침 이음 (4세트 모두)</text>
+<rect x="15" y="80" width="970" height="280" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="122" r="24" fill="#e8590c"/>
+<text x="55" y="132" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="92" y="132" font-size="28" font-weight="bold" fill="#222">슬리브 3cm 를 입구 바브에 1cm</text>
+<text x="92" y="170" font-size="24" fill="#6b7280">입구 바브 = 화살표가 시작하는 쪽</text>
+<text x="40" y="344" font-size="24" fill="#6b7280">← 펌프 쪽</text>
+<text x="960" y="344" font-size="24" fill="#6b7280" text-anchor="end">노즐 쪽 →</text>
+<polygon points="410,253 430,251 430,251 450,249 450,249 470,247 470,247 470,277 470,277 450,275 450,275 430,273 430,273 410,271" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="645,253 625,251 625,251 605,249 605,249 585,247 585,247 585,277 585,277 605,275 605,275 625,273 625,273 645,271" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="470" y="232" width="115" height="60" rx="12" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="486" y1="262" x2="552" y2="262" stroke="#e8590c" stroke-width="6"/>
+<polygon points="548,250 572,262 548,274" fill="#e8590c"/>
+<rect x="290" y="244" width="180" height="36" fill="#bfdbfe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="283" y="237" width="194" height="50" rx="8" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="345" y="271" font-size="24" font-weight="bold" fill="#1e3a8a" text-anchor="middle">슬리브</text>
+<line x1="410" y1="210" x2="410" y2="230" stroke="#e8590c" stroke-width="3"/>
+<line x1="470" y1="210" x2="470" y2="230" stroke="#e8590c" stroke-width="3"/>
+<line x1="413" y1="220" x2="467" y2="220" stroke="#e8590c" stroke-width="3" marker-start="url(#dimO)" marker-end="url(#dimO)"/>
+<text x="440" y="208" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">1cm</text>
+<line x1="290" y1="296" x2="290" y2="316" stroke="#e8590c" stroke-width="3"/>
+<line x1="470" y1="296" x2="470" y2="316" stroke="#e8590c" stroke-width="3"/>
+<line x1="293" y1="306" x2="467" y2="306" stroke="#e8590c" stroke-width="3" marker-start="url(#dimO)" marker-end="url(#dimO)"/>
+<text x="380" y="342" font-size="26" font-weight="bold" fill="#222" text-anchor="middle">3cm</text>
+<text x="528" y="220" font-size="24" fill="#222" text-anchor="middle">체크밸브</text>
+<rect x="15" y="370" width="970" height="280" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="412" r="24" fill="#e8590c"/>
+<text x="55" y="422" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="92" y="422" font-size="28" font-weight="bold" fill="#222">긴 튜브를 슬리브 위로 1.5cm 이상 겹침</text>
+<text x="92" y="460" font-size="24" fill="#6b7280">긴 튜브 끝은 먼저 뜨거운 물에 10초</text>
+<text x="40" y="634" font-size="24" fill="#6b7280">← 펌프 쪽</text>
+<text x="960" y="634" font-size="24" fill="#6b7280" text-anchor="end">노즐 쪽 →</text>
+<polygon points="410,543 430,541 430,541 450,539 450,539 470,537 470,537 470,567 470,567 450,565 450,565 430,563 430,563 410,561" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="645,543 625,541 625,541 605,539 605,539 585,537 585,537 585,567 585,567 605,565 605,565 625,563 625,563 645,561" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="470" y="522" width="115" height="60" rx="12" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="486" y1="552" x2="552" y2="552" stroke="#e8590c" stroke-width="6"/>
+<polygon points="548,540 572,552 548,564" fill="#e8590c"/>
+<rect x="290" y="534" width="180" height="36" fill="#bfdbfe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="30" y="531" width="350" height="42" fill="#93c5fd" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="23" y="524" width="364" height="56" rx="8" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="150" y="561" font-size="24" font-weight="bold" fill="#1e3a8a" text-anchor="middle">긴 튜브</text>
+<line x1="290" y1="502" x2="290" y2="522" stroke="#e8590c" stroke-width="3"/>
+<line x1="380" y1="502" x2="380" y2="522" stroke="#e8590c" stroke-width="3"/>
+<line x1="293" y1="512" x2="377" y2="512" stroke="#e8590c" stroke-width="3" marker-start="url(#dimO)" marker-end="url(#dimO)"/>
+<text x="335" y="500" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">1.5cm 이상</text>
+<rect x="15" y="660" width="970" height="280" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="702" r="24" fill="#e8590c"/>
+<text x="55" y="712" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="92" y="712" font-size="28" font-weight="bold" fill="#222">케이블타이 2개로 조이기</text>
+<text x="92" y="750" font-size="24" fill="#6b7280">꽉 조인 뒤 꼬리는 니퍼로 자름</text>
+<text x="40" y="924" font-size="24" fill="#6b7280">← 펌프 쪽</text>
+<text x="960" y="924" font-size="24" fill="#6b7280" text-anchor="end">노즐 쪽 →</text>
+<polygon points="410,833 430,831 430,831 450,829 450,829 470,827 470,827 470,857 470,857 450,855 450,855 430,853 430,853 410,851" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="645,833 625,831 625,831 605,829 605,829 585,827 585,827 585,857 585,857 605,855 605,855 625,853 625,853 645,851" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="470" y="812" width="115" height="60" rx="12" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="486" y1="842" x2="552" y2="842" stroke="#e8590c" stroke-width="6"/>
+<polygon points="548,830 572,842 548,854" fill="#e8590c"/>
+<rect x="290" y="824" width="180" height="36" fill="#bfdbfe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="30" y="821" width="350" height="42" fill="#93c5fd" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="329" y="814" width="12" height="56" rx="2" fill="#222"/>
+<rect x="326" y="802" width="18" height="14" rx="2" fill="#222"/>
+<rect x="434" y="818" width="12" height="48" rx="2" fill="#222"/>
+<rect x="431" y="806" width="18" height="14" rx="2" fill="#222"/>
+<rect x="318" y="796" width="34" height="80" rx="6" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="423" y="800" width="34" height="72" rx="6" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="335" y="786" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">겹친 곳</text>
+<text x="440" y="906" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">바브 위</text>
+<rect x="15" y="950" width="970" height="280" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="992" r="24" fill="#e8590c"/>
+<text x="55" y="1002" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="92" y="1002" font-size="28" font-weight="bold" fill="#222">출구 튜브 15cm 를 출구 바브에 + 타이</text>
+<text x="92" y="1040" font-size="24" fill="#d62828">끝나면 화살표가 노즐 쪽인지 다시 확인</text>
+<text x="40" y="1214" font-size="24" fill="#6b7280">← 펌프 쪽</text>
+<text x="960" y="1214" font-size="24" fill="#6b7280" text-anchor="end">노즐 쪽 →</text>
+<polygon points="410,1123 430,1121 430,1121 450,1119 450,1119 470,1117 470,1117 470,1147 470,1147 450,1145 450,1145 430,1143 430,1143 410,1141" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="645,1123 625,1121 625,1121 605,1119 605,1119 585,1117 585,1117 585,1147 585,1147 605,1145 605,1145 625,1143 625,1143 645,1141" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="470" y="1102" width="115" height="60" rx="12" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="486" y1="1132" x2="552" y2="1132" stroke="#e8590c" stroke-width="6"/>
+<polygon points="548,1120 572,1132 548,1144" fill="#e8590c"/>
+<rect x="290" y="1114" width="180" height="36" fill="#bfdbfe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="30" y="1111" width="350" height="42" fill="#93c5fd" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="585" y="1114" width="375" height="36" fill="#bfdbfe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="329" y="1104" width="12" height="56" rx="2" fill="#222"/>
+<rect x="326" y="1092" width="18" height="14" rx="2" fill="#222"/>
+<rect x="434" y="1108" width="12" height="48" rx="2" fill="#222"/>
+<rect x="431" y="1096" width="18" height="14" rx="2" fill="#222"/>
+<rect x="609" y="1108" width="12" height="48" rx="2" fill="#222"/>
+<rect x="606" y="1096" width="18" height="14" rx="2" fill="#222"/>
+<rect x="579" y="1107" width="387" height="50" rx="8" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="800" y="1141" font-size="24" font-weight="bold" fill="#1e3a8a" text-anchor="middle">출구 튜브 15cm</text>
+<text x="615" y="1196" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">출구 바브 위</text>
+</svg>

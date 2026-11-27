@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1370" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1370" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">멀티미터 M300 — 준비 3가지와 다이얼 4자리</text>
+<text x="500" y="90" font-size="24" fill="#3e4c59" text-anchor="middle">다이얼 · 구멍 모양은 예시입니다. 받은 멀티미터에 인쇄된 기호를 찾습니다.</text>
+<rect x="40" y="120" width="300" height="590" rx="30" fill="#f5c400" stroke="#8a6d00" stroke-width="4"/>
+<rect x="70" y="150" width="240" height="90" rx="8" fill="#c9d8c5" stroke="#52606d" stroke-width="3"/>
+<text x="190" y="212" font-size="52" font-weight="bold" fill="#1f2933" text-anchor="middle">OL</text>
+<circle cx="190" cy="400" r="92" fill="#2d3748" stroke="#111" stroke-width="3"/>
+<circle cx="190" cy="400" r="50.6" fill="#3e4c59"/>
+<line x1="190" y1="400" x2="190" y2="319.04" stroke="#fff" stroke-width="9.2" stroke-linecap="round"/>
+<circle cx="190" cy="400" r="11.04" fill="#fff"/>
+<text x="190" y="285" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">OFF</text>
+<text x="94.2336" y="332.141" font-size="26" font-weight="bold" fill="#d62828" text-anchor="middle">V⎓ 20</text>
+<text x="291.766" y="332.141" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="middle">Ω 2k</text>
+<text x="299.766" y="485.859" font-size="26" font-weight="bold" fill="#15803d" text-anchor="middle">•)))</text>
+<text x="235.831" y="534.919" font-size="26" font-weight="bold" fill="#7e22ce" text-anchor="middle">▶| ?</text>
+<text x="80.2336" y="485.859" font-size="26" font-weight="bold" fill="#9aa5b1" text-anchor="middle">A</text>
+<circle cx="95" cy="630" r="22" fill="#111" stroke="#9aa5b1" stroke-width="6"/>
+<text x="95" y="590" font-size="24" font-weight="bold" fill="#52606d" text-anchor="middle">A·mA</text>
+<circle cx="190" cy="630" r="22" fill="#111" stroke="#222" stroke-width="6"/>
+<text x="190" y="590" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">COM</text>
+<circle cx="285" cy="630" r="22" fill="#111" stroke="#d62828" stroke-width="6"/>
+<text x="285" y="590" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">VΩ</text>
+<line x1="77" y1="612" x2="113" y2="648" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="113" y1="612" x2="77" y2="648" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<path d="M 190 652 C 190 740, 150 760, 150 790" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140" y="785" width="20" height="46" rx="4" fill="#222"/>
+<polygon points="144,831 156,831 150,856" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 285 652 C 285 740, 320 760, 320 790" fill="none" stroke="#d62828" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310" y="785" width="20" height="46" rx="4" fill="#d62828"/>
+<polygon points="314,831 326,831 320,856" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<text x="150" y="884" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">검정</text>
+<text x="320" y="884" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">빨강</text>
+<text x="380" y="150" font-size="30" font-weight="bold" fill="#1f2933">준비 (3단계 전에 한 번)</text>
+<circle cx="402" cy="208" r="22" fill="#e8590c"/>
+<text x="402" y="218.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="436" y="217" font-size="24" fill="#1f2933"><tspan x="436" dy="0">뒷면을 열고 23A 전지(P72)를 넣음</tspan><tspan x="436" dy="34">(들어 있지 않음 · 칸의 +/− 방향대로)</tspan></text>
+<rect x="436" y="268" width="130" height="40" rx="12" fill="#e4e7eb" stroke="#52606d" stroke-width="2.5"/>
+<rect x="556" y="278" width="12" height="20" rx="2" fill="#52606d"/>
+<text x="500" y="297" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">23A 12V</text>
+<circle cx="402" cy="360" r="22" fill="#e8590c"/>
+<text x="402" y="370.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="436" y="369" font-size="24" fill="#1f2933"><tspan x="436" dy="0">검정 리드 → COM, 빨강 리드 → VΩ</tspan><tspan x="436" dy="34">A · mA 구멍은 쓰지 않음</tspan></text>
+<circle cx="402" cy="470" r="22" fill="#e8590c"/>
+<text x="402" y="480.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="436" y="479" font-size="24" fill="#1f2933"><tspan x="436" dy="0">다이얼에 ▶| (다이오드) 자리가 있는지 봄</tspan><tspan x="436" dy="34">없으면 다이오드 방향은 저항 2k로 봄</tspan></text>
+<rect x="380" y="560" width="600" height="104" rx="12" fill="#fdecec" stroke="#d62828" stroke-width="3"/>
+<text x="400" y="600" font-size="24" fill="#1f2933"><tspan x="400" dy="0">⚠ 빨강을 A 구멍에 꽂은 채 전압을 재면</tspan><tspan x="400" dy="36">    멀티미터 속 퓨즈가 끊어집니다. 항상 VΩ.</tspan></text>
+<rect x="380" y="690" width="600" height="104" rx="12" fill="#f8fafc" stroke="#cbd2d9" stroke-width="2"/>
+<text x="400" y="730" font-size="24" fill="#1f2933"><tspan x="400" dy="0">OL = 화면에 숫자 대신 나오는 글자</tspan><tspan x="400" dy="36">     (끊겼거나 값이 아주 큼)</tspan></text>
+<rect x="20" y="920" width="470" height="205" rx="16" fill="#e6f6ec" stroke="#15803d" stroke-width="3"/>
+<text x="44" y="964" font-size="28" font-weight="bold" fill="#15803d">가. 도통  •)))</text>
+<circle cx="108" cy="1050" r="52" fill="#2d3748" stroke="#111" stroke-width="3"/>
+<circle cx="108" cy="1050" r="28.6" fill="#3e4c59"/>
+<line x1="108" y1="1050" x2="145.484" y2="1076.25" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="108" cy="1050" r="6.24" fill="#fff"/>
+<circle cx="160.426" cy="1086.71" r="9" fill="#15803d"/>
+<text x="190" y="1008" font-size="24" fill="#1f2933"><tspan x="190" dy="0">이어졌나? — 전원 없이</tspan><tspan x="190" dy="34">삐 = 이어짐</tspan><tspan x="190" dy="34">조용 = 끊김</tspan><tspan x="190" dy="34">쓰는 곳: 5 · 6 · 8 · 9단계</tspan></text>
+<rect x="510" y="920" width="470" height="205" rx="16" fill="#fdecec" stroke="#d62828" stroke-width="3"/>
+<text x="534" y="964" font-size="28" font-weight="bold" fill="#d62828">나. DC 전압  V⎓ 20V</text>
+<circle cx="598" cy="1050" r="52" fill="#2d3748" stroke="#111" stroke-width="3"/>
+<circle cx="598" cy="1050" r="28.6" fill="#3e4c59"/>
+<line x1="598" y1="1050" x2="560.516" y2="1023.75" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="598" cy="1050" r="6.24" fill="#fff"/>
+<circle cx="545.574" cy="1013.29" r="9" fill="#d62828"/>
+<text x="680" y="1008" font-size="24" fill="#1f2933"><tspan x="680" dy="0">전원을 켠 채 전압 재기</tspan><tspan x="680" dy="34">5V 줄: 4.9~5.25V</tspan><tspan x="680" dy="34">3V3 줄: 3.2~3.4V</tspan><tspan x="680" dy="34">쓰는 곳: 4 · 6 · 9단계</tspan></text>
+<rect x="20" y="1140" width="470" height="205" rx="16" fill="#e8efff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="44" y="1184" font-size="28" font-weight="bold" fill="#1d4ed8">다. 저항  Ω 2k</text>
+<circle cx="108" cy="1270" r="52" fill="#2d3748" stroke="#111" stroke-width="3"/>
+<circle cx="108" cy="1270" r="28.6" fill="#3e4c59"/>
+<line x1="108" y1="1270" x2="145.484" y2="1243.75" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="108" cy="1270" r="6.24" fill="#fff"/>
+<circle cx="160.426" cy="1233.29" r="9" fill="#1d4ed8"/>
+<text x="190" y="1228" font-size="24" fill="#1f2933"><tspan x="190" dy="0">단락 검사 — 전원 없이</tspan><tspan x="190" dy="34">커지다 OL = 정상</tspan><tspan x="190" dy="34">0Ω 근처 그대로 = 단락!</tspan><tspan x="190" dy="34">쓰는 곳: 4 · 6 · 9단계</tspan></text>
+<rect x="510" y="1140" width="470" height="205" rx="16" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="534" y="1184" font-size="28" font-weight="bold" fill="#7e22ce">라. 다이오드  ▶|</text>
+<circle cx="598" cy="1270" r="52" fill="#2d3748" stroke="#111" stroke-width="3"/>
+<circle cx="598" cy="1270" r="28.6" fill="#3e4c59"/>
+<line x1="598" y1="1270" x2="613.651" y2="1313" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="598" cy="1270" r="6.24" fill="#fff"/>
+<circle cx="619.889" cy="1330.14" r="9" fill="#7e22ce"/>
+<text x="680" y="1228" font-size="24" fill="#1f2933"><tspan x="680" dy="0">다이오드 방향 보기</tspan><tspan x="680" dy="34">0.5~0.7 / 반대는 OL</tspan><tspan x="680" dy="34">자리가 없으면 저항 2k</tspan><tspan x="680" dy="34">쓰는 곳: 3단계</tspan></text>
+</svg>

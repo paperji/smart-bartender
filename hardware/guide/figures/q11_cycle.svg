@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="26" markerHeight="26" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="640" fill="#fff"/>
+<text x="500" y="56" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">11단계: 물로 만들어 보고 → 씻고 → 보관</text>
+
+<g fill="#fff" stroke="#222" stroke-width="3">
+<rect x="30" y="90" width="280" height="390" rx="18"/>
+<rect x="360" y="90" width="280" height="390" rx="18"/>
+<rect x="690" y="90" width="280" height="390" rx="18"/>
+</g>
+<g stroke="#e8590c" stroke-width="7">
+<line x1="314" y1="285" x2="356" y2="285" marker-end="url(#ao)"/>
+<line x1="644" y1="285" x2="686" y2="285" marker-end="url(#ao)"/>
+</g>
+<g fill="#e8590c">
+<circle cx="70" cy="132" r="25"/>
+<circle cx="400" cy="132" r="25"/>
+<circle cx="730" cy="132" r="25"/>
+</g>
+<g fill="#fff" font-size="29" font-weight="bold" text-anchor="middle">
+<text x="70" y="142">1</text>
+<text x="400" y="142">2</text>
+<text x="730" y="142">3</text>
+</g>
+<g font-size="28" font-weight="bold" fill="#222">
+<text x="106" y="142">첫 잔 (물로)</text>
+<text x="436" y="142">세척 (매번)</text>
+<text x="766" y="142">보관</text>
+</g>
+
+<!-- 1 첫 잔 -->
+<rect x="115" y="175" width="110" height="28" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="150" y1="203" x2="150" y2="300" stroke="#1d4ed8" stroke-width="7"/>
+<path d="M110,255 L210,255 L200,370 L120,370 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M115,300 L205,300 L200,368 L120,368 Z" fill="#bfdbfe"/>
+<rect x="90" y="370" width="160" height="10" rx="4" fill="#9aa5b1"/>
+<g font-size="25" fill="#222" text-anchor="middle">
+<text x="170" y="425">앱으로 추천 → 제조</text>
+<text x="170" y="460">비상 정지도 확인</text>
+</g>
+
+<!-- 2 세척 -->
+<rect x="445" y="175" width="110" height="28" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="480" y1="203" x2="480" y2="320" stroke="#1d4ed8" stroke-width="7"/>
+<path d="M405,310 L595,310 C595,360 560,378 500,378 C440,378 405,360 405,310 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M412,322 L588,322 C584,358 552,372 500,372 C448,372 416,358 412,322 Z" fill="#dbeafe"/>
+<text x="496" y="296" font-size="24" fill="#52606d">큰 그릇</text>
+<g font-size="25" fill="#222" text-anchor="middle">
+<text x="500" y="425">미지근한 물로 세척</text>
+<text x="500" y="460">+ 튜브 물 빼기</text>
+</g>
+
+<!-- 3 보관 -->
+<rect x="740" y="210" width="110" height="150" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="752" y="180" width="110" height="20" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3" transform="rotate(-14 752 200)"/>
+<rect x="878" y="250" width="56" height="64" rx="8" fill="#222"/>
+<rect x="890" y="236" width="8" height="16" fill="#9aa5b1"/>
+<rect x="914" y="236" width="8" height="16" fill="#9aa5b1"/>
+<rect x="872" y="330" width="68" height="48" rx="8" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="894" cy="354" r="5" fill="#222"/>
+<circle cx="918" cy="354" r="5" fill="#222"/>
+<text x="906" y="232" text-anchor="middle" font-size="24" font-weight="bold" fill="#d62828">✗</text>
+<g font-size="25" fill="#222" text-anchor="middle">
+<text x="830" y="425">용기 비워 말리기</text>
+<text x="830" y="460">어댑터 뽑기</text>
+</g>
+
+<!-- 경고 -->
+<rect x="30" y="505" width="940" height="115" rx="16" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<text x="500" y="550" text-anchor="middle" font-size="29" font-weight="bold" fill="#d62828">⚠ 기기에서 나온 물은 아무도 마시지 않습니다</text>
+<text x="500" y="595" text-anchor="middle" font-size="25" fill="#222">펌프·튜브·체크밸브가 식품용이 아님 → 물·색 물로만, 받은 물은 버림</text>
+</svg>

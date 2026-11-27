@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 940" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="940" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">2심 전선 가르기 · 듀폰선 끝 처리</text>
+<rect x="20" y="80" width="470" height="840" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="44" y="126" font-size="28" font-weight="bold" fill="#1f2933">가. 2심 전선 가르기 (AWG20)</text>
+<circle cx="60" cy="190" r="22" fill="#e8590c"/>
+<text x="60" y="200.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="94" y="199" font-size="24" fill="#1f2933"><tspan x="94" dy="0">두 선 사이 홈에 커터칼</tspan><tspan x="94" dy="32">끝을 살짝 댑니다.</tspan></text>
+<rect x="60" y="301" width="400" height="24" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="60" y="325" width="400" height="24" rx="5" fill="#222" stroke="#000" stroke-width="2"/>
+<g transform="rotate(-30 130 325)">
+<rect x="123" y="243" width="16" height="46" rx="3" fill="#f5c400" stroke="#8a6d00" stroke-width="2.5"/>
+<polygon points="123,288 139,288 131,323" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<circle cx="60" cy="400" r="22" fill="#e8590c"/>
+<text x="60" y="410.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="94" y="409" font-size="24" fill="#1f2933"><tspan x="94" dy="0">홈을 따라 2~3cm 긋습니다.</tspan></text>
+<rect x="60" y="466" width="400" height="24" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="60" y="490" width="400" height="24" rx="5" fill="#222" stroke="#000" stroke-width="2"/>
+<line x1="60" y1="490" x2="250" y2="490" stroke="#e8590c" stroke-width="4" stroke-linecap="butt" stroke-dasharray="9 6"/>
+<line x1="60" y1="446" x2="250" y2="446" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="155" y="436" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">2~3cm</text>
+<circle cx="60" cy="580" r="22" fill="#e8590c"/>
+<text x="60" y="590.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="94" y="589" font-size="24" fill="#1f2933"><tspan x="94" dy="0">손으로 벌려 떼어 냅니다.</tspan></text>
+<rect x="250" y="666" width="210" height="24" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="250" y="690" width="210" height="24" rx="5" fill="#222" stroke="#000" stroke-width="2"/>
+<path d="M 252 678 C 190 678, 140 620, 70 620" fill="none" stroke="#d62828" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 252 702 C 190 702, 140 760, 70 760" fill="none" stroke="#222" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120" y1="676" x2="120" y2="640" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<line x1="120" y1="704" x2="120" y2="740" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="44" y="830" font-size="24" fill="#1f2933"><tspan x="44" dy="0">남은 다른 색은 같은 색이 필요한</tspan><tspan x="44" dy="32">선(⑤ 검정 등)에 씁니다.</tspan></text>
+<rect x="510" y="80" width="470" height="840" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="534" y="126" font-size="28" font-weight="bold" fill="#1f2933">나. 듀폰(점퍼)선 끝 처리</text>
+<circle cx="550" cy="190" r="22" fill="#e8590c"/>
+<text x="550" y="200.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="584" y="199" font-size="24" fill="#1f2933"><tspan x="584" dy="0">한쪽 소켓은 그대로 —</tspan><tspan x="584" dy="32">릴레이 · 부저 핀에 꽂습니다.</tspan></text>
+<rect x="550" y="264" width="16" height="16" fill="#e0a800" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="550" y="286" width="16" height="16" fill="#e0a800" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="550" y="308" width="16" height="16" fill="#e0a800" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="540" y="256" width="36" height="76" rx="4" fill="none" stroke="#52606d" stroke-width="2"/>
+<rect x="576" y="283" width="46" height="22" rx="3" fill="#222"/>
+<rect x="580" y="290" width="8" height="8" fill="#555"/>
+<rect x="622" y="288" width="328" height="12" rx="5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<text x="670" y="338" font-size="24" fill="#3e4c59">← 소켓을 핀에 꽂음</text>
+<circle cx="550" cy="405" r="22" fill="#e8590c"/>
+<text x="550" y="415.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="584" y="414" font-size="24" fill="#1f2933"><tspan x="584" dy="0">다른 쪽 소켓은 니퍼로</tspan><tspan x="584" dy="32">잘라 냅니다.</tspan></text>
+<rect x="550" y="491" width="320" height="12" rx="5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="878" y="486" width="46" height="22" rx="3" fill="#222"/>
+<rect x="882" y="493" width="8" height="8" fill="#555"/>
+<line x1="872" y1="457" x2="872" y2="537" stroke="#d62828" stroke-width="4" stroke-linecap="butt" stroke-dasharray="8 5"/>
+<text x="872" y="449" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">자름</text>
+<circle cx="550" cy="560" r="22" fill="#e8590c"/>
+<text x="550" y="570.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="584" y="569" font-size="24" fill="#1f2933"><tspan x="584" dy="0">0.5 구멍으로 피복을 벗깁니다.</tspan></text>
+<rect x="550" y="614" width="290" height="12" rx="5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="840" y="616" width="80" height="8" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="845" y1="618" x2="850" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="854" y1="618" x2="859" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="863" y1="618" x2="868" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="872" y1="618" x2="877" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="881" y1="618" x2="886" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="890" y1="618" x2="895" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="899" y1="618" x2="904" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="908" y1="618" x2="913" y2="622" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<text x="550" y="670" font-size="24" fill="#1f2933"><tspan x="550" dy="0">푸시인 8mm · PCT-418 10~11mm</tspan><tspan x="550" dy="32">PCT-412 · 415 9~10mm</tspan><tspan x="550" dy="32">(접어 쓸 때는 두 배)</tspan></text>
+<circle cx="550" cy="790" r="22" fill="#e8590c"/>
+<text x="550" y="800.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="584" y="799" font-size="24" fill="#1f2933"><tspan x="584" dy="0">심선을 꼬아 씁니다.</tspan></text>
+<rect x="550" y="854" width="290" height="12" rx="5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="840" y="855" width="80" height="10" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="844" y1="856" x2="851" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="855" y1="856" x2="862" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="866" y1="856" x2="873" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="877" y1="856" x2="884" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="888" y1="856" x2="895" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="899" y1="856" x2="906" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="910" y1="856" x2="917" y2="864" stroke="#7a4416" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

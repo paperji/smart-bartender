@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1110" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">판 2 — 자르는 자리 (600 × 900)</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">맨 위 오른쪽 M1·M2 자리는 자르지 않습니다 (출력 노즐 블록 02를 씀)</text>
+<rect x="80" y="170" width="540" height="810" fill="#d3d8de" stroke="#222" stroke-width="4"/>
+<rect x="80" y="170" width="369" height="225" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="264.5" y="278.5" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">D</text>
+<text x="264.5" y="314.5" font-size="24" text-anchor="middle" fill="#52606d">중간 선반 410×250</text>
+<rect x="80" y="399.5" width="369" height="229.5" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="264.5" y="510.2" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">E</text>
+<text x="264.5" y="546.2" font-size="24" text-anchor="middle" fill="#52606d">칸막이 410×255</text>
+<rect x="80" y="633.5" width="369" height="103.5" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="264.5" y="681.2" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">F</text>
+<text x="264.5" y="717.2" font-size="24" text-anchor="middle" fill="#52606d">앞판 상부 410×115</text>
+<rect x="80" y="741.5" width="369" height="103.5" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="264.5" y="789.2" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">G</text>
+<text x="264.5" y="825.2" font-size="24" text-anchor="middle" fill="#52606d">뒤판 상부 410×115</text>
+<rect x="80" y="849.5" width="369" height="13.5" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="80" y="867.5" width="126" height="13.5" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="210.5" y="867.5" width="126" height="13.5" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="341" y="867.5" width="126" height="13.5" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="453.5" y="170" width="94.5" height="229.5" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="500.8" y="298.8" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">J좌</text>
+<rect x="453.5" y="404" width="94.5" height="229.5" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="500.8" y="532.8" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">J우</text>
+<rect x="552.5" y="170" width="54" height="54" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="552.5" y="228.5" width="54" height="18" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="552.5" y="251" width="54" height="18" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="548" y1="272.6" x2="611" y2="166.4" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="593" y1="174" x2="593" y2="148" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="543" y="140" font-size="24" font-weight="bold" fill="#d62828">M1·M2 = 자르지 않음</text>
+<line x1="188" y1="855.8" x2="188" y2="925.8" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="188" cy="855.8" r="5" fill="#52606d"/>
+<text x="188" y="955.8" font-size="24" text-anchor="middle" font-weight="bold" fill="#222" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">L 걸림턱 410×15</text>
+<line x1="404" y1="873.8" x2="404" y2="935.8" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="404" cy="873.8" r="5" fill="#52606d"/>
+<text x="414" y="965.8" font-size="24" text-anchor="middle" font-weight="bold" fill="#222" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">N ×3 140×15</text>
+<line x1="57.5" y1="864.8" x2="633.5" y2="864.8" stroke="#e8590c" stroke-width="6" stroke-dasharray="16 9" stroke-linecap="round"/>
+<circle cx="34" cy="864.8" r="24" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="34" y="874.9" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
+<line x1="450.8" y1="150.2" x2="450.8" y2="864.8" stroke="#e8590c" stroke-width="6" stroke-dasharray="16 9" stroke-linecap="round"/>
+<circle cx="450.8" cy="124" r="24" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="450.8" y="134.1" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<line x1="63.8" y1="396.8" x2="450.8" y2="396.8" stroke="#e8590c" stroke-width="4" stroke-dasharray="16 9" stroke-linecap="round"/>
+<circle cx="34" cy="396.8" r="24" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="34" y="406.9" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">③</text>
+<line x1="63.8" y1="630.8" x2="450.8" y2="630.8" stroke="#e8590c" stroke-width="4" stroke-dasharray="16 9" stroke-linecap="round"/>
+<line x1="63.8" y1="738.8" x2="450.8" y2="738.8" stroke="#e8590c" stroke-width="4" stroke-dasharray="16 9" stroke-linecap="round"/>
+<line x1="63.8" y1="846.8" x2="450.8" y2="846.8" stroke="#e8590c" stroke-width="4" stroke-dasharray="16 9" stroke-linecap="round"/>
+<text x="660" y="220" font-size="28" font-weight="bold" fill="#e8590c">자르는 순서</text>
+<circle cx="680" cy="257" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="680" y="265.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
+<text x="710" y="266" font-size="24" fill="#222">가로 770 (판 전체)</text>
+<circle cx="680" cy="295" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="680" y="303.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<text x="710" y="304" font-size="24" fill="#222">세로 410 — 위쪽 조각</text>
+<circle cx="680" cy="333" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="680" y="341.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">③</text>
+<text x="710" y="342" font-size="24" fill="#222">왼쪽 조각을 가로로</text>
+<text x="660" y="376" font-size="24" fill="#52606d">    250 · 510 · 630 · 750</text>
+<circle cx="680" cy="405" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="680" y="413.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">④</text>
+<text x="710" y="414" font-size="24" fill="#222">나머지(J·N) 조각 선</text>
+<text x="660" y="474" font-size="28" font-weight="bold" fill="#1f2933">조각 자리 (mm)</text>
+<text x="660" y="518" font-size="24" font-weight="bold" fill="#52606d">조각</text>
+<text x="734" y="518" font-size="24" font-weight="bold" fill="#52606d">가로</text>
+<text x="866" y="518" font-size="24" font-weight="bold" fill="#52606d">세로</text>
+<text x="660" y="556" font-size="24" font-weight="bold" fill="#1f2933">D</text>
+<text x="734" y="556" font-size="24" fill="#222">0~410</text>
+<text x="866" y="556" font-size="24" fill="#222">0~250</text>
+<text x="660" y="594" font-size="24" font-weight="bold" fill="#1f2933">E</text>
+<text x="734" y="594" font-size="24" fill="#222">0~410</text>
+<text x="866" y="594" font-size="24" fill="#222">255~510</text>
+<text x="660" y="632" font-size="24" font-weight="bold" fill="#1f2933">F</text>
+<text x="734" y="632" font-size="24" fill="#222">0~410</text>
+<text x="866" y="632" font-size="24" fill="#222">515~630</text>
+<text x="660" y="670" font-size="24" font-weight="bold" fill="#1f2933">G</text>
+<text x="734" y="670" font-size="24" fill="#222">0~410</text>
+<text x="866" y="670" font-size="24" fill="#222">635~750</text>
+<text x="660" y="708" font-size="24" font-weight="bold" fill="#1f2933">L</text>
+<text x="734" y="708" font-size="24" fill="#222">0~410</text>
+<text x="866" y="708" font-size="24" fill="#222">755~770</text>
+<text x="660" y="746" font-size="24" font-weight="bold" fill="#1f2933">J좌</text>
+<text x="734" y="746" font-size="24" fill="#222">415~520</text>
+<text x="866" y="746" font-size="24" fill="#222">0~255</text>
+<text x="660" y="784" font-size="24" font-weight="bold" fill="#1f2933">J우</text>
+<text x="734" y="784" font-size="24" fill="#222">415~520</text>
+<text x="866" y="784" font-size="24" fill="#222">260~515</text>
+<text x="660" y="822" font-size="24" font-weight="bold" fill="#1f2933">N</text>
+<text x="734" y="822" font-size="24" fill="#222">0~140</text>
+<text x="866" y="822" font-size="24" fill="#222">775~790</text>
+<text x="660" y="860" font-size="24" font-weight="bold" fill="#1f2933">N</text>
+<text x="734" y="860" font-size="24" fill="#222">145~285</text>
+<text x="866" y="860" font-size="24" fill="#222">775~790</text>
+<text x="660" y="898" font-size="24" font-weight="bold" fill="#1f2933">N</text>
+<text x="734" y="898" font-size="24" fill="#222">290~430</text>
+<text x="866" y="898" font-size="24" fill="#222">775~790</text>
+<text x="660" y="938" font-size="24" fill="#52606d">조각 사이 5mm = 버림</text>
+<rect x="80" y="1054" width="34" height="28" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="124" y="1078" font-size="24" fill="#222">판 조각</text>
+<rect x="240" y="1054" width="34" height="28" fill="#d3d8de" stroke="#222" stroke-width="3"/>
+<text x="284" y="1078" font-size="24" fill="#222">남는 곳(예비)</text>
+<line x1="470" y1="1068" x2="540" y2="1068" stroke="#e8590c" stroke-width="6" stroke-dasharray="16 9" stroke-linecap="round"/>
+<text x="552" y="1078" font-size="24" fill="#222">먼저 자르는 긴 선</text>
+</svg>

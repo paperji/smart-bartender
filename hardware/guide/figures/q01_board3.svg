@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="800" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">판 3 — 자르는 자리 (600 × 900)</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">판 3에서는 H 한 장만 잘라 냅니다</text>
+<rect x="90" y="190" width="372" height="558" fill="#d3d8de" stroke="#222" stroke-width="4"/>
+<rect x="90" y="190" width="253" height="156.9" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="216.5" y="264.4" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">H</text>
+<text x="216.5" y="300.4" font-size="24" text-anchor="middle" fill="#52606d">뒤 덮개 408×253</text>
+<text x="276" y="555.8" font-size="30" text-anchor="middle" font-weight="bold" fill="#52606d">나머지 = 예비</text>
+<text x="276" y="595.8" font-size="24" text-anchor="middle" fill="#52606d">자르기·구멍 실수에 대비해</text>
+<text x="276" y="627.8" font-size="24" text-anchor="middle" fill="#52606d">버리지 말고 보관</text>
+<line x1="71.4" y1="346.9" x2="477.5" y2="346.9" stroke="#e8590c" stroke-width="6" stroke-dasharray="16 9" stroke-linecap="round"/>
+<circle cx="44" cy="346.9" r="24" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="44" y="356.9" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
+<line x1="343" y1="171.4" x2="343" y2="346.9" stroke="#e8590c" stroke-width="6" stroke-dasharray="16 9" stroke-linecap="round"/>
+<circle cx="343" cy="144" r="24" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="343" y="154.1" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<text x="560" y="280" font-size="28" font-weight="bold" fill="#e8590c">자르는 순서</text>
+<circle cx="580" cy="317" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="580" y="325.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
+<text x="610" y="326" font-size="24" fill="#222">가로 253 (판 전체)</text>
+<circle cx="580" cy="355" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="580" y="363.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<text x="610" y="364" font-size="24" fill="#222">세로 408 — 위쪽 조각</text>
+<text x="560" y="428" font-size="28" font-weight="bold" fill="#1f2933">조각 자리 (mm)</text>
+<text x="560" y="472" font-size="24" font-weight="bold" fill="#52606d">조각</text>
+<text x="634" y="472" font-size="24" font-weight="bold" fill="#52606d">가로</text>
+<text x="766" y="472" font-size="24" font-weight="bold" fill="#52606d">세로</text>
+<text x="560" y="510" font-size="24" font-weight="bold" fill="#1f2933">H</text>
+<text x="634" y="510" font-size="24" fill="#222">0~408</text>
+<text x="766" y="510" font-size="24" fill="#222">0~253</text>
+<text x="560" y="564" font-size="24" fill="#52606d">H는 뒤 덮개(떼었다 붙였다</text>
+<text x="560" y="598" font-size="24" fill="#52606d">하는 판)입니다.</text>
+</svg>

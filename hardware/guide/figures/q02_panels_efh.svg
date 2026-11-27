@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1060" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">라) 판 E · F (+ 선택 H) — 큰 구멍</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">E·H는 &#x27;위&#x27;로 정한 끝에서 · F는 &#x27;앞(바깥)&#x27; 글자를 바로 놓고 오른쪽 끝에서</text>
+<text x="265" y="148" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">E 칸막이 — Ø25 ×1</text>
+<rect x="60" y="200" width="410" height="255" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
+<text x="265" y="370" font-size="48" text-anchor="middle" font-weight="bold" fill="#555">E</text>
+<circle cx="265" cy="217" r="12.5" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="246.5" y1="217" x2="283.5" y2="217" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="265" y1="198.5" x2="265" y2="235.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="310" y1="200" x2="310" y2="217" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="301" y1="200" x2="319" y2="200" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="301" y1="217" x2="319" y2="217" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="324" y="217.1" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">17</text>
+<line x1="265" y1="234" x2="265" y2="286" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="61" y1="280" x2="264" y2="280" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="162.5" y="271" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">205 (가운데)</text>
+<text x="265" y="493" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">⚠ 위 가장자리까지 4.5mm만 남음</text>
+<text x="265" y="525" font-size="24" text-anchor="middle" fill="#52606d">→ 천천히, 단 테두리까지만</text>
+<text x="72" y="234" font-size="26" font-weight="bold" fill="#1d4ed8">위</text>
+<text x="265" y="559" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">긴 변 하나를 &#x27;위&#x27;로 정해 연필로 씀</text>
+<text x="744" y="148" font-size="26" text-anchor="middle" font-weight="bold" fill="#52606d">H 뒤 덮개 — Ø25 (선택)</text>
+<rect x="540" y="200" width="408" height="253" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
+<text x="744" y="370" font-size="48" text-anchor="middle" font-weight="bold" fill="#555">H</text>
+<circle cx="744" cy="225" r="12.5" fill="#fff" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="6 4"/>
+<line x1="790" y1="200" x2="790" y2="225" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="781" y1="200" x2="799" y2="200" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="781" y1="225" x2="799" y2="225" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="804" y="221.1" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">25</text>
+<text x="744" y="491" font-size="24" text-anchor="middle" fill="#52606d">손가락 걸이 — 가로 가운데</text>
+<text x="744" y="523" font-size="24" text-anchor="middle" fill="#52606d">없어도 됨 (점선 = 선택)</text>
+<text x="552" y="234" font-size="26" font-weight="bold" fill="#1d4ed8">위</text>
+<text x="459.5" y="620" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">F 앞판 상부 — Ø16 · Ø5 (&#x27;앞(바깥)&#x27; 글자를 바로 놓고)</text>
+<rect x="70" y="720" width="779" height="218.5" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
+<text x="310" y="843.2" font-size="40" text-anchor="middle" font-weight="bold" fill="#555">앞(바깥)</text>
+<line x1="549" y1="829.2" x2="839" y2="829.2" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+<circle cx="716" cy="829.2" r="15.2" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="694.8" y1="829.2" x2="737.2" y2="829.2" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="716" y1="808" x2="716" y2="850.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="640" cy="829.2" r="7" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="627" y1="829.2" x2="653" y2="829.2" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="640" y1="816.2" x2="640" y2="842.2" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="716" y1="807.2" x2="716" y2="690" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="849" y1="716" x2="849" y2="690" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="717" y1="696" x2="848" y2="696" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="782.5" y="687" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">70</text>
+<line x1="640" y1="815.2" x2="640" y2="652" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="849" y1="680" x2="849" y2="652" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="641" y1="658" x2="848" y2="658" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="744.5" y="649" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">110</text>
+<line x1="738" y1="829.2" x2="885" y2="829.2" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="879" y1="830.2" x2="879" y2="937.5" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="887" y="892.5" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">57.5</text>
+<line x1="716" y1="851.2" x2="736" y2="978.5" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="716" cy="851.2" r="5" fill="#52606d"/>
+<text x="736" y="1010.5" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Ø16 버튼</text>
+<line x1="640" y1="841.2" x2="580" y2="978.5" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="640" cy="841.2" r="5" fill="#52606d"/>
+<text x="580" y="1010.5" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Ø5 LED</text>
+<text x="90" y="1010.5" font-size="24" fill="#52606d">← 왼쪽</text>
+<text x="849" y="1048.5" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c">오른쪽 끝에서 잼</text>
+</svg>

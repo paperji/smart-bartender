@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 770" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="770" fill="#fff"/>
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">체크밸브 방향 — 화살표가 노즐 쪽</text>
+<text x="30" y="92" font-size="24" fill="#6b7280">체크밸브 = 한쪽으로만 물을 보내는 밸브 · 바브 = 튜브를 끼우는 톱니 모양 끝</text>
+
+<!-- 큰 체크밸브 -->
+<text x="210" y="180" font-size="24" fill="#222">바브 굵기: 끝 Ø3.2 ~ 턱 Ø5.0mm</text>
+<line x1="232" y1="190" x2="226" y2="240" stroke="#6b7280" stroke-width="3"/>
+<polygon points="210,250 250,246 250,252 290,243 290,249 330,240 330,280 290,271 290,277 250,268 250,274 210,270" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="330" y="200" width="340" height="120" rx="20" fill="#f8fafc" stroke="#222" stroke-width="4"/>
+<line x1="372" y1="270" x2="600" y2="270" stroke="#e8590c" stroke-width="12"/>
+<polygon points="592,242 642,270 592,298" fill="#e8590c"/>
+<text x="500" y="240" font-size="30" font-weight="bold" fill="#e8590c" text-anchor="middle">FLOW</text>
+<polygon points="790,250 750,246 750,252 710,243 710,249 670,240 670,280 710,271 710,277 750,268 750,274 790,270" fill="#e5e7eb" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+
+<text x="270" y="372" font-size="30" font-weight="bold" fill="#222" text-anchor="middle">입구 바브</text>
+<text x="270" y="408" font-size="24" fill="#222" text-anchor="middle">화살표가 시작하는 쪽</text>
+<text x="270" y="446" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="middle">← 펌프 쪽</text>
+
+<text x="730" y="372" font-size="30" font-weight="bold" fill="#222" text-anchor="middle">출구 바브</text>
+<text x="730" y="408" font-size="24" fill="#222" text-anchor="middle">화살표가 가리키는 쪽</text>
+<text x="730" y="446" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="middle">노즐 쪽 →</text>
+
+<!-- 맞음 -->
+<rect x="30" y="480" width="940" height="120" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="56" y="552" font-size="32" font-weight="bold" fill="#15803d">✔ 맞음</text>
+<text x="235" y="550" font-size="26" fill="#222">펌프</text>
+<line x1="295" y1="540" x2="450" y2="540" stroke="#1d4ed8" stroke-width="10"/>
+<rect x="450" y="514" width="110" height="52" rx="10" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="470" y1="540" x2="525" y2="540" stroke="#e8590c" stroke-width="6"/>
+<polygon points="520,527 544,540 520,553" fill="#e8590c"/>
+<line x1="560" y1="540" x2="680" y2="540" stroke="#1d4ed8" stroke-width="10"/>
+<text x="690" y="550" font-size="26" fill="#222">노즐</text>
+<text x="790" y="550" font-size="26" font-weight="bold" fill="#15803d">물이 나옴</text>
+
+<!-- 거꾸로 -->
+<rect x="30" y="625" width="940" height="120" rx="12" fill="#fef2f2" stroke="#d62828" stroke-width="3"/>
+<text x="56" y="697" font-size="32" font-weight="bold" fill="#d62828">✘ 거꾸로</text>
+<text x="235" y="695" font-size="26" fill="#222">펌프</text>
+<line x1="295" y1="685" x2="450" y2="685" stroke="#1d4ed8" stroke-width="10"/>
+<rect x="450" y="659" width="110" height="52" rx="10" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="485" y1="685" x2="540" y2="685" stroke="#e8590c" stroke-width="6"/>
+<polygon points="490,672 466,685 490,698" fill="#e8590c"/>
+<line x1="560" y1="685" x2="680" y2="685" stroke="#1d4ed8" stroke-width="10"/>
+<text x="690" y="695" font-size="26" fill="#222">노즐</text>
+<text x="790" y="680" font-size="26" font-weight="bold" fill="#d62828">한 방울도</text>
+<text x="790" y="714" font-size="26" font-weight="bold" fill="#d62828">안 나옴</text>
+</svg>

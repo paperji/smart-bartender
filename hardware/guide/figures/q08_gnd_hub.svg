@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 940" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="940" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">앞판 GND 모음 — 5구 레버 커넥터 PCT-415</text>
+<text x="40" y="96" font-size="24" fill="#475569">네 가닥을 한 점(GND)에 모읍니다 · 한 구멍에 한 가닥 · 1구멍은 비움</text>
+<text x="40" y="150" font-size="24" fill="#1d4ed8" font-weight="bold">자리: LED 바로 아래 1cm 안 · 폼 양면테이프 P71로 F 안쪽에 붙임</text>
+<rect x="170" y="200" width="660" height="170" fill="#e8f1fb" stroke="#334155" stroke-width="4" rx="18"/>
+<rect x="200" y="212" width="72" height="52" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="6"/>
+<circle cx="236" cy="320" r="16" fill="#334155"/>
+<rect x="332" y="212" width="72" height="52" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="6"/>
+<circle cx="368" cy="320" r="16" fill="#334155"/>
+<rect x="464" y="212" width="72" height="52" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="6"/>
+<circle cx="500" cy="320" r="16" fill="#334155"/>
+<rect x="596" y="212" width="72" height="52" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="6"/>
+<circle cx="632" cy="320" r="16" fill="#334155"/>
+<rect x="728" y="212" width="72" height="52" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="6"/>
+<circle cx="764" cy="320" r="16" fill="#334155"/>
+<line x1="236" y1="320" x2="236" y2="380" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+<line x1="236" y1="380" x2="236" y2="590" stroke="#111" stroke-width="9" stroke-linecap="round"/>
+<text x="236" y="640" font-size="34" fill="#222" text-anchor="middle" font-weight="bold">㉞</text>
+<text x="236" y="676" font-size="24" fill="#222" text-anchor="middle"><tspan x="236" dy="0">버튼</tspan><tspan x="236" dy="30">단자 2</tspan></text>
+<line x1="368" y1="320" x2="368" y2="380" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+<line x1="368" y1="380" x2="368" y2="590" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+<text x="368" y="640" font-size="34" fill="#222" text-anchor="middle" font-weight="bold">㊱</text>
+<text x="368" y="676" font-size="24" fill="#222" text-anchor="middle"><tspan x="368" dy="0">LED</tspan><tspan x="368" dy="30">짧은 다리</tspan></text>
+<circle cx="500" cy="320" r="16" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="500" y="650" font-size="28" fill="#9aa5b1" text-anchor="middle" font-weight="bold">비움</text>
+<line x1="632" y1="320" x2="632" y2="380" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+<line x1="632" y1="380" x2="632" y2="590" stroke="#222" stroke-width="9" stroke-linecap="round"/>
+<text x="632" y="640" font-size="34" fill="#222" text-anchor="middle" font-weight="bold">㉛</text>
+<text x="632" y="676" font-size="24" fill="#222" text-anchor="middle"><tspan x="632" dy="0">검정 40cm</tspan><tspan x="632" dy="30">→ 박스로</tspan></text>
+<line x1="764" y1="320" x2="764" y2="380" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+<line x1="764" y1="380" x2="764" y2="590" stroke="#7e22ce" stroke-width="7" stroke-linecap="round"/>
+<text x="764" y="640" font-size="34" fill="#222" text-anchor="middle" font-weight="bold">㉜</text>
+<text x="764" y="676" font-size="24" fill="#222" text-anchor="middle"><tspan x="764" dy="0">부저(선택)</tspan><tspan x="764" dy="30">GND 듀폰</tspan></text>
+<text x="60" y="300" font-size="26" fill="#e8590c" text-anchor="middle" font-weight="bold">레버</text>
+<line x1="95" y1="292" x2="196" y2="240" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="40" y="450" font-size="24" fill="#475569">피복을</text>
+<text x="40" y="482" font-size="26" fill="#b45309" font-weight="bold">9~10mm</text>
+<text x="40" y="512" font-size="24" fill="#475569">벗겨</text>
+<text x="40" y="542" font-size="24" fill="#475569">끝까지</text>
+<line x1="120" y1="470" x2="228" y2="362" stroke="#b45309" stroke-width="3" stroke-linecap="round" marker-end="url(#ay)"/>
+<line x1="30" y1="760" x2="970" y2="760" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="780" width="215" height="135" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="60" cy="812" r="20" fill="#e8590c"/>
+<text x="60" y="821.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="92" y="822" font-size="24" fill="#222"><tspan x="92" dy="0">레버를</tspan><tspan x="92" dy="31.2">끝까지 올림</tspan></text>
+<line x1="249" y1="848" x2="266" y2="848" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="270" y="780" width="215" height="135" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="300" cy="812" r="20" fill="#e8590c"/>
+<text x="300" y="821.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="332" y="822" font-size="24" fill="#222"><tspan x="332" dy="0">선을 끝까지</tspan><tspan x="332" dy="31.2">밀어 넣음</tspan></text>
+<line x1="489" y1="848" x2="506" y2="848" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="510" y="780" width="215" height="135" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="540" cy="812" r="20" fill="#e8590c"/>
+<text x="540" y="821.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="572" y="822" font-size="24" fill="#222"><tspan x="572" dy="0">레버를</tspan><tspan x="572" dy="31.2">딸깍 내림</tspan></text>
+<line x1="729" y1="848" x2="746" y2="848" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="750" y="780" width="215" height="135" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="780" cy="812" r="20" fill="#e8590c"/>
+<text x="780" y="821.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="812" y="822" font-size="24" fill="#222"><tspan x="812" dy="0">살짝 당겨</tspan><tspan x="812" dy="31.2">빠지지 않나</tspan></text>
+</svg>

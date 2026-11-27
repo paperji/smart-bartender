@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1290" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="aO" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="1290" fill="#fff"/>
+<text x="500" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">용기 꺼내 물 채우기 — 4개 모두 이 순서</text>
+
+<!-- ① 옆에서 본 모습: H 떼고 용기 꺼내기 -->
+<rect x="30" y="80" width="460" height="470" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="70" cy="124" r="24" fill="#e8590c"/>
+<text x="70" y="134" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">1</text>
+<text x="106" y="134" font-size="28" font-weight="bold" fill="#222">뒤 덮개 H 떼고 꺼내기</text>
+<text x="106" y="166" font-size="24" fill="#52606d">(오른쪽 옆에서 본 모습)</text>
+<!-- 본체 윤곽 -->
+<path d="M265,259 L265,185 L70,185 L70,450 L265,450" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="265" y1="259" x2="265" y2="450" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="72" y="254" width="191" height="6" fill="#9aa5b1"/>
+<rect x="110" y="208" width="110" height="44" rx="4" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<text x="165" y="238" text-anchor="middle" font-size="24" fill="#222">전장부</text>
+<rect x="149" y="260" width="5" height="190" fill="#9aa5b1"/>
+<rect x="96" y="260" width="28" height="18" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="110" y1="278" x2="110" y2="290" stroke="#1d4ed8" stroke-width="4"/>
+<text x="110" y="400" text-anchor="middle" font-size="24" fill="#52606d">잔 칸</text>
+<text x="110" y="432" text-anchor="middle" font-size="24" font-weight="bold" fill="#52606d">(앞)</text>
+<!-- 비워진 용기 자리 -->
+<rect x="170" y="340" width="78" height="110" rx="6" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="7 6"/>
+<!-- 꺼낸 용기 -->
+<rect x="290" y="350" width="80" height="100" rx="8" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="302" y="338" width="56" height="13" rx="5" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="298" y="428" width="42" height="16" rx="8" fill="#64748b"/>
+<circle cx="330" cy="396" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="330" y="405" text-anchor="middle" font-size="24" font-weight="bold" fill="#1d4ed8">1</text>
+<!-- 선 · 튜브 (여유) -->
+<path d="M318,338 C318,300 262,312 240,262" fill="none" stroke="#d62828" stroke-width="4"/>
+<path d="M342,338 C342,296 300,276 262,272 L160,272" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<!-- 뗀 뒤 덮개 H -->
+<rect x="425" y="262" width="12" height="188" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<text x="431" y="246" text-anchor="middle" font-size="27" font-weight="bold" fill="#222">H</text>
+<path d="M272,226 C320,196 380,196 416,232" fill="none" stroke="#e8590c" stroke-width="5" marker-end="url(#aO)"/>
+<line x1="380" y1="470" x2="440" y2="470" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M252,420 L280,420" stroke="#e8590c" stroke-width="5" marker-end="url(#aO)"/>
+<text x="56" y="500" font-size="24" fill="#222">자석으로 붙은 H를 당겨 뗍니다</text>
+<text x="56" y="532" font-size="24" fill="#222">용기를 <tspan font-weight="bold">뒤로</tspan> 꺼냅니다 (여유 약 30 cm)</text>
+
+<!-- ② 뒤에서 본 모습: 번호 -->
+<rect x="510" y="80" width="460" height="470" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="550" cy="124" r="24" fill="#e8590c"/>
+<text x="550" y="134" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">2</text>
+<text x="586" y="134" font-size="28" font-weight="bold" fill="#222">뒤에서 보면 1번은</text>
+<text x="586" y="166" font-size="28" font-weight="bold" fill="#e8590c">오른쪽 끝</text>
+<rect x="582" y="185" width="315" height="265" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="584" y="254" width="311" height="6" fill="#9aa5b1"/>
+<circle cx="616" cy="220" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="645" y="210" width="14" height="22" rx="2" fill="#222"/>
+<text x="770" y="230" text-anchor="middle" font-size="24" fill="#52606d">뒤판 G</text>
+<g fill="#f1f5f9" stroke="#222" stroke-width="3">
+<rect x="594" y="340" width="58" height="108" rx="6"/>
+<rect x="671" y="340" width="58" height="108" rx="6"/>
+<rect x="748" y="340" width="58" height="108" rx="6"/>
+<rect x="825" y="340" width="58" height="108" rx="6"/>
+</g>
+<g fill="#cbd2d9" stroke="#222" stroke-width="3">
+<rect x="603" y="328" width="40" height="12" rx="4"/>
+<rect x="680" y="328" width="40" height="12" rx="4"/>
+<rect x="757" y="328" width="40" height="12" rx="4"/>
+<rect x="834" y="328" width="40" height="12" rx="4"/>
+</g>
+<g fill="#fff" stroke="#1d4ed8" stroke-width="3">
+<circle cx="623" cy="394" r="20"/>
+<circle cx="700" cy="394" r="20"/>
+<circle cx="777" cy="394" r="20"/>
+<circle cx="854" cy="394" r="20"/>
+</g>
+<g text-anchor="middle" font-size="27" font-weight="bold" fill="#1d4ed8">
+<text x="623" y="404">4</text>
+<text x="700" y="404">3</text>
+<text x="777" y="404">2</text>
+<text x="854" y="404">1</text>
+</g>
+<rect x="815" y="312" width="78" height="146" rx="10" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="536" y="500" font-size="24" fill="#222">뒤에서: 4 · 3 · 2 · <tspan font-weight="bold" fill="#e8590c">1</tspan> (오른쪽 끝)</text>
+<text x="536" y="532" font-size="24" fill="#52606d">앞에서: 왼쪽부터 1 · 2 · 3 · 4</text>
+
+<!-- ③ 뚜껑을 잡고 몸통 돌리기 -->
+<rect x="30" y="570" width="460" height="410" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="70" cy="614" r="24" fill="#e8590c"/>
+<text x="70" y="624" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">3</text>
+<text x="106" y="624" font-size="28" font-weight="bold" fill="#222">뚜껑 잡고 몸통 돌리기</text>
+<rect x="135" y="722" width="120" height="140" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="148" y="702" width="94" height="22" rx="8" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="180" y1="702" x2="180" y2="650" stroke="#1d4ed8" stroke-width="6"/>
+<line x1="214" y1="702" x2="214" y2="690" stroke="#d62828" stroke-width="4"/>
+<line x1="226" y1="702" x2="226" y2="690" stroke="#222" stroke-width="4"/>
+<rect x="203" y="672" width="34" height="18" rx="3" fill="#e0f2fe" stroke="#222" stroke-width="3"/>
+<g fill="#e8590c"><rect x="206" y="665" width="8" height="7"/><rect x="216" y="665" width="8" height="7"/><rect x="226" y="665" width="8" height="7"/></g>
+<line x1="214" y1="665" x2="214" y2="646" stroke="#d62828" stroke-width="4"/>
+<line x1="226" y1="665" x2="226" y2="646" stroke="#222" stroke-width="4"/>
+<rect x="150" y="837" width="48" height="18" rx="9" fill="#64748b"/>
+<path d="M198,846 C214,846 180,800 180,724" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<path d="M160,837 C160,790 220,770 220,724" fill="none" stroke="#222" stroke-width="4"/>
+<!-- 손 -->
+<rect x="90" y="692" width="70" height="44" rx="20" fill="#fde2c8" stroke="#222" stroke-width="3"/>
+<text x="125" y="722" text-anchor="middle" font-size="24" fill="#222">손</text>
+<!-- 몸통 돌림 화살표 -->
+<path d="M118,784 A 82 24 0 0 0 272,784" fill="none" stroke="#e8590c" stroke-width="5" marker-end="url(#aO)"/>
+<text x="285" y="712" font-size="25" font-weight="bold" fill="#15803d">뚜껑은 잡기만</text>
+<text x="285" y="790" font-size="25" font-weight="bold" fill="#e8590c">몸통을 돌림</text>
+<text x="56" y="922" font-size="24" fill="#222">닫을 때도 똑같이 합니다</text>
+<text x="56" y="956" font-size="24" fill="#d62828">✗ 뚜껑을 돌리면 선 · 튜브가 꼬임</text>
+
+<!-- ④ 뚜껑 모듈은 옆에 두고 붓기 -->
+<rect x="510" y="570" width="460" height="410" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="550" cy="614" r="24" fill="#e8590c"/>
+<text x="550" y="624" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">4</text>
+<text x="586" y="624" font-size="28" font-weight="bold" fill="#222">뚜껑 모듈은 옆에 두고 붓기</text>
+<!-- 열린 용기 -->
+<rect x="560" y="730" width="110" height="140" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="563" y="802" width="104" height="65" rx="6" fill="#bfdbfe"/>
+<line x1="682" y1="802" x2="682" y2="867" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="676" y1="802" x2="688" y2="802" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="676" y1="867" x2="688" y2="867" stroke="#1d4ed8" stroke-width="3"/>
+<text x="694" y="832" font-size="24" font-weight="bold" fill="#1d4ed8">약</text>
+<text x="694" y="860" font-size="24" font-weight="bold" fill="#1d4ed8">500 ml</text>
+<!-- 계량컵으로 붓기 -->
+<g transform="rotate(-35 700 690)">
+<rect x="672" y="662" width="56" height="56" rx="5" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="675" y="690" width="50" height="25" fill="#bfdbfe"/>
+<path d="M728,672 C750,672 750,708 728,708" fill="none" stroke="#222" stroke-width="3"/>
+</g>
+<path d="M666,684 C650,700 630,730 625,800" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<text x="752" y="730" font-size="24" fill="#52606d">계량컵</text>
+<!-- 옆에 둔 뚜껑 모듈 -->
+<line x1="790" y1="900" x2="955" y2="900" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="808" y="872" width="84" height="16" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="895" y="878" width="44" height="18" rx="9" fill="#64748b"/>
+<rect x="836" y="840" width="34" height="18" rx="3" fill="#e0f2fe" stroke="#222" stroke-width="3"/>
+<g fill="#e8590c"><rect x="839" y="833" width="8" height="7"/><rect x="849" y="833" width="8" height="7"/><rect x="859" y="833" width="8" height="7"/></g>
+<line x1="853" y1="858" x2="853" y2="872" stroke="#222" stroke-width="4"/>
+<path d="M853,833 C853,800 900,790 945,780" fill="none" stroke="#d62828" stroke-width="4"/>
+<path d="M820,872 C800,830 860,790 945,760" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<text x="882" y="926" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">뚜껑 모듈</text>
+<text x="536" y="956" font-size="24" fill="#d62828">⚠ 커넥터 위로 붓지 않기 (방수 아님)</text>
+<text x="536" y="926" font-size="24" fill="#222">계량컵으로 재서 절반</text>
+
+<!-- ⑤ 닫고 공기 구멍 보기 -->
+<rect x="30" y="1000" width="460" height="270" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="70" cy="1044" r="24" fill="#e8590c"/>
+<text x="70" y="1054" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">5</text>
+<text x="106" y="1054" font-size="28" font-weight="bold" fill="#222">닫고 Ø3 공기 구멍 보기</text>
+<circle cx="150" cy="1156" r="66" fill="#eef1f4" stroke="#222" stroke-width="3"/>
+<circle cx="131" cy="1166" r="7" fill="#222" stroke="#222" stroke-width="3"/>
+<circle cx="169" cy="1166" r="9" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="117" cy="1123" r="5" fill="#fff" stroke="#15803d" stroke-width="4"/>
+<circle cx="117" cy="1123" r="17" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="7 5"/>
+<line x1="133" y1="1116" x2="248" y2="1104" stroke="#e8590c" stroke-width="3"/>
+<text x="254" y="1112" font-size="25" font-weight="bold" fill="#15803d">Ø3 공기 구멍</text>
+<text x="254" y="1146" font-size="24" fill="#e8590c">막히지 않게</text>
+<text x="254" y="1180" font-size="24" fill="#52606d">막히면 양이 줄어듦</text>
+<text x="254" y="1214" font-size="24" fill="#52606d">Ø7 튜브 · Ø5 전선</text>
+<text x="150" y="1256" text-anchor="middle" font-size="24" fill="#52606d">위에서 본 뚜껑</text>
+
+<!-- ⑥ 같은 칸에 넣기 -->
+<rect x="510" y="1000" width="460" height="270" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="550" cy="1044" r="24" fill="#e8590c"/>
+<text x="550" y="1054" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">6</text>
+<text x="586" y="1054" font-size="28" font-weight="bold" fill="#222">같은 칸에 다시 넣기</text>
+<g fill="#f1f5f9" stroke="#222" stroke-width="3">
+<rect x="566" y="1100" width="58" height="84" rx="6"/>
+<rect x="666" y="1100" width="58" height="84" rx="6"/>
+<rect x="766" y="1100" width="58" height="84" rx="6"/>
+<rect x="866" y="1100" width="58" height="84" rx="6"/>
+</g>
+<g fill="#bfdbfe">
+<rect x="569" y="1145" width="52" height="36"/>
+<rect x="669" y="1145" width="52" height="36"/>
+<rect x="769" y="1145" width="52" height="36"/>
+<rect x="869" y="1145" width="52" height="36"/>
+</g>
+<g fill="#cbd2d9" stroke="#222" stroke-width="3">
+<rect x="575" y="1088" width="40" height="12" rx="4"/>
+<rect x="675" y="1088" width="40" height="12" rx="4"/>
+<rect x="775" y="1088" width="40" height="12" rx="4"/>
+<rect x="875" y="1088" width="40" height="12" rx="4"/>
+</g>
+<g fill="#fff" stroke="#1d4ed8" stroke-width="3">
+<circle cx="595" cy="1130" r="18"/>
+<circle cx="695" cy="1130" r="18"/>
+<circle cx="795" cy="1130" r="18"/>
+<circle cx="895" cy="1130" r="18"/>
+</g>
+<g text-anchor="middle" font-size="25" font-weight="bold" fill="#1d4ed8">
+<text x="595" y="1139">4</text>
+<text x="695" y="1139">3</text>
+<text x="795" y="1139">2</text>
+<text x="895" y="1139">1</text>
+</g>
+<text x="536" y="1224" font-size="25" font-weight="bold" fill="#222">용기 번호 = 펌프 번호</text>
+<text x="536" y="1256" font-size="24" fill="#52606d">4개 다 하면 뒤 덮개 H 닫기</text>
+</svg>

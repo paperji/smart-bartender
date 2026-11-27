@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1090" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="mkDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="mkOr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="1090" fill="#fff"/>
+
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">번호 색 표시 — 어디에 감나</text>
+<text x="30" y="88" font-size="24" fill="#6b7280">색 테이프(또는 번호를 쓴 마스킹테이프)를 한 바퀴 · 펌프 번호와 같은 색</text>
+
+<!-- 색 견본 -->
+<rect x="40" y="110" width="44" height="44" rx="6" fill="#d62828"/>
+<text x="98" y="143" font-size="28" font-weight="bold" fill="#d62828">1 빨강</text>
+<rect x="280" y="110" width="44" height="44" rx="6" fill="#e0a800" stroke="#8a6d00" stroke-width="3"/>
+<text x="338" y="143" font-size="28" font-weight="bold" fill="#8a6d00">2 노랑</text>
+<rect x="520" y="110" width="44" height="44" rx="6" fill="#1d4ed8"/>
+<text x="578" y="143" font-size="28" font-weight="bold" fill="#1d4ed8">3 파랑</text>
+<rect x="760" y="110" width="44" height="44" rx="6" fill="#15803d"/>
+<text x="818" y="143" font-size="28" font-weight="bold" fill="#15803d">4 초록</text>
+
+<!-- ===== 긴 튜브 ===== -->
+<rect x="30" y="180" width="940" height="590" rx="12" fill="#f8fafc" stroke="#9aa5b1" stroke-width="3"/>
+<text x="55" y="225" font-size="30" font-weight="bold" fill="#1d4ed8">긴 튜브 (70cm, 내경5) — 2곳</text>
+
+<!-- ① 자른 뒤 -->
+<circle cx="72" cy="270" r="20" fill="#e8590c"/>
+<text x="72" y="279" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="104" y="280" font-size="28" font-weight="bold" fill="#222">자른 뒤 (4번): 한쪽 끝에만</text>
+
+<rect x="60" y="312" width="840" height="42" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="62" y="320" width="836" height="26" fill="#f8fbff"/>
+<rect x="776" y="304" width="26" height="58" fill="#d62828"/>
+<line x1="804" y1="378" x2="804" y2="398" stroke="#222" stroke-width="3"/>
+<line x1="900" y1="378" x2="900" y2="398" stroke="#222" stroke-width="3"/>
+<line x1="808" y1="388" x2="896" y2="388" stroke="#222" stroke-width="3" marker-start="url(#mkDim)" marker-end="url(#mkDim)"/>
+<text x="900" y="428" font-size="24" font-weight="bold" fill="#222" text-anchor="end">끝 2cm 비움</text>
+<text x="900" y="460" font-size="24" fill="#222" text-anchor="end">→ 체크밸브 쪽 끝</text>
+<text x="60" y="400" font-size="24" fill="#222">← 표시 없는 끝 = 펌프 쪽</text>
+<text x="60" y="432" font-size="24" fill="#6b7280">(Ø7 구멍을 지나야 해서 감지 않음)</text>
+
+<!-- ② 뚜껑에 끼운 뒤 -->
+<circle cx="72" cy="520" r="20" fill="#e8590c"/>
+<text x="72" y="529" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="104" y="530" font-size="28" font-weight="bold" fill="#222">글루건까지 끝낸 뒤 (11번)</text>
+<text x="60" y="580" font-size="24" fill="#222">뚜껑 바로 위에 한 바퀴</text>
+<text x="60" y="614" font-size="24" fill="#222">→ 용기 칸에서도 번호가 보임</text>
+<text x="60" y="680" font-size="24" font-weight="bold" fill="#d62828">✘ 용기 안(물에 잠기는 곳)에는</text>
+<text x="60" y="712" font-size="24" font-weight="bold" fill="#d62828">감지 않음</text>
+
+<!-- 뚜껑 + 용기 그림 -->
+<rect x="642" y="686" width="236" height="68" fill="#bfdbfe"/>
+<line x1="642" y1="664" x2="642" y2="754" stroke="#222" stroke-width="4"/>
+<line x1="878" y1="664" x2="878" y2="754" stroke="#222" stroke-width="4"/>
+<line x1="642" y1="686" x2="878" y2="686" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="622" y="642" width="276" height="24" rx="4" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<rect x="699" y="490" width="22" height="264" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+<ellipse cx="710" cy="640" rx="26" ry="8" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<rect x="693" y="596" width="34" height="24" fill="#d62828"/>
+<line x1="830" y1="608" x2="738" y2="608" stroke="#e8590c" stroke-width="4" marker-end="url(#mkOr)"/>
+<text x="840" y="616" font-size="24" font-weight="bold" fill="#e8590c">여기</text>
+<text x="610" y="662" font-size="24" fill="#222" text-anchor="end">뚜껑</text>
+<text x="760" y="728" font-size="24" fill="#1d4ed8">물</text>
+<text x="735" y="520" font-size="24" fill="#6b7280">↑ 체크밸브로</text>
+
+<!-- ===== 출구 튜브 ===== -->
+<rect x="30" y="790" width="940" height="280" rx="12" fill="#f8fafc" stroke="#9aa5b1" stroke-width="3"/>
+<text x="55" y="835" font-size="30" font-weight="bold" fill="#1d4ed8">출구 튜브 (15cm, 내경4) — 1곳</text>
+<text x="60" y="884" font-size="24" font-weight="bold" fill="#222">체크밸브 쪽 끝</text>
+<text x="600" y="884" font-size="24" font-weight="bold" fill="#222" text-anchor="end">노즐 쪽 끝</text>
+
+<rect x="60" y="902" width="540" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="62" y="910" width="536" height="20" fill="#f8fbff"/>
+<rect x="118" y="894" width="26" height="52" fill="#d62828"/>
+<line x1="60" y1="954" x2="60" y2="974" stroke="#222" stroke-width="3"/>
+<line x1="116" y1="954" x2="116" y2="974" stroke="#222" stroke-width="3"/>
+<line x1="64" y1="964" x2="112" y2="964" stroke="#222" stroke-width="3" marker-start="url(#mkDim)" marker-end="url(#mkDim)"/>
+<text x="60" y="1006" font-size="24" font-weight="bold" fill="#222">끝 2cm 비움 → 이 끝을</text>
+<text x="60" y="1040" font-size="24" fill="#222">체크밸브 출구에 끼움</text>
+<text x="600" y="980" font-size="26" font-weight="bold" fill="#d62828" text-anchor="end">✘ 감지 않음</text>
+
+<text x="630" y="920" font-size="24" fill="#222">노즐 쪽 끝은 9단계에서</text>
+<text x="630" y="954" font-size="24" fill="#222">좁은 구멍(Ø6.2)을 지나고</text>
+<text x="630" y="988" font-size="24" fill="#222">잘라 내므로 감지 않음</text>
+</svg>

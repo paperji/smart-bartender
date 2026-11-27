@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1215" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 선 정리·닫기</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1215" fill="#fff"/>
+<text x="30.0" y="50.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">선 정리 · 구멍 막기 · 닫기 (어댑터 뽑은 채)</text>
+<rect x="20.0" y="75.0" width="960.0" height="500.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="54.0" cy="109.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<text x="54.0" y="118.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="86.0" y="119.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">박스 안 — 묶음 2개 + 벽 구멍 4곳 막기</text>
+<g transform="translate(0,28)">
+<rect x="50.0" y="145.0" width="500.0" height="360.0" rx="10" fill="#f8f9fa" stroke="#222" stroke-width="5"/>
+<text x="300.0" y="137.0" font-size="24" fill="#52606d" text-anchor="middle">▲ 뒤 (G 쪽)</text>
+<rect x="80.0" y="175.0" width="200.0" height="150.0" rx="6" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="3"/>
+<text x="180.0" y="262.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">릴레이</text>
+<rect x="330.0" y="255.0" width="200.0" height="200.0" rx="6" fill="#15803d" stroke="#0c4a25" stroke-width="3"/>
+<text x="430.0" y="362.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">ESP32</text>
+<rect x="400.0" y="165.0" width="80.0" height="48.0" rx="4" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
+<text x="440.0" y="198.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">J1</text>
+<rect x="75.0" y="360.0" width="110.0" height="40.0" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="130.0" y="390.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB1</text>
+<rect x="75.0" y="440.0" width="110.0" height="40.0" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="130.0" y="470.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB2</text>
+<rect x="200.0" y="440.0" width="110.0" height="40.0" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="255.0" y="470.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB3</text>
+<path d="M130,360 C130,340 62,350 62,300 L62,185 C62,170 80,168 100,168" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137,360 C137,340 69,350 69,300 L69,185 C69,170 87,168 121,168" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144,360 C144,340 76,350 76,300 L76,185 C76,170 94,168 142,168" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151,360 C151,340 83,350 83,300 L83,185 C83,170 101,168 163,168" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="59.0" y="246.0" width="32.0" height="8.0" rx="2" fill="#222" stroke="#222" stroke-width="1"/>
+<rect x="59.0" y="211.0" width="32.0" height="8.0" rx="2" fill="#222" stroke="#222" stroke-width="1"/>
+<path d="M330,285 C305,285 300,290 280,290" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,291 C305,291 300,296 280,296" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,297 C305,297 300,302 280,302" fill="none" stroke="#e0a800" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,303 C305,303 300,308 280,308" fill="none" stroke="#7e22ce" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,309 C305,309 300,314 280,314" fill="none" stroke="#222" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301.0" y="284.0" width="8.0" height="32.0" rx="2" fill="#222" stroke="#222" stroke-width="1"/>
+<path d="M488,505 L488,457" fill="none" stroke="#8a6d00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494,505 L494,457" fill="none" stroke="#8a6d00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,505 L500,457" fill="none" stroke="#222" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M506,505 L506,457" fill="none" stroke="#8a6d00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512,505 L512,457" fill="none" stroke="#8a6d00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50.0" cy="260.0" r="11.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<circle cx="50.0" cy="260.0" r="19.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="50.0" cy="260.0" r="19.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<circle cx="550.0" cy="260.0" r="11.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<circle cx="550.0" cy="260.0" r="19.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="550.0" cy="260.0" r="19.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<circle cx="465.0" cy="145.0" r="11.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<circle cx="465.0" cy="145.0" r="19.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="465.0" cy="145.0" r="19.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<circle cx="500.0" cy="505.0" r="11.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<circle cx="500.0" cy="505.0" r="19.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="500.0" cy="505.0" r="19.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<text x="300.0" y="539.0" font-size="24" fill="#52606d" text-anchor="middle">▼ 앞 (F 쪽)</text>
+</g>
+<circle cx="604.0" cy="186.0" r="14.0" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="630.0" y="195.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">= 케이블타이</text>
+<text x="590.0" y="250.0" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start">● 굵은 전원선끼리</text>
+<text x="616.0" y="284.0" font-size="24" fill="#52606d" text-anchor="start">(빨강 · 검정 AWG20)</text>
+<text x="590.0" y="334.0" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="start">● 가는 신호선끼리</text>
+<text x="616.0" y="368.0" font-size="24" fill="#52606d" text-anchor="start">(점퍼선 · 노랑 선)</text>
+<circle cx="604.0" cy="420.0" r="12.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="604.0" cy="420.0" r="12.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<text x="630.0" y="429.0" font-size="24" font-weight="bold" fill="#e0a800" text-anchor="start">= 글루건으로 막기</text>
+<text x="590.0" y="472.0" font-size="24" fill="#222" text-anchor="start">왼쪽 Ø12 · 오른쪽 Ø12</text>
+<text x="590.0" y="506.0" font-size="24" fill="#222" text-anchor="start">뒤 Ø16 · 앞 Ø10</text>
+<text x="590.0" y="546.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">선이 지나간 채로 막음</text>
+<rect x="20.0" y="595.0" width="470.0" height="400.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="54.0" cy="629.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<text x="54.0" y="638.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="86.0" y="639.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">선반 그로밋 2곳</text>
+<rect x="40.0" y="680.0" width="430.0" height="220.0" fill="#adb5bd" stroke="none" stroke-width="0"/>
+<circle cx="255.0" cy="790.0" r="84.0" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="255.0" cy="790.0" r="39.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<rect x="245.0" y="706.0" width="20.0" height="46.0" fill="#495057" stroke="none" stroke-width="0"/>
+<circle cx="255.0" cy="790.0" r="92.0" fill="none" stroke="#e0a800" stroke-width="9"/>
+<circle cx="255.0" cy="790.0" r="92.0" fill="none" stroke="#ffe066" stroke-width="5"/>
+<rect x="246.0" y="704.0" width="18.0" height="48.0" rx="4" fill="#ffe066" stroke="#e0a800" stroke-width="3"/>
+<circle cx="241.0" cy="782.0" r="7.0" fill="#d62828" stroke="#fff" stroke-width="1.5"/>
+<circle cx="257.0" cy="782.0" r="7.0" fill="#222" stroke="#fff" stroke-width="1.5"/>
+<circle cx="241.0" cy="800.0" r="7.0" fill="#d62828" stroke="#fff" stroke-width="1.5"/>
+<circle cx="257.0" cy="800.0" r="7.0" fill="#222" stroke="#fff" stroke-width="1.5"/>
+<text x="355.0" y="744.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">옆 트임</text>
+<line x1="351.0" y1="736.0" x2="269.0" y2="724.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="355.0" y="860.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">둘레</text>
+<line x1="351.0" y1="852.0" x2="321.0" y2="848.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="255.0" y="940.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">둘레와 옆 트임(3.5mm)을</text>
+<text x="255.0" y="976.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">글루건으로 막음</text>
+<rect x="510.0" y="595.0" width="470.0" height="400.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="544.0" cy="629.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<text x="544.0" y="638.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="576.0" y="639.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">튜브는 선반 아래만</text>
+<rect x="530.0" y="740.0" width="430.0" height="16.0" fill="#adb5bd" stroke="#222" stroke-width="2"/>
+<text x="950.0" y="732.0" font-size="24" font-weight="bold" fill="#222" text-anchor="end">선반 D</text>
+<rect x="560.0" y="650.0" width="150.0" height="90.0" rx="6" fill="#f8f9fa" stroke="#222" stroke-width="3"/>
+<text x="635.0" y="704.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">전장 박스</text>
+<path d="M750,830 C750,700 830,690 845,720 C860,750 858,800 858,830" fill="none" stroke="#1d4ed8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="783.0" y1="676.0" x2="815.0" y2="708.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<line x1="815.0" y1="676.0" x2="783.0" y2="708.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<text x="828.0" y="700.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">안 됨</text>
+<path d="M560,820 C600,790 660,790 720,815" fill="none" stroke="#1d4ed8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="615.0" y="792.0" width="34.0" height="16.0" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="640.0" y="860.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">✔ 이음부 · 체크밸브</text>
+<text x="640.0" y="894.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">모두 선반 아래</text>
+<text x="745.0" y="960.0" font-size="24" fill="#222" text-anchor="middle">물이 전장부로 올라갈 길이 없게</text>
+<rect x="20.0" y="1015.0" width="960.0" height="185.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="54.0" cy="1049.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<text x="54.0" y="1058.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="86.0" y="1059.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">마지막 점검 뒤 닫기</text>
+<rect x="60.0" y="1080.0" width="250.0" height="100.0" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="185.0" y="1122.0" font-size="26" font-weight="bold" fill="#222" text-anchor="middle"><tspan x="185.0" dy="0.0">박스 뚜껑</tspan><tspan x="185.0" dy="32.5">닫기</tspan></text>
+<line x1="316.0" y1="1130.0" x2="364.0" y2="1130.0" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ahe8590c)"/>
+<rect x="370.0" y="1080.0" width="250.0" height="100.0" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="495.0" y="1122.0" font-size="26" font-weight="bold" fill="#222" text-anchor="middle"><tspan x="495.0" dy="0.0">상판 C</tspan><tspan x="495.0" dy="32.5">볼트 4개</tspan></text>
+<line x1="626.0" y1="1130.0" x2="674.0" y2="1130.0" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ahe8590c)"/>
+<rect x="680.0" y="1080.0" width="250.0" height="100.0" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="805.0" y="1122.0" font-size="26" font-weight="bold" fill="#222" text-anchor="middle"><tspan x="805.0" dy="0.0">뒤 덮개 H</tspan><tspan x="805.0" dy="32.5">닫기 (자석)</tspan></text>
+</svg>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1130" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 앞판 선 5가닥</title><defs></defs><rect x="0" y="0" width="1000" height="1130" fill="#fff"/>
+<text x="30.0" y="50.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">앞판 선 5가닥 — 번호 테이프만 보고 한 가닥씩</text>
+<text x="30.0" y="92.0" font-size="24" fill="#52606d" text-anchor="start">노랑 4가닥은 색이 같아요. 꽂을 때마다 테이프 번호를 다시 봅니다.</text>
+<rect x="292.0" y="150.0" width="20.0" height="305.0" fill="#adb5bd" stroke="#222" stroke-width="3"/>
+<rect x="292.0" y="525.0" width="20.0" height="380.0" fill="#adb5bd" stroke="#222" stroke-width="3"/>
+<text x="302.0" y="140.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">박스 앞 벽</text>
+<text x="322.0" y="452.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø10</text>
+<text x="40.0" y="175.0" font-size="24" font-weight="bold" fill="#52606d" text-anchor="start"><tspan x="40.0" dy="0.0">앞판 F 에서</tspan><tspan x="40.0" dy="30.0">(박스 밖)</tspan></text>
+<text x="330.0" y="175.0" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="start">박스 안</text>
+<rect x="586.0" y="148.0" width="360.0" height="612.0" rx="10" fill="#e6f4ea" stroke="#15803d" stroke-width="3"/>
+<text x="766.0" y="784.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">확장보드 오른쪽 줄 J3</text>
+<text x="766.0" y="136.0" font-size="24" fill="#52606d" text-anchor="middle">▲ 안테나 쪽</text>
+<rect x="600.0" y="155.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="161.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="179.0" font-size="24" fill="#52606d" text-anchor="start">1</text>
+<text x="700.0" y="179.0" font-size="24" fill="#7b8794" text-anchor="start">GND</text>
+<rect x="600.0" y="194.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<rect x="630.0" y="200.0" width="8.0" height="18.0" fill="#f08c00" stroke="none" stroke-width="0"/>
+<text x="652.0" y="218.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">2</text>
+<text x="700.0" y="218.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">GPIO23</text>
+<text x="800.0" y="218.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">㉚ 부저 I/O</text>
+<rect x="600.0" y="233.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="239.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="257.0" font-size="24" fill="#52606d" text-anchor="start">3</text>
+<text x="700.0" y="257.0" font-size="24" fill="#7b8794" text-anchor="start">22</text>
+<rect x="600.0" y="272.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="278.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="296.0" font-size="24" fill="#52606d" text-anchor="start">4</text>
+<text x="700.0" y="296.0" font-size="24" fill="#7b8794" text-anchor="start">TX</text>
+<rect x="600.0" y="311.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="317.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="335.0" font-size="24" fill="#52606d" text-anchor="start">5</text>
+<text x="700.0" y="335.0" font-size="24" fill="#7b8794" text-anchor="start">RX</text>
+<rect x="600.0" y="350.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="356.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="374.0" font-size="24" fill="#52606d" text-anchor="start">6</text>
+<text x="700.0" y="374.0" font-size="24" fill="#7b8794" text-anchor="start">21</text>
+<rect x="600.0" y="389.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<rect x="630.0" y="395.0" width="8.0" height="18.0" fill="#f08c00" stroke="none" stroke-width="0"/>
+<text x="652.0" y="413.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">7</text>
+<text x="700.0" y="413.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">GND</text>
+<text x="800.0" y="413.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">㉛ GND 모음</text>
+<rect x="600.0" y="428.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="434.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="452.0" font-size="24" fill="#52606d" text-anchor="start">8</text>
+<text x="700.0" y="452.0" font-size="24" fill="#7b8794" text-anchor="start">19</text>
+<rect x="600.0" y="467.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="473.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="491.0" font-size="24" fill="#52606d" text-anchor="start">9</text>
+<text x="700.0" y="491.0" font-size="24" fill="#7b8794" text-anchor="start">18</text>
+<rect x="600.0" y="506.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="512.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="530.0" font-size="24" fill="#52606d" text-anchor="start">10</text>
+<text x="700.0" y="530.0" font-size="24" fill="#7b8794" text-anchor="start">5</text>
+<rect x="600.0" y="545.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="551.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="569.0" font-size="24" fill="#52606d" text-anchor="start">11</text>
+<text x="700.0" y="569.0" font-size="24" fill="#7b8794" text-anchor="start">17</text>
+<rect x="600.0" y="584.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="590.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="608.0" font-size="24" fill="#52606d" text-anchor="start">12</text>
+<text x="700.0" y="608.0" font-size="24" fill="#7b8794" text-anchor="start">16</text>
+<rect x="600.0" y="623.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<rect x="630.0" y="629.0" width="8.0" height="18.0" fill="#f08c00" stroke="none" stroke-width="0"/>
+<text x="652.0" y="647.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">13</text>
+<text x="700.0" y="647.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">GPIO4</text>
+<text x="800.0" y="647.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">㉝ 버튼</text>
+<rect x="600.0" y="662.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
+<rect x="630.0" y="668.0" width="8.0" height="18.0" fill="#ced4da" stroke="none" stroke-width="0"/>
+<text x="652.0" y="686.0" font-size="24" fill="#52606d" text-anchor="start">14</text>
+<text x="700.0" y="686.0" font-size="24" fill="#7b8794" text-anchor="start">0</text>
+<rect x="600.0" y="701.0" width="40.0" height="30.0" rx="3" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<rect x="630.0" y="707.0" width="8.0" height="18.0" fill="#f08c00" stroke="none" stroke-width="0"/>
+<text x="652.0" y="725.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">15</text>
+<text x="700.0" y="725.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">GPIO2</text>
+<text x="800.0" y="725.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">㉟ LED</text>
+<text x="800.0" y="179.0" font-size="24" fill="#7b8794" text-anchor="start">⑦ (이미)</text>
+<rect x="380.0" y="850.0" width="480.0" height="56.0" rx="8" fill="#e3f2fd" stroke="#5c7c99" stroke-width="3"/>
+<rect x="388.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="410.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="410.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">1</text>
+<text x="410.0" y="968.0" font-size="24" fill="#7b8794" text-anchor="middle">⑪</text>
+<rect x="448.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="470.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="470.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">2</text>
+<text x="470.0" y="968.0" font-size="24" fill="#7b8794" text-anchor="middle">⑩</text>
+<rect x="508.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="530.0" cy="880.0" r="12.0" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="530.0" y="938.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">3</text>
+<text x="530.0" y="968.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">㉙</text>
+<rect x="568.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="590.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="590.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">4</text>
+<rect x="628.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="650.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="650.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">5</text>
+<rect x="688.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="710.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="710.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">6</text>
+<rect x="748.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="770.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="770.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">7</text>
+<rect x="808.0" y="838.0" width="44.0" height="14.0" rx="3" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<circle cx="830.0" cy="880.0" r="12.0" fill="#fff" stroke="#5c7c99" stroke-width="2"/>
+<text x="830.0" y="938.0" font-size="24" fill="#52606d" text-anchor="middle">8</text>
+<text x="874.0" y="886.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">TB3</text>
+<text x="874.0" y="916.0" font-size="24" fill="#52606d" text-anchor="start">(3V3)</text>
+<path d="M40,260 C180,260 200,476 302,476 C440,476 480,209 598,209" fill="none" stroke="#8a6d00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,260 C180,260 200,476 302,476 C440,476 480,209 598,209" fill="none" stroke="#e0a800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="224.4" width="38.0" height="30.0" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="89.0" y="248.4" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">㉚</text>
+<path d="M40,340 C180,340 200,483 302,483 C440,483 480,404 598,404" fill="none" stroke="#222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="304.4" width="38.0" height="30.0" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="89.0" y="328.4" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">㉛</text>
+<path d="M40,420 C180,420 200,490 302,490 C440,490 480,638 598,638" fill="none" stroke="#8a6d00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,420 C180,420 200,490 302,490 C440,490 480,638 598,638" fill="none" stroke="#e0a800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="384.4" width="38.0" height="30.0" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="89.0" y="408.4" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">㉝</text>
+<path d="M40,500 C180,500 200,497 302,497 C440,497 480,716 598,716" fill="none" stroke="#8a6d00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,500 C180,500 200,497 302,497 C440,497 480,716 598,716" fill="none" stroke="#e0a800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="464.4" width="38.0" height="30.0" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="89.0" y="488.4" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">㉟</text>
+<path d="M40,580 C180,580 200,504 302,504 C440,504 530,700 530,868" fill="none" stroke="#8a6d00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,580 C180,580 200,504 302,504 C440,504 530,700 530,868" fill="none" stroke="#e0a800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70.0" y="544.4" width="38.0" height="30.0" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="89.0" y="568.4" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">㉙</text>
+<text x="40.0" y="640.0" font-size="24" fill="#52606d" text-anchor="start"><tspan x="40.0" dy="0.0">㉙·㉚ 은 부저를</tspan><tspan x="40.0" dy="30.0">달았을 때만</tspan></text>
+<rect x="20.0" y="990.0" width="960.0" height="128.0" rx="12" fill="#fff5f5" stroke="#ffc9c9" stroke-width="3"/>
+<text x="40.0" y="1030.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">피복: 푸시인 단자 8mm · TB3 레버 커넥터 10~11mm</text>
+<text x="40.0" y="1068.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ ㉙ 는 3V3 전원선 — GPIO 단자에 꽂지 않음</text>
+<text x="40.0" y="1104.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ ㉚ · ㉝ · ㉟ 는 TB3 에 꽂지 않음</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="800" fill="#fff"/>
+<text x="500" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">문제가 생기면 — 이 순서로</text>
+
+<!-- ① 멈추기 -->
+<rect x="30" y="80" width="940" height="200" rx="18" fill="#fff5f5" stroke="#d62828" stroke-width="4"/>
+<text x="60" y="126" font-size="30" font-weight="bold" fill="#d62828">① 먼저 멈추기</text>
+<!-- 스위치 -->
+<rect x="70" y="150" width="60" height="96" rx="8" fill="#222"/>
+<rect x="78" y="158" width="44" height="38" rx="4" fill="#64748b"/>
+<rect x="78" y="200" width="44" height="38" rx="4" fill="#9aa5b1"/>
+<text x="100" y="186" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">I</text>
+<text x="100" y="228" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">O</text>
+<text x="100" y="272" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">SW1 끄기</text>
+<line x1="150" y1="198" x2="196" y2="198" stroke="#e8590c" stroke-width="5" marker-end="url(#ao)"/>
+<!-- 어댑터 뽑기 -->
+<rect x="210" y="160" width="70" height="70" rx="10" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="232" cy="195" r="6" fill="#222"/>
+<circle cx="258" cy="195" r="6" fill="#222"/>
+<rect x="300" y="150" width="56" height="66" rx="8" fill="#222"/>
+<rect x="312" y="216" width="8" height="16" fill="#9aa5b1"/>
+<rect x="336" y="216" width="8" height="16" fill="#9aa5b1"/>
+<text x="290" y="160" text-anchor="middle" font-size="28" font-weight="bold" fill="#d62828">✗</text>
+<text x="283" y="272" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">어댑터 뽑기</text>
+<g font-size="25" fill="#222">
+<text x="400" y="176">냄새 · 연기 · 뜨거움 · 물이 샘</text>
+<text x="400" y="212">→ 바로 SW1 끄고 어댑터를 뽑습니다</text>
+<text x="400" y="252" font-size="24" fill="#52606d">배선을 만질 때도 항상 어댑터를 뽑기</text>
+</g>
+
+<!-- ② 분류 찾기 -->
+<rect x="30" y="300" width="940" height="290" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="60" y="346" font-size="30" font-weight="bold" fill="#e8590c">② 증상이 어느 표에 있는지 찾기</text>
+<g fill="#f1f5f9" stroke="#9aa5b1" stroke-width="3">
+<rect x="55" y="372" width="215" height="90" rx="12"/>
+<rect x="285" y="372" width="215" height="90" rx="12"/>
+<rect x="515" y="372" width="215" height="90" rx="12"/>
+<rect x="745" y="372" width="200" height="90" rx="12"/>
+<rect x="55" y="477" width="215" height="90" rx="12"/>
+<rect x="285" y="477" width="215" height="90" rx="12"/>
+<rect x="515" y="477" width="215" height="90" rx="12"/>
+<rect x="745" y="477" width="200" height="90" rx="12"/>
+</g>
+<g font-size="26" font-weight="bold" fill="#1d4ed8">
+<text x="72" y="408">가</text>
+<text x="302" y="408">나</text>
+<text x="532" y="408">다</text>
+<text x="762" y="408">라</text>
+<text x="72" y="513">마</text>
+<text x="302" y="513">바</text>
+<text x="532" y="513">사</text>
+<text x="762" y="513">아</text>
+</g>
+<g font-size="25" fill="#222">
+<text x="110" y="408">전원</text>
+<text x="72" y="446">재부팅 · 퓨즈</text>
+<text x="340" y="408">앱</text>
+<text x="302" y="446">블루투스 · 오류</text>
+<text x="570" y="408">릴레이</text>
+<text x="532" y="446">펌프가 안 돎</text>
+<text x="800" y="408">액체</text>
+<text x="762" y="446">양 · 똑똑</text>
+<text x="110" y="513">배관</text>
+<text x="72" y="551">새는 곳 · 용기</text>
+<text x="340" y="513">앞판</text>
+<text x="302" y="551">버튼 · LED · 부저</text>
+<text x="570" y="513">레버 커넥터</text>
+<text x="532" y="551">선이 빠짐</text>
+<text x="800" y="513">펌웨어</text>
+<text x="762" y="551">올리기 실패</text>
+</g>
+
+<!-- ③ ④ -->
+<rect x="30" y="610" width="455" height="170" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="55" y="656" font-size="30" font-weight="bold" fill="#e8590c">③ 원인을 하나씩</text>
+<text x="55" y="700" font-size="25" fill="#222">표의 '원인'을 왼쪽부터</text>
+<text x="55" y="738" font-size="25" fill="#222">하나씩 확인 → '해결'대로</text>
+<rect x="515" y="610" width="455" height="170" rx="18" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="540" y="656" font-size="30" font-weight="bold" fill="#15803d">④ 다시 확인</text>
+<text x="540" y="700" font-size="25" fill="#222">고친 부분이 있는 단계의</text>
+<text x="540" y="738" font-size="25" fill="#222">'다 됐는지 확인'을 다시</text>
+</svg>

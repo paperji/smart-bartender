@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1330" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="1330" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">피복 벗기기 — 와이어 스트리퍼 TU-2022 (P49)</text>
+<rect x="20" y="80" width="470" height="360" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="60" cy="120" r="22" fill="#e8590c"/>
+<text x="60" y="130.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="92" y="130" font-size="28" font-weight="bold" fill="#1f2933">길이를 재서 표시</text>
+<rect x="510" y="80" width="470" height="360" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="120" r="22" fill="#e8590c"/>
+<text x="550" y="130.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="582" y="130" font-size="28" font-weight="bold" fill="#1f2933">굵기에 맞는 구멍 고르기</text>
+<rect x="20" y="460" width="470" height="360" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="60" cy="500" r="22" fill="#e8590c"/>
+<text x="60" y="510.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="92" y="510" font-size="28" font-weight="bold" fill="#1f2933">쥐고 → 선 끝 쪽으로 당김</text>
+<rect x="510" y="460" width="470" height="360" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="500" r="22" fill="#e8590c"/>
+<text x="550" y="510.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="582" y="510" font-size="28" font-weight="bold" fill="#1f2933">심선을 한 방향으로 꼬기</text>
+<rect x="60" y="270" width="390" height="48" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2.5"/>
+<line x1="70" y1="270" x2="70" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="76" y1="270" x2="76" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="82" y1="270" x2="82" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="88" y1="270" x2="88" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="94" y1="270" x2="94" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="100" y1="270" x2="100" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="106" y1="270" x2="106" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="112" y1="270" x2="112" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="118" y1="270" x2="118" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="124" y1="270" x2="124" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="130" y1="270" x2="130" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="136" y1="270" x2="136" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="142" y1="270" x2="142" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="148" y1="270" x2="148" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="154" y1="270" x2="154" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="160" y1="270" x2="160" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="166" y1="270" x2="166" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="172" y1="270" x2="172" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="178" y1="270" x2="178" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="184" y1="270" x2="184" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="190" y1="270" x2="190" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="196" y1="270" x2="196" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="202" y1="270" x2="202" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="208" y1="270" x2="208" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="214" y1="270" x2="214" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="220" y1="270" x2="220" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="226" y1="270" x2="226" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="232" y1="270" x2="232" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="238" y1="270" x2="238" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="244" y1="270" x2="244" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="250" y1="270" x2="250" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="256" y1="270" x2="256" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="262" y1="270" x2="262" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="268" y1="270" x2="268" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="274" y1="270" x2="274" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="280" y1="270" x2="280" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="286" y1="270" x2="286" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="292" y1="270" x2="292" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="298" y1="270" x2="298" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="304" y1="270" x2="304" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="310" y1="270" x2="310" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="316" y1="270" x2="316" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="322" y1="270" x2="322" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="328" y1="270" x2="328" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="334" y1="270" x2="334" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="340" y1="270" x2="340" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="346" y1="270" x2="346" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="352" y1="270" x2="352" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="358" y1="270" x2="358" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="364" y1="270" x2="364" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="370" y1="270" x2="370" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="376" y1="270" x2="376" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="382" y1="270" x2="382" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="388" y1="270" x2="388" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="394" y1="270" x2="394" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="400" y1="270" x2="400" y2="285" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="406" y1="270" x2="406" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="412" y1="270" x2="412" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="418" y1="270" x2="418" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="424" y1="270" x2="424" y2="278" stroke="#8a6d00" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="430" y1="270" x2="430" y2="294" stroke="#8a6d00" stroke-width="2.5" stroke-linecap="butt"/>
+<text x="70" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">0</text>
+<text x="130" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">10</text>
+<text x="190" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">20</text>
+<text x="250" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">30</text>
+<text x="310" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">40</text>
+<text x="370" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">50</text>
+<text x="430" y="316" font-size="24" fill="#8a6d00" text-anchor="middle">60</text>
+<rect x="70" y="215" width="370" height="30" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<line x1="130" y1="208" x2="130" y2="252" stroke="#222" stroke-width="6" stroke-linecap="butt"/>
+<line x1="70" y1="182" x2="130" y2="182" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="100" y="172" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">10mm</text>
+<text x="150" y="190" font-size="24" font-weight="bold" fill="#1f2933">← 네임펜 표시 (예: 10mm)</text>
+<text x="44" y="370" font-size="24" fill="#1f2933"><tspan x="44" dy="0">끝에서 정한 길이(아래 표)만큼 재서</tspan><tspan x="44" dy="34">네임펜으로 표시합니다.</tspan></text>
+<rect x="540" y="220" width="410" height="56" rx="8" fill="#52606d"/>
+<circle cx="580" cy="220" r="16" fill="#fff" stroke="#fff" stroke-width="0.1"/>
+<text x="580" y="200" font-size="24" fill="#3e4c59" text-anchor="middle">1.3</text>
+<circle cx="646" cy="220" r="13" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="646" y="200" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">1.0</text>
+<circle cx="712" cy="220" r="11" fill="#fff" stroke="#8a6d00" stroke-width="4"/>
+<text x="712" y="200" font-size="24" font-weight="bold" fill="#8a6d00" text-anchor="middle">0.8</text>
+<circle cx="778" cy="220" r="9" fill="#fff" stroke="#fff" stroke-width="0.1"/>
+<text x="778" y="200" font-size="24" fill="#3e4c59" text-anchor="middle">0.65</text>
+<circle cx="844" cy="220" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<text x="844" y="200" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="middle">0.5</text>
+<circle cx="910" cy="220" r="6" fill="#fff" stroke="#fff" stroke-width="0.1"/>
+<text x="910" y="200" font-size="24" fill="#3e4c59" text-anchor="middle">0.4</text>
+<text x="745" y="258" font-size="24" fill="#fff" text-anchor="middle">스트리퍼 입 (구멍 크기 mm)</text>
+<circle cx="544" cy="308" r="9" fill="#d62828"/>
+<text x="562" y="316" font-size="24" font-weight="bold" fill="#1f2933">AWG20 (빨강·검정 2심) → 1.0</text>
+<circle cx="544" cy="344" r="9" fill="#8a6d00"/>
+<text x="562" y="352" font-size="24" font-weight="bold" fill="#1f2933">UL1007 22AWG 한 가닥 → 0.8</text>
+<circle cx="544" cy="380" r="9" fill="#1d4ed8"/>
+<text x="562" y="388" font-size="24" font-weight="bold" fill="#1f2933">듀폰 점퍼선 → 0.5</text>
+<text x="534" y="424" font-size="24" fill="#3e4c59">가는 선은 작은 구멍부터 해 봄</text>
+<rect x="170" y="607" width="290" height="30" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="90" y="615.5" width="80" height="13" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="95" y1="617.5" x2="100" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="104" y1="617.5" x2="109" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="113" y1="617.5" x2="118" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="122" y1="617.5" x2="127" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="131" y1="617.5" x2="136" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="140" y1="617.5" x2="145" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="149" y1="617.5" x2="154" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="158" y1="617.5" x2="163" y2="626.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<rect x="60" y="607" width="70" height="30" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="170" y="560" width="36" height="44" rx="4" fill="#9aa5b1" stroke="#52606d" stroke-width="3"/>
+<rect x="170" y="640" width="36" height="44" rx="4" fill="#9aa5b1" stroke="#52606d" stroke-width="3"/>
+<path d="M 206 576 L 350 566" fill="none" stroke="#52606d" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 206 668 L 350 678" fill="none" stroke="#52606d" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="365" y="574" font-size="26" font-weight="bold" fill="#52606d">꽉</text>
+<text x="365" y="688" font-size="26" font-weight="bold" fill="#52606d">쥠</text>
+<line x1="160" y1="560" x2="70" y2="560" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="92" y="548" font-size="28" font-weight="bold" fill="#e8590c">당김</text>
+<text x="95" y="676" font-size="24" fill="#3e4c59" text-anchor="middle">빠지는 피복</text>
+<text x="44" y="732" font-size="24" fill="#1f2933"><tspan x="44" dy="0">표시한 곳을 구멍에 맞추고</tspan><tspan x="44" dy="32">손잡이를 끝까지 쥔 채</tspan><tspan x="44" dy="32">선 끝 쪽으로 당깁니다.</tspan></text>
+<rect x="760" y="595" width="190" height="30" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<line x1="762" y1="604" x2="660" y2="576" stroke="#c87533" stroke-width="3" stroke-linecap="round"/>
+<line x1="762" y1="607" x2="660" y2="590" stroke="#c87533" stroke-width="3" stroke-linecap="round"/>
+<line x1="762" y1="610" x2="660" y2="604" stroke="#c87533" stroke-width="3" stroke-linecap="round"/>
+<line x1="762" y1="613" x2="660" y2="618" stroke="#c87533" stroke-width="3" stroke-linecap="round"/>
+<line x1="762" y1="616" x2="660" y2="632" stroke="#c87533" stroke-width="3" stroke-linecap="round"/>
+<text x="550" y="618" font-size="24" fill="#3e4c59">꼬기 전</text>
+<line x1="830" y1="632" x2="830" y2="676" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<rect x="760" y="683" width="190" height="30" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="660" y="691" width="100" height="14" rx="4" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="664" y1="692" x2="672" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="675" y1="692" x2="683" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="686" y1="692" x2="694" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="697" y1="692" x2="705" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="708" y1="692" x2="716" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="719" y1="692" x2="727" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="730" y1="692" x2="738" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="741" y1="692" x2="749" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<line x1="752" y1="692" x2="760" y2="704" stroke="#7a4416" stroke-width="2" stroke-linecap="round"/>
+<text x="570" y="706" font-size="24" font-weight="bold" fill="#15803d">꼰 뒤</text>
+<path d="M 686 684 A 26 16 0 1 1 736 684" fill="none" stroke="#e8590c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="534" y="760" font-size="24" fill="#1f2933"><tspan x="534" dy="0">한 가닥처럼 꼬아 둡니다.</tspan><tspan x="534" dy="32">가닥이 여러 개 끊기면 잘라 내고 다시.</tspan></text>
+<text x="30" y="875" font-size="28" font-weight="bold" fill="#1f2933">벗길 길이 — 꽂는 곳에 따라 다름 (그림 속 길이는 실제 비율)</text>
+<rect x="20" y="897" width="960" height="88" rx="12" fill="#f8fafc" stroke="#d9e2ec" stroke-width="2"/>
+<text x="40" y="935" font-size="26" font-weight="bold" fill="#1f2933">8구 레버 커넥터 PCT-418</text>
+<text x="40" y="969" font-size="24" fill="#3e4c59">TB1 · TB2 · TB3 분배 커넥터</text>
+<rect x="535" y="928" width="185" height="26" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="720" y="934.5" width="84" height="13" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="725" y1="936.5" x2="730" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="734" y1="936.5" x2="739" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="743" y1="936.5" x2="748" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="752" y1="936.5" x2="757" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="761" y1="936.5" x2="766" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="770" y1="936.5" x2="775" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="779" y1="936.5" x2="784" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="788" y1="936.5" x2="793" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="797" y1="936.5" x2="802" y2="945.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<text x="818" y="951" font-size="30" font-weight="bold" fill="#e8590c">10~11mm</text>
+<rect x="20" y="997" width="960" height="88" rx="12" fill="#f8fafc" stroke="#d9e2ec" stroke-width="2"/>
+<text x="40" y="1035" font-size="26" font-weight="bold" fill="#1f2933">2 · 3 · 5구 PCT-412 · 413 · 415</text>
+<text x="40" y="1069" font-size="24" fill="#3e4c59">펌프 모듈 · 전원부 · 앞판</text>
+<rect x="535" y="1028" width="185" height="26" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="720" y="1034.5" width="76" height="13" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="725" y1="1036.5" x2="730" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="734" y1="1036.5" x2="739" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="743" y1="1036.5" x2="748" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="752" y1="1036.5" x2="757" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="761" y1="1036.5" x2="766" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="770" y1="1036.5" x2="775" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="779" y1="1036.5" x2="784" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="788" y1="1036.5" x2="793" y2="1045.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<text x="810" y="1051" font-size="30" font-weight="bold" fill="#e8590c">9~10mm</text>
+<rect x="20" y="1097" width="960" height="88" rx="12" fill="#f8fafc" stroke="#d9e2ec" stroke-width="2"/>
+<text x="40" y="1135" font-size="26" font-weight="bold" fill="#1f2933">나사 단자</text>
+<text x="40" y="1169" font-size="24" fill="#3e4c59">J1 · 릴레이 출력 (COM · NO)</text>
+<rect x="535" y="1128" width="185" height="26" rx="5" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="720" y="1134.5" width="52" height="13" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="725" y1="1136.5" x2="730" y2="1145.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="734" y1="1136.5" x2="739" y2="1145.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="743" y1="1136.5" x2="748" y2="1145.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="752" y1="1136.5" x2="757" y2="1145.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="761" y1="1136.5" x2="766" y2="1145.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<text x="786" y="1151" font-size="30" font-weight="bold" fill="#e8590c">6~7mm</text>
+<rect x="20" y="1197" width="960" height="88" rx="12" fill="#f8fafc" stroke="#d9e2ec" stroke-width="2"/>
+<text x="40" y="1235" font-size="26" font-weight="bold" fill="#1f2933">푸시인 단자</text>
+<text x="40" y="1269" font-size="24" fill="#3e4c59">ESP32 확장보드 (P02)</text>
+<rect x="535" y="1228" width="185" height="26" rx="5" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<rect x="720" y="1234.5" width="64" height="13" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="725" y1="1236.5" x2="730" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="734" y1="1236.5" x2="739" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="743" y1="1236.5" x2="748" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="752" y1="1236.5" x2="757" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="761" y1="1236.5" x2="766" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="770" y1="1236.5" x2="775" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<line x1="779" y1="1236.5" x2="784" y2="1245.5" stroke="#7a4416" stroke-width="1" stroke-linecap="round"/>
+<text x="798" y="1251" font-size="30" font-weight="bold" fill="#e8590c">8mm</text>
+<text x="30" y="1318" font-size="24" fill="#3e4c59">가는 선이 헐거우면 두 배(약 18~22mm) 벗겨 반으로 접어 넣기 (그림 0-7)</text>
+</svg>

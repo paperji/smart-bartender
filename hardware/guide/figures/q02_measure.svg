@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1390" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1390" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">집에서 먼저 재기 — 플러그 머리 · 스위치 · 펌프 리드</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">이 값으로 구멍 크기와 드릴 쓰는 날 챙길 것을 정합니다</text>
+<rect x="20" y="110" width="470" height="800" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="38" y="156" font-size="28" font-weight="bold" fill="#1f2933">① 어댑터(P11) 플러그 머리</text>
+<line x1="60" y1="255" x2="170" y2="255" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+<rect x="170" y="225" width="150" height="60" fill="#3b3f45" stroke="#222" stroke-width="3" rx="10"/>
+<rect x="320" y="238" width="50" height="34" fill="#c9ced6" stroke="#222" stroke-width="3" rx="3"/>
+<text x="245" y="212" font-size="26" text-anchor="middle" font-weight="bold" fill="#e8590c">머리</text>
+<line x1="320" y1="225" x2="426" y2="225" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="320" y1="285" x2="426" y2="285" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="420" y1="226" x2="420" y2="284" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
+<text x="412" y="263.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"></text>
+<text x="434" y="263" font-size="28" font-weight="bold" fill="#e8590c">Ø?</text>
+<text x="255" y="324" font-size="24" text-anchor="middle" fill="#52606d">자로 머리의 굵기(지름)를 잼</text>
+<text x="255" y="356" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">→ 아래 두 가지를 따로 정함</text>
+<text x="50" y="406" font-size="26" font-weight="bold" fill="#1f2933">가) 뒤판 G의 구멍</text>
+<rect x="50" y="420" width="410" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
+<text x="68" y="457" font-size="27" font-weight="bold" fill="#15803d">12mm 이하</text>
+<text x="68" y="489" font-size="24" fill="#222">Ø12 그대로 · 그로밋 05 그대로</text>
+<rect x="50" y="512" width="410" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="68" y="549" font-size="27" font-weight="bold" fill="#e8590c">12mm보다 큼</text>
+<text x="68" y="581" font-size="24" fill="#222">구멍을 머리 지름만큼 키움</text>
+<text x="68" y="611" font-size="24" fill="#222">05가 안 맞음 → 가장자리 글루건</text>
+<text x="50" y="668" font-size="26" font-weight="bold" fill="#1f2933">나) 전장 박스 뒤 벽 구멍</text>
+<rect x="50" y="682" width="410" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
+<text x="68" y="719" font-size="27" font-weight="bold" fill="#15803d">11mm 이하</text>
+<text x="68" y="751" font-size="24" fill="#222">Ø16 그대로</text>
+<rect x="50" y="774" width="410" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="68" y="811" font-size="27" font-weight="bold" fill="#e8590c">11mm보다 큼</text>
+<text x="68" y="843" font-size="24" fill="#222">머리 지름 + 5mm로 넓힘</text>
+<text x="68" y="873" font-size="24" fill="#222">(②·④ 두 가닥 약 5mm와 함께)</text>
+<rect x="510" y="110" width="470" height="800" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="528" y="156" font-size="28" font-weight="bold" fill="#1f2933">② 하네스 스위치 SW1(P73)</text>
+<rect x="646" y="236" width="198" height="178" fill="#555" stroke="#222" stroke-width="3" rx="8"/>
+<rect x="660" y="250" width="170" height="150" fill="#222" stroke="#222" stroke-width="3" rx="6"/>
+<rect x="678" y="264" width="134" height="61" fill="#4a4f57" stroke="#777" stroke-width="3" rx="4"/>
+<text x="745" y="308" font-size="36" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
+<text x="745" y="378" font-size="32" text-anchor="middle" font-weight="bold" fill="#bbb">O</text>
+<line x1="646" y1="414" x2="646" y2="460" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="844" y1="414" x2="844" y2="460" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="647" y1="454" x2="843" y2="454" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
+<text x="745" y="445" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">가로 ?</text>
+<line x1="646" y1="236" x2="604" y2="236" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="646" y1="414" x2="604" y2="414" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="610" y1="237" x2="610" y2="413" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
+<text x="602" y="333.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">세로 ?</text>
+<text x="745" y="520" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">&#x27;I&#x27;가 위로 오게 든 채로 잼</text>
+<text x="745" y="560" font-size="24" text-anchor="middle" fill="#52606d">보통 약 19×13mm (추정)</text>
+<text x="745" y="592" font-size="24" text-anchor="middle" fill="#52606d">— 꼭 직접 잽니다</text>
+<rect x="540" y="630" width="410" height="172" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="558" y="667" font-size="27" font-weight="bold" fill="#e8590c">사각 구멍 크기</text>
+<text x="558" y="699" font-size="24" fill="#222">잰 가로·세로보다</text>
+<text x="558" y="729" font-size="24" fill="#222">0.5mm 작게 시작해서</text>
+<text x="558" y="759" font-size="24" fill="#222">조금씩 넓혀 &quot;딸깍&quot; 맞춤</text>
+<text x="558" y="789" font-size="24" fill="#222">(나) 뒤판 G에서</text>
+<rect x="20" y="930" width="960" height="330" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="38" y="976" font-size="28" font-weight="bold" fill="#1f2933">③ 펌프 리드 길이 — 펌프 4개 모두</text>
+<rect x="90" y="1060" width="150" height="170" fill="#f1f8ff" stroke="#222" stroke-width="3" rx="10"/>
+<rect x="110" y="1054" width="110" height="12" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="112" y="1186" width="100" height="34" fill="#868e96" stroke="#222" stroke-width="3" rx="6"/>
+<text x="162" y="1212" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">펌프</text>
+<path d="M202,1194 C230,1120 186,1090 190,1004" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194,1194 C220,1120 176,1090 180,1004" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="200" y1="1004" x2="286" y2="1004" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="220" y1="1054" x2="286" y2="1054" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="280" y1="1005" x2="280" y2="1053" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
+<text x="272" y="1037.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"></text>
+<text x="294" y="1038" font-size="26" font-weight="bold" fill="#e8590c">? cm</text>
+<rect x="370" y="1004" width="590" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
+<text x="388" y="1041" font-size="27" font-weight="bold" fill="#15803d">입구 위로 약 5cm 이상</text>
+<text x="388" y="1073" font-size="24" fill="#222">충분 (뚜껑 위로 3cm 이상 나옴 — 추정)</text>
+<rect x="370" y="1102" width="590" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="388" y="1139" font-size="27" font-weight="bold" fill="#e8590c">5cm보다 짧은 펌프가 있으면</text>
+<text x="388" y="1171" font-size="24" fill="#222">그 펌프에 &#x27;짧음&#x27; 테이프 · 학교 열풍기를 빌림</text>
+<text x="388" y="1201" font-size="24" fill="#222">솔더 슬리브 P25 2개 + AWG20 빨강·검정 각 6cm</text>
+<rect x="20" y="1276" width="960" height="100" fill="#fffbe6" stroke="#8a6d00" stroke-width="3" rx="12"/>
+<text x="500" y="1314" font-size="25" text-anchor="middle" font-weight="bold" fill="#222">메모   플러그 머리 Ø ______ mm   스위치 가로 ______ × 세로 ______ mm</text>
+<text x="500" y="1356" font-size="25" text-anchor="middle" font-weight="bold" fill="#222">리드가 짧은 펌프: 없음 / ______ 개 (&#x27;짧음&#x27; 테이프)</text>
+</svg>

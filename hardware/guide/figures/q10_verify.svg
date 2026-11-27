@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="24" markerHeight="24" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="860" fill="#fff"/>
+<text x="500" y="56" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">저장한 뒤 50 ml로 확인하기 (검증)</text>
+
+<!-- 위: 3칸 -->
+<g fill="#fff" stroke="#222" stroke-width="3">
+<rect x="30" y="90" width="285" height="220" rx="16"/>
+<rect x="358" y="90" width="285" height="220" rx="16"/>
+<rect x="686" y="90" width="285" height="220" rx="16"/>
+</g>
+<g stroke="#e8590c" stroke-width="6">
+<line x1="318" y1="200" x2="354" y2="200" marker-end="url(#ao)"/>
+<line x1="646" y1="200" x2="682" y2="200" marker-end="url(#ao)"/>
+</g>
+<!-- 칸 1: 레시피 -->
+<text x="172" y="132" text-anchor="middle" font-size="27" font-weight="bold" fill="#222">레시피</text>
+<text x="50" y="180" font-size="25" fill="#222">펌프 1</text>
+<rect x="140" y="160" width="150" height="26" rx="6" fill="#e8590c"/>
+<text x="215" y="181" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">50 ml</text>
+<text x="50" y="230" font-size="25" fill="#9aa5b1">펌프 2·3·4</text>
+<text x="290" y="230" text-anchor="end" font-size="25" fill="#9aa5b1">0</text>
+<text x="172" y="285" text-anchor="middle" font-size="24" fill="#52606d">펌프 1만 50 ml</text>
+<!-- 칸 2: 제조 -->
+<text x="500" y="132" text-anchor="middle" font-size="27" font-weight="bold" fill="#222">기기로 제조</text>
+<rect x="455" y="150" width="90" height="26" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="470" y1="176" x2="470" y2="240" stroke="#1d4ed8" stroke-width="6"/>
+<rect x="440" y="218" width="100" height="74" rx="6" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="443" y="250" width="94" height="39" fill="#bfdbfe"/>
+<path d="M540,234 C568,234 568,276 540,276" fill="none" stroke="#222" stroke-width="4"/>
+<!-- 칸 3: 읽기 -->
+<text x="828" y="132" text-anchor="middle" font-size="27" font-weight="bold" fill="#222">나온 양 읽기</text>
+<text x="828" y="215" text-anchor="middle" font-size="44" font-weight="bold" fill="#1d4ed8">? ml</text>
+<text x="828" y="285" text-anchor="middle" font-size="24" fill="#52606d">계량컵 또는 저울</text>
+
+<!-- 가운데: 합격 범위 -->
+<text x="500" y="370" text-anchor="middle" font-size="29" font-weight="bold" fill="#15803d">통과 ✔ (50 ml의 ±5%)</text>
+<rect x="80" y="390" width="245" height="54" fill="#fde2e2" stroke="#d62828" stroke-width="3"/>
+<rect x="325" y="390" width="350" height="54" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<rect x="675" y="390" width="245" height="54" fill="#fde2e2" stroke="#d62828" stroke-width="3"/>
+<text x="202" y="427" text-anchor="middle" font-size="26" font-weight="bold" fill="#d62828">적음 ✗</text>
+<text x="798" y="427" text-anchor="middle" font-size="26" font-weight="bold" fill="#d62828">많음 ✗</text>
+<line x1="500" y1="384" x2="500" y2="450" stroke="#15803d" stroke-width="3" stroke-dasharray="6 5"/>
+<g font-size="27" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="325" y="482">47.5</text>
+<text x="500" y="482">50</text>
+<text x="675" y="482">52.5</text>
+</g>
+<text x="955" y="482" text-anchor="end" font-size="24" fill="#52606d">(ml)</text>
+
+<!-- 아래: 결과 -->
+<rect x="30" y="512" width="450" height="200" rx="16" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="60" y="560" font-size="28" font-weight="bold" fill="#15803d">47.5~52.5 ml 안</text>
+<text x="60" y="606" font-size="26" fill="#222">→ 통과!</text>
+<text x="60" y="648" font-size="26" fill="#222">기록표에 적고</text>
+<text x="60" y="690" font-size="26" fill="#222">다음 펌프로</text>
+<rect x="520" y="512" width="450" height="200" rx="16" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<text x="550" y="560" font-size="28" font-weight="bold" fill="#d62828">범위 밖</text>
+<text x="550" y="606" font-size="26" fill="#222">10초 재기를 2~3번 더 해서</text>
+<text x="550" y="648" font-size="26" fill="#222">기록표에 적고</text>
+<text x="550" y="690" font-size="26" fill="#222">→ <tspan font-weight="bold">평균 ml</tspan>를 넣어 다시 저장</text>
+
+<!-- 맨 아래: 펌프 4개 -->
+<text x="40" y="784" font-size="27" font-weight="bold" fill="#222">펌프</text>
+<rect x="110" y="745" width="70" height="60" rx="10" fill="#15803d"/>
+<g fill="#fff" stroke="#9aa5b1" stroke-width="3">
+<rect x="195" y="745" width="70" height="60" rx="10"/>
+<rect x="280" y="745" width="70" height="60" rx="10"/>
+<rect x="365" y="745" width="70" height="60" rx="10"/>
+</g>
+<g font-size="28" font-weight="bold" text-anchor="middle">
+<text x="145" y="786" fill="#fff">1 ✔</text>
+<text x="230" y="786" fill="#52606d">2</text>
+<text x="315" y="786" fill="#52606d">3</text>
+<text x="400" y="786" fill="#52606d">4</text>
+</g>
+<text x="460" y="772" font-size="25" fill="#222">4개 모두 하면</text>
+<text x="460" y="806" font-size="25" fill="#222">'캘리브레이션 전' 배너가 사라짐</text>
+</svg>

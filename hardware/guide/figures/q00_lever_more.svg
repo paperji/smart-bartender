@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 980" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="980" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">레버 커넥터 4종 — 안의 구멍은 모두 이어져 있음</text>
+<rect x="40" y="104" width="96" height="62" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="3"/>
+<line x1="58" y1="144" x2="118" y2="144" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<rect x="53" y="88" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="68" cy="144" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="93" y="88" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="108" cy="144" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<text x="400" y="130" font-size="28" font-weight="bold" fill="#1f2933">PCT-412 · 2구</text>
+<text x="400" y="164" font-size="24" fill="#3e4c59">두 선을 1:1로 이음 (전원부 · 앞판)</text>
+<rect x="40" y="196" width="136" height="62" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="3"/>
+<line x1="58" y1="236" x2="158" y2="236" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<rect x="53" y="180" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="68" cy="236" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="93" y="180" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="108" cy="236" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="133" y="180" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="148" cy="236" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<text x="400" y="222" font-size="28" font-weight="bold" fill="#1f2933">PCT-413 · 3구</text>
+<text x="400" y="256" font-size="24" fill="#3e4c59">세 선을 한 점에 (펌프 모듈 — 3단계)</text>
+<rect x="40" y="288" width="216" height="62" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="3"/>
+<line x1="58" y1="328" x2="238" y2="328" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<rect x="53" y="272" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="68" cy="328" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="93" y="272" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="108" cy="328" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="133" y="272" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="148" cy="328" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="173" y="272" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="188" cy="328" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="213" y="272" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="228" cy="328" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<text x="400" y="314" font-size="28" font-weight="bold" fill="#1f2933">PCT-415 · 5구</text>
+<text x="400" y="348" font-size="24" fill="#3e4c59">다섯 선을 한 점에 (앞판 GND 모음)</text>
+<rect x="40" y="380" width="336" height="62" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="3"/>
+<line x1="58" y1="420" x2="358" y2="420" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<rect x="53" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="68" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="93" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="108" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="133" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="148" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="173" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="188" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="213" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="228" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="253" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="268" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="293" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="308" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<rect x="333" y="364" width="30" height="16" rx="4" fill="#f08c00" stroke="#a35200" stroke-width="2"/>
+<circle cx="348" cy="420" r="9" fill="#334e68" stroke="#c87533" stroke-width="3"/>
+<text x="400" y="406" font-size="28" font-weight="bold" fill="#1f2933">PCT-418 · 8구</text>
+<text x="400" y="440" font-size="24" fill="#3e4c59">분배기: 한 선의 전기를 나머지 7구로</text>
+<text x="40" y="490" font-size="24" fill="#3e4c59">구리색 줄 = 안에서 이어진 금속 · 8구는 TB1(+5V) · TB2(GND) · TB3(3V3)</text>
+<text x="40" y="532" font-size="26" font-weight="bold" fill="#d62828">한 구멍에 한 가닥만! (두 가닥을 함께 조이는 곳은 J1 − 나사 하나뿐)</text>
+<rect x="20" y="565" width="960" height="395" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="40" y="611" font-size="28" font-weight="bold" fill="#1f2933">가는 선(듀폰선 · 펌프 리드)이 헐겁게 물릴 때 — 접어 넣기</text>
+<circle cx="64" cy="661" r="22" fill="#e8590c"/>
+<text x="64" y="671.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="96" y="670" font-size="24" font-weight="bold" fill="#1f2933">두 배 길이로 벗김</text>
+<circle cx="374" cy="661" r="22" fill="#e8590c"/>
+<text x="374" y="671.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="406" y="670" font-size="24" font-weight="bold" fill="#1f2933">반으로 접어 꼬기</text>
+<circle cx="684" cy="661" r="22" fill="#e8590c"/>
+<text x="684" y="671.8" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="716" y="670" font-size="24" font-weight="bold" fill="#1f2933">끝까지 넣고 레버 내림</text>
+<rect x="60" y="756" width="130" height="18" rx="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="190" y="761" width="110" height="8" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<line x1="190" y1="797" x2="300" y2="797" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="245" y="829" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">18~22mm</text>
+<rect x="370" y="756" width="130" height="18" rx="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<path d="M 500 762 L 556 762 Q 566 762 566 768 Q 566 774 556 774 L 500 774" fill="none" stroke="#c87533" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="500" y1="797" x2="560" y2="797" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="530" y="829" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">9~10mm</text>
+<g transform="translate(790 713) scale(0.95)">
+<rect x="-90" y="33" width="90" height="22" rx="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="0" y="35" width="134" height="18" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<rect x="0" y="0" width="160" height="76" rx="10" fill="#dceaf8" stroke="#52606d" stroke-width="3" fill-opacity="0.45"/>
+<line x1="138" y1="10" x2="138" y2="66" stroke="#7b8794" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<g transform="rotate(0 150 -2)">
+<rect x="28" y="-14" width="124" height="20" rx="8" fill="#f08c00" stroke="#a35200" stroke-width="3"/>
+</g>
+<circle cx="150" cy="-4" r="5" fill="#a35200"/>
+</g>
+<text x="40" y="895" font-size="24" fill="#3e4c59"><tspan x="40" dy="0">들어가는 길이는 같고 굵기만 두 배가 됩니다.</tspan><tspan x="40" dy="34">먼저 접지 않고 넣어 당겨 보고, 빠질 때만 접습니다.</tspan></text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 930" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="930" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">절연테이프 감기 (수축튜브 대신, P79)</text>
+<rect x="20" y="80" width="470" height="405" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="60" cy="120" r="22" fill="#e8590c"/>
+<text x="60" y="130.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="92" y="130" font-size="28" font-weight="bold" fill="#1f2933">살짝 당겨 늘리며 감기</text>
+<rect x="510" y="80" width="470" height="405" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="120" r="22" fill="#e8590c"/>
+<text x="550" y="130.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="582" y="130" font-size="28" font-weight="bold" fill="#1f2933">반씩 겹쳐 2~3겹</text>
+<rect x="20" y="505" width="470" height="405" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="60" cy="545" r="22" fill="#e8590c"/>
+<text x="60" y="555.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="92" y="555" font-size="28" font-weight="bold" fill="#1f2933">끝은 가위로 자르고 꾹</text>
+<rect x="510" y="505" width="470" height="405" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="545" r="22" fill="#e8590c"/>
+<text x="550" y="555.08" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="582" y="555" font-size="28" font-weight="bold" fill="#1f2933">3단계: 덩어리째 감기</text>
+<rect x="60" y="308" width="150" height="24" rx="4" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="300" y="308" width="150" height="24" rx="4" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="210" y="313" width="90" height="14" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
+<polygon points="180,304 202,304 214,336 192,336" fill="#2b2b2b" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="198,304 220,304 232,336 210,336" fill="#2b2b2b" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="216,304 238,304 250,336 228,336" fill="#2b2b2b" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="390" cy="210" r="46" fill="#2b2b2b" stroke="#000" stroke-width="2"/>
+<circle cx="390" cy="210" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M 350 232 L 226 306" fill="none" stroke="#2b2b2b" stroke-width="20" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="256" y1="232" x2="320" y2="198" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="60" y="200" font-size="26" font-weight="bold" fill="#e8590c">살짝 당김</text>
+<text x="44" y="400" font-size="24" fill="#1f2933"><tspan x="44" dy="0">늘어난 테이프가 다시 줄어들며</tspan><tspan x="44" dy="32">꽉 조입니다.</tspan></text>
+<rect x="540" y="268" width="410" height="24" rx="4" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<polygon points="630,262 660,262 672,298 642,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="648,262 678,262 690,298 660,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="666,262 696,262 708,298 678,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="684,262 714,262 726,298 696,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="702,262 732,262 744,298 714,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="720,262 750,262 762,298 732,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="738,262 768,262 780,298 750,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="756,262 786,262 798,298 768,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="774,262 804,262 816,298 786,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="792,262 822,262 834,298 804,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="810,262 840,262 852,298 822,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="828,262 858,262 870,298 840,298" fill="#2b2b2b" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="690" y="246" width="100" height="68" rx="6" fill="none" stroke="#c87533" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="740" y="236" font-size="24" font-weight="bold" fill="#7a4416" text-anchor="middle">금속 부분</text>
+<line x1="638" y1="324" x2="690" y2="324" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<line x1="790" y1="324" x2="850" y2="324" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="664" y="356" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">1cm</text>
+<text x="820" y="356" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">1cm</text>
+<text x="534" y="400" font-size="24" fill="#1f2933"><tspan x="534" dy="0">한 바퀴마다 반씩 겹치게 2~3겹,</tspan><tspan x="534" dy="32">금속보다 양쪽 1cm씩 더 감습니다.</tspan></text>
+<rect x="50" y="683" width="300" height="24" rx="4" fill="#d62828" stroke="#8f1b1b" stroke-width="2"/>
+<rect x="110" y="677" width="200" height="36" rx="6" fill="#2b2b2b"/>
+<polygon points="310,677 340,665 346,693 310,713" fill="#444"/>
+<circle cx="434" cy="635" r="14" fill="none" stroke="#52606d" stroke-width="5"/>
+<circle cx="446" cy="663" r="14" fill="none" stroke="#52606d" stroke-width="5"/>
+<line x1="424" y1="645" x2="350" y2="677" stroke="#52606d" stroke-width="6" stroke-linecap="round"/>
+<line x1="432" y1="667" x2="350" y2="657" stroke="#52606d" stroke-width="6" stroke-linecap="round"/>
+<line x1="210" y1="615" x2="210" y2="669" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="230" y="639" font-size="28" font-weight="bold" fill="#e8590c">꾹</text>
+<rect x="120" y="673" width="10" height="44" rx="2" fill="#f1f3f5" stroke="#52606d" stroke-width="2"/>
+<text x="80" y="765" font-size="24" fill="#3e4c59">↑ 들뜨면 케이블타이 한 번</text>
+<text x="44" y="825" font-size="24" fill="#1f2933"><tspan x="44" dy="0">손으로 뜯으면 늘어나 들뜹니다.</tspan><tspan x="44" dy="32">가위로 자르고 손가락으로 꾹 누름.</tspan></text>
+<rect x="540" y="805" width="410" height="22" rx="4" fill="#9aa5b1" stroke="#52606d" stroke-width="2"/>
+<text x="745" y="857" font-size="24" fill="#3e4c59" text-anchor="middle">뚜껑 윗면</text>
+<rect x="620" y="655" width="90" height="60" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="2.5"/>
+<rect x="628" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="654" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="680" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="770" y="655" width="90" height="60" rx="8" fill="#dceaf8" stroke="#52606d" stroke-width="2.5"/>
+<rect x="778" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="804" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="830" y="643" width="22" height="12" rx="3" fill="#f08c00" stroke="#a35200" stroke-width="1.5"/>
+<rect x="718" y="673" width="44" height="22" rx="6" fill="#222"/>
+<rect x="752" y="673" width="7" height="22" fill="#c9d1d9"/>
+<rect x="604" y="631" width="272" height="104" rx="16" fill="#2b2b2b" fill-opacity="0.45"/>
+<text x="740" y="621" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">절연테이프로 한 덩어리</text>
+<path d="M 860 675 C 920 675, 920 605, 940 595" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 860 695 C 930 695, 932 615, 950 607" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="882" y="655" width="10" height="56" rx="2" fill="#f1f3f5" stroke="#52606d" stroke-width="2"/>
+<line x1="695" y1="735" x2="695" y2="805" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="810" y1="735" x2="810" y2="805" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="570" y1="739" x2="570" y2="803" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="582" y="781" font-size="24" font-weight="bold" fill="#e8590c">1~2cm</text>
+<text x="920" y="595" font-size="24" fill="#3e4c59" text-anchor="end">연장선</text>
+<text x="534" y="889" font-size="24" fill="#1f2933"><tspan x="534" dy="0">커넥터 2개 + 다이오드를 함께 감음</tspan></text>
+</svg>

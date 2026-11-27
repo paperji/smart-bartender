@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1375" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<title>ESP32 핀 위치</title>
+<rect x="0" y="0" width="1000" height="1375" fill="#fff"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">ESP32 DevKitC 핀 — 이 기기에서 쓰는 핀</text>
+<text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">위에서 본 모습 · 안테나 위, USB 아래 · 위에서부터 1, 2, 3 …</text>
+<text x="30.0" y="122.0" font-size="24" fill="#444" text-anchor="start">J2 = 왼쪽 줄, J3 = 오른쪽 줄. 동그라미 = 전선 번호, 회색 = 안 씀.</text>
+<rect x="395.0" y="165.0" width="210.0" height="1060.0" rx="10" fill="#1f2937" stroke="#0b1220" stroke-width="3"/>
+<rect x="425.0" y="177.0" width="150.0" height="90.0" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="500.0" y="231.0" font-size="24" fill="#334155" text-anchor="middle" font-weight="bold">안테나</text>
+<text x="500.0" y="665.0" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="500.0" y="701.0" font-size="24" fill="#e5e7eb" text-anchor="middle">DevKitC</text>
+<rect x="474.0" y="1215.0" width="52.0" height="34.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+<text x="500.0" y="1279.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">USB (박스 안에서는 앞 벽 쪽)</text>
+<text x="399.0" y="155.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">J2</text>
+<text x="601.0" y="155.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">J3</text>
+<circle cx="411.0" cy="300.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="300.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="308.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">1</text>
+<text x="383.0" y="308.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">3V3</text>
+<circle cx="253.0" cy="300.0" r="23" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="253.0" y="308.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">10</text>
+<text x="225.0" y="308.0" font-size="24" fill="#222" text-anchor="end">TB3-2 · 3V3 나눔</text>
+<circle cx="589.0" cy="300.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="589.0" cy="300.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="569.0" y="308.0" font-size="24" fill="#fff" text-anchor="end" font-weight="bold">1</text>
+<text x="617.0" y="308.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">GND</text>
+<circle cx="747.0" cy="300.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="747.0" y="308.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="775.0" y="308.0" font-size="24" fill="#222" text-anchor="start">J1 − (별형 접지)</text>
+<circle cx="411.0" cy="350.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="358.0" font-size="24" fill="#9ca3af" text-anchor="start">2</text>
+<text x="383.0" y="358.0" font-size="24" fill="#9ca3af" text-anchor="end">EN</text>
+<circle cx="589.0" cy="350.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="589.0" cy="350.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="569.0" y="358.0" font-size="24" fill="#fff" text-anchor="end" font-weight="bold">2</text>
+<text x="617.0" y="358.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">GPIO23</text>
+<circle cx="747.0" cy="350.0" r="23" fill="#fff" stroke="#e0a800" stroke-width="4"/>
+<text x="747.0" y="358.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">30</text>
+<text x="775.0" y="358.0" font-size="24" fill="#222" text-anchor="start">부저 I/O</text>
+<circle cx="411.0" cy="400.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="408.0" font-size="24" fill="#9ca3af" text-anchor="start">3</text>
+<text x="383.0" y="408.0" font-size="24" fill="#9ca3af" text-anchor="end">VP</text>
+<circle cx="589.0" cy="400.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="408.0" font-size="24" fill="#9ca3af" text-anchor="end">3</text>
+<text x="617.0" y="408.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO22</text>
+<circle cx="411.0" cy="450.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="458.0" font-size="24" fill="#9ca3af" text-anchor="start">4</text>
+<text x="383.0" y="458.0" font-size="24" fill="#9ca3af" text-anchor="end">VN</text>
+<circle cx="589.0" cy="450.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="458.0" font-size="24" fill="#9ca3af" text-anchor="end">4</text>
+<text x="617.0" y="458.0" font-size="24" fill="#9ca3af" text-anchor="start">TX</text>
+<circle cx="411.0" cy="500.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="508.0" font-size="24" fill="#9ca3af" text-anchor="start">5</text>
+<text x="383.0" y="508.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO34</text>
+<circle cx="589.0" cy="500.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="508.0" font-size="24" fill="#9ca3af" text-anchor="end">5</text>
+<text x="617.0" y="508.0" font-size="24" fill="#9ca3af" text-anchor="start">RX</text>
+<circle cx="411.0" cy="550.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="558.0" font-size="24" fill="#9ca3af" text-anchor="start">6</text>
+<text x="383.0" y="558.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO35</text>
+<circle cx="589.0" cy="550.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="558.0" font-size="24" fill="#9ca3af" text-anchor="end">6</text>
+<text x="617.0" y="558.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO21</text>
+<circle cx="411.0" cy="600.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="600.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="608.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">7</text>
+<text x="383.0" y="608.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">GPIO32</text>
+<circle cx="253.0" cy="600.0" r="23" fill="#fff" stroke="#e0a800" stroke-width="4"/>
+<text x="253.0" y="608.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">14</text>
+<text x="225.0" y="608.0" font-size="24" fill="#222" text-anchor="end">릴레이 IN3 · 펌프 3</text>
+<circle cx="589.0" cy="600.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="589.0" cy="600.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="569.0" y="608.0" font-size="24" fill="#fff" text-anchor="end" font-weight="bold">7</text>
+<text x="617.0" y="608.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">GND</text>
+<circle cx="747.0" cy="600.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="747.0" y="608.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">31</text>
+<text x="775.0" y="608.0" font-size="24" fill="#222" text-anchor="start">앞판 GND 모음</text>
+<circle cx="411.0" cy="650.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="650.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="658.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">8</text>
+<text x="383.0" y="658.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">GPIO33</text>
+<circle cx="253.0" cy="650.0" r="23" fill="#fff" stroke="#7e22ce" stroke-width="4"/>
+<text x="253.0" y="658.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">15</text>
+<text x="225.0" y="658.0" font-size="24" fill="#222" text-anchor="end">릴레이 IN4 · 펌프 4</text>
+<circle cx="589.0" cy="650.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="658.0" font-size="24" fill="#9ca3af" text-anchor="end">8</text>
+<text x="617.0" y="658.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO19</text>
+<text x="775.0" y="658.0" font-size="24" fill="#9ca3af" text-anchor="start">확장 펌프 8</text>
+<circle cx="411.0" cy="700.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="start">9</text>
+<text x="383.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO25</text>
+<text x="225.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="end">확장 펌프 5</text>
+<circle cx="589.0" cy="700.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="end">9</text>
+<text x="617.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO18</text>
+<text x="775.0" y="708.0" font-size="24" fill="#9ca3af" text-anchor="start">확장 펌프 7</text>
+<circle cx="411.0" cy="750.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="750.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="758.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">10</text>
+<text x="383.0" y="758.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">GPIO26</text>
+<circle cx="253.0" cy="750.0" r="23" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<text x="253.0" y="758.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">12</text>
+<text x="225.0" y="758.0" font-size="24" fill="#222" text-anchor="end">릴레이 IN1 · 펌프 1</text>
+<circle cx="589.0" cy="750.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="758.0" font-size="24" fill="#9ca3af" text-anchor="end">10</text>
+<text x="617.0" y="758.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO5</text>
+<circle cx="411.0" cy="800.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="800.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="808.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">11</text>
+<text x="383.0" y="808.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">GPIO27</text>
+<circle cx="253.0" cy="800.0" r="23" fill="#fff" stroke="#15803d" stroke-width="4"/>
+<text x="253.0" y="808.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">13</text>
+<text x="225.0" y="808.0" font-size="24" fill="#222" text-anchor="end">릴레이 IN2 · 펌프 2</text>
+<circle cx="589.0" cy="800.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="808.0" font-size="24" fill="#9ca3af" text-anchor="end">11</text>
+<text x="617.0" y="808.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO17</text>
+<circle cx="411.0" cy="850.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="858.0" font-size="24" fill="#9ca3af" text-anchor="start">12</text>
+<text x="383.0" y="858.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO14</text>
+<circle cx="589.0" cy="850.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="858.0" font-size="24" fill="#9ca3af" text-anchor="end">12</text>
+<text x="617.0" y="858.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO16</text>
+<circle cx="411.0" cy="900.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="908.0" font-size="24" fill="#9ca3af" text-anchor="start">13</text>
+<text x="383.0" y="908.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO12</text>
+<circle cx="589.0" cy="900.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="589.0" cy="900.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="569.0" y="908.0" font-size="24" fill="#fff" text-anchor="end" font-weight="bold">13</text>
+<text x="617.0" y="908.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">GPIO4</text>
+<circle cx="747.0" cy="900.0" r="23" fill="#fff" stroke="#e0a800" stroke-width="4"/>
+<text x="747.0" y="908.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">33</text>
+<text x="775.0" y="908.0" font-size="24" fill="#222" text-anchor="start">버튼 SW2</text>
+<circle cx="411.0" cy="950.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="950.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="958.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">14</text>
+<text x="383.0" y="958.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">GND</text>
+<circle cx="253.0" cy="950.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="253.0" y="958.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">16</text>
+<text x="225.0" y="958.0" font-size="24" fill="#222" text-anchor="end">릴레이 GND</text>
+<circle cx="589.0" cy="950.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="958.0" font-size="24" fill="#9ca3af" text-anchor="end">14</text>
+<text x="617.0" y="958.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO0</text>
+<circle cx="411.0" cy="1000.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="1008.0" font-size="24" fill="#9ca3af" text-anchor="start">15</text>
+<text x="383.0" y="1008.0" font-size="24" fill="#9ca3af" text-anchor="end">GPIO13</text>
+<text x="225.0" y="1008.0" font-size="24" fill="#9ca3af" text-anchor="end">확장 펌프 6</text>
+<circle cx="589.0" cy="1000.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="589.0" cy="1000.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="569.0" y="1008.0" font-size="24" fill="#fff" text-anchor="end" font-weight="bold">15</text>
+<text x="617.0" y="1008.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">GPIO2</text>
+<circle cx="747.0" cy="1000.0" r="23" fill="#fff" stroke="#e0a800" stroke-width="4"/>
+<text x="747.0" y="1008.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">35</text>
+<text x="775.0" y="1008.0" font-size="24" fill="#222" text-anchor="start">R1 → LED 긴 다리</text>
+<circle cx="411.0" cy="1050.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="1058.0" font-size="24" fill="#9ca3af" text-anchor="start">16</text>
+<text x="383.0" y="1058.0" font-size="24" fill="#9ca3af" text-anchor="end">D2</text>
+<circle cx="589.0" cy="1050.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="1058.0" font-size="24" fill="#9ca3af" text-anchor="end">16</text>
+<text x="617.0" y="1058.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO15</text>
+<circle cx="411.0" cy="1100.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="1108.0" font-size="24" fill="#9ca3af" text-anchor="start">17</text>
+<text x="383.0" y="1108.0" font-size="24" fill="#9ca3af" text-anchor="end">D3</text>
+<circle cx="589.0" cy="1100.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="1108.0" font-size="24" fill="#9ca3af" text-anchor="end">17</text>
+<text x="617.0" y="1108.0" font-size="24" fill="#9ca3af" text-anchor="start">D1</text>
+<circle cx="411.0" cy="1150.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="431.0" y="1158.0" font-size="24" fill="#9ca3af" text-anchor="start">18</text>
+<text x="383.0" y="1158.0" font-size="24" fill="#9ca3af" text-anchor="end">CMD</text>
+<circle cx="589.0" cy="1150.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="1158.0" font-size="24" fill="#9ca3af" text-anchor="end">18</text>
+<text x="617.0" y="1158.0" font-size="24" fill="#9ca3af" text-anchor="start">D0</text>
+<circle cx="411.0" cy="1200.0" r="9" fill="#d4a017" stroke="#5b4a12" stroke-width="1.5"/>
+<circle cx="411.0" cy="1200.0" r="15" fill="none" stroke="#e8590c" stroke-width="3"/>
+<text x="431.0" y="1208.0" font-size="24" fill="#fff" text-anchor="start" font-weight="bold">19</text>
+<text x="383.0" y="1208.0" font-size="26" fill="#222" text-anchor="end" font-weight="bold">5V</text>
+<circle cx="253.0" cy="1200.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="253.0" y="1208.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="225.0" y="1208.0" font-size="24" fill="#222" text-anchor="end">TB1-7 · USB 땐 뺌</text>
+<circle cx="589.0" cy="1200.0" r="9" fill="#8a7a4a" stroke="#5b4a12" stroke-width="1.5"/>
+<text x="569.0" y="1208.0" font-size="24" fill="#9ca3af" text-anchor="end">19</text>
+<text x="617.0" y="1208.0" font-size="24" fill="#9ca3af" text-anchor="start">CLK</text>
+<line x1="275.0" y1="1036.0" x2="275.0" y2="1164.0" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round"/>
+<text x="261.0" y="1108.0" font-size="24" fill="#9ca3af" text-anchor="end">플래시용 · 안 씀</text>
+<line x1="717.0" y1="1086.0" x2="717.0" y2="1214.0" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round"/>
+<text x="731.0" y="1158.0" font-size="24" fill="#9ca3af" text-anchor="start">플래시용 · 안 씀</text>
+<text x="30.0" y="1322.0" font-size="24" fill="#222" text-anchor="start">확장보드 단자에도 같은 이름이 인쇄되어 있습니다 — 이름을 보고 꽂습니다.</text>
+<text x="30.0" y="1356.0" font-size="24" fill="#b91c1c" text-anchor="start" font-weight="bold">32·33 이 26·27 보다 안테나 쪽(위)에 있습니다.</text>
+</svg>

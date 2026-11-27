@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1180" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1180" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">다) 전장 박스 — 벽 구멍 4개 · 속판 구멍 4개</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">위에서 본 모습 (뚜껑 열고) · 긴 벽(200mm)이 앞·뒤, 짧은 벽(150mm)이 왼쪽·오른쪽</text>
+<rect x="220" y="190" width="520" height="390" fill="#e9ecef" stroke="#222" stroke-width="4" rx="10"/>
+<rect x="232" y="202" width="496" height="366" fill="#fff" stroke="#222" stroke-width="3" rx="4"/>
+<rect x="246" y="216" width="468" height="338" fill="#fafafa" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="10 7"/>
+<rect x="264" y="234" width="210" height="150" fill="#cfe0fb" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="280" y="264" width="38" height="56" fill="#4c6ef5" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="328" y="264" width="38" height="56" fill="#4c6ef5" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="376" y="264" width="38" height="56" fill="#4c6ef5" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="424" y="264" width="38" height="56" fill="#4c6ef5" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="274" cy="244" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<circle cx="464" cy="244" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<circle cx="274" cy="374" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<circle cx="464" cy="374" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="369" y="352" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d4ed8">릴레이</text>
+<rect x="520" y="310" width="186" height="236" fill="#d3f9d8" stroke="#15803d" stroke-width="3"/>
+<rect x="560" y="340" width="106" height="170" fill="#2b8a3e" stroke="#15803d" stroke-width="3"/>
+<text x="613" y="418" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">ESP32</text>
+<text x="613" y="450" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">+확장</text>
+<rect x="598" y="530" width="30" height="22" fill="#adb5bd" stroke="#222" stroke-width="3"/>
+<text x="590" y="546" font-size="24" text-anchor="end" font-weight="bold" fill="#15803d">USB</text>
+<rect x="580" y="230" width="104" height="60" fill="#2f9e44" stroke="#15803d" stroke-width="3"/>
+<text x="632" y="269" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">J1</text>
+<rect x="264" y="450" width="72" height="70" fill="#fff" stroke="#555" stroke-width="3"/>
+<text x="300" y="493" font-size="24" text-anchor="middle" font-weight="bold" fill="#555">TB1</text>
+<rect x="346" y="450" width="72" height="70" fill="#fff" stroke="#555" stroke-width="3"/>
+<text x="382" y="493" font-size="24" text-anchor="middle" font-weight="bold" fill="#555">TB2</text>
+<rect x="428" y="450" width="72" height="70" fill="#fff" stroke="#555" stroke-width="3"/>
+<text x="464" y="493" font-size="24" text-anchor="middle" font-weight="bold" fill="#555">TB3</text>
+<circle cx="220" cy="300" r="15.6" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<circle cx="740" cy="300" r="15.6" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<circle cx="542.4" cy="190" r="20.8" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<circle cx="682.8" cy="580" r="13" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<text x="20" y="282" font-size="26" font-weight="bold" fill="#222">왼쪽 벽</text>
+<text x="20" y="314" font-size="28" font-weight="bold" fill="#e8590c">Ø12</text>
+<text x="20" y="346" font-size="24" fill="#52606d">펌프 1·2 선</text>
+<text x="770" y="282" font-size="26" font-weight="bold" fill="#222">오른쪽 벽</text>
+<text x="770" y="314" font-size="28" font-weight="bold" fill="#e8590c">Ø12</text>
+<text x="770" y="346" font-size="24" fill="#52606d">펌프 3·4 선</text>
+<line x1="564.4" y1="182" x2="770" y2="160" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="776" y="156" font-size="26" font-weight="bold" fill="#1f2933">뒤 벽 Ø16</text>
+<text x="776" y="186" font-size="24" fill="#52606d">어댑터 선 ①</text>
+<text x="776" y="214" font-size="24" fill="#52606d">+ ②·④</text>
+<text x="230" y="174" font-size="24" font-weight="bold" fill="#52606d">뒤 (뒤판 G 쪽)</text>
+<line x1="698.8" y1="590" x2="770" y2="610" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="776" y="598" font-size="26" font-weight="bold" fill="#1f2933">앞 벽 Ø10</text>
+<text x="776" y="628" font-size="24" fill="#52606d">앞판 선 ㉙~㊱</text>
+<text x="230" y="616" font-size="24" font-weight="bold" fill="#52606d">앞 (앞판 F 쪽)</text>
+<text x="420" y="652" font-size="24" text-anchor="middle" fill="#52606d">주황 동그라미 = 벽 구멍 · 위치는 예(선이 오는 쪽)</text>
+<rect x="20" y="680" width="470" height="480" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="38" y="726" font-size="28" font-weight="bold" fill="#1f2933">벽 구멍 높이</text>
+<rect x="70" y="800" width="370" height="185" fill="#e9ecef" stroke="#222" stroke-width="4" rx="8"/>
+<circle cx="255" cy="948" r="16" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<line x1="272" y1="948" x2="326" y2="948" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="320" y1="949" x2="320" y2="984" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="328" y="975.1" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">약 20</text>
+<text x="255" y="855" font-size="24" text-anchor="middle" fill="#52606d">박스 벽 (옆에서)</text>
+<line x1="60" y1="985" x2="450" y2="985" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<text x="255" y="1030" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">바닥에서 약 20mm</text>
+<text x="255" y="1072" font-size="26" text-anchor="middle" font-weight="bold" fill="#d62828">바닥에는 구멍 없음</text>
+<text x="255" y="1106" font-size="24" text-anchor="middle" fill="#52606d">(9단계에서 벨크로로 붙임)</text>
+<text x="255" y="1140" font-size="24" text-anchor="middle" fill="#52606d">선택: 볼트 고정만 뒤 모서리 Ø3.5 ×2</text>
+<rect x="510" y="680" width="470" height="480" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="528" y="726" font-size="28" font-weight="bold" fill="#1f2933">속판 — 릴레이 구멍 4개</text>
+<rect x="576" y="776" width="229" height="176.4" fill="#cfe0fb" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="600" cy="800" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="585" y1="800" x2="615" y2="800" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="600" y1="785" x2="600" y2="815" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="781" cy="800" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="766" y1="800" x2="796" y2="800" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="781" y1="785" x2="781" y2="815" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="600" cy="928.4" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="585" y1="928.4" x2="615" y2="928.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="600" y1="913.4" x2="600" y2="943.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="781" cy="928.4" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="766" y1="928.4" x2="796" y2="928.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="781" y1="913.4" x2="781" y2="943.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="600" y1="940.4" x2="600" y2="994.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="781" y1="940.4" x2="781" y2="994.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="601" y1="988.4" x2="780" y2="988.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="690.5" y="979.4" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">약 69.6</text>
+<line x1="793" y1="800" x2="839" y2="800" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="793" y1="928.4" x2="839" y2="928.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="833" y1="801" x2="833" y2="927.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="841" y="872.9" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">약 49.4</text>
+<text x="690.5" y="874.2" font-size="28" text-anchor="middle" font-weight="bold" fill="#1d4ed8">릴레이</text>
+<text x="540" y="1070" font-size="24" fill="#222">① 속판 위 자리에 릴레이를 대고</text>
+<text x="540" y="1104" font-size="24" fill="#222">② 고정 구멍 4곳을 연필로</text>
+<text x="540" y="1138" font-size="24" font-weight="bold" fill="#e8590c">③ Ø3.5로 뚫음</text>
+</svg>

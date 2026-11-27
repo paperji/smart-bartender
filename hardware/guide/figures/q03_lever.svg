@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1080" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1080" fill="#ffffff"/>
+<text x="30.0" y="52.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">① 다이오드 1N4007 준비</tspan></text>
+<line x1="150.0" y1="178.0" x2="330.0" y2="178.0" stroke="#c3cad1" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 9"/>
+<line x1="670.0" y1="178.0" x2="850.0" y2="178.0" stroke="#c3cad1" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 9"/>
+<line x1="330.0" y1="178.0" x2="400.0" y2="178.0" stroke="#8c96a0" stroke-width="6" stroke-linecap="round"/>
+<line x1="600.0" y1="178.0" x2="670.0" y2="178.0" stroke="#8c96a0" stroke-width="6" stroke-linecap="round"/>
+<rect x="400.0" y="148.0" width="200.0" height="60.0" rx="10" fill="#222222" stroke="none" stroke-width="0"/>
+<rect x="410.0" y="148.0" width="28.0" height="60.0" rx="0" fill="#d5dbe1" stroke="none" stroke-width="0"/>
+<circle cx="466.0" cy="178.0" r="11.0" fill="#d62828" stroke="#ffffff" stroke-width="2"/>
+<line x1="317.0" y1="161.0" x2="343.0" y2="195.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="317.0" y1="195.0" x2="343.0" y2="161.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="657.0" y1="161.0" x2="683.0" y2="195.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="657.0" y1="195.0" x2="683.0" y2="161.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="330.0" y1="118.0" x2="400.0" y2="118.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="330.0" y1="106.0" x2="330.0" y2="130.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="400.0" y1="106.0" x2="400.0" y2="130.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="365.0" y="106.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="365.0" dy="0.0">12mm</tspan></text>
+<line x1="600.0" y1="118.0" x2="670.0" y2="118.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="600.0" y1="106.0" x2="600.0" y2="130.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="670.0" y1="106.0" x2="670.0" y2="130.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="635.0" y="106.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="635.0" dy="0.0">12mm</tspan></text>
+<text x="240.0" y="160.0" font-size="24" font-weight="normal" fill="#7b8794" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="240.0" dy="0.0">잘라 냄</tspan></text>
+<text x="760.0" y="160.0" font-size="24" font-weight="normal" fill="#7b8794" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="760.0" dy="0.0">잘라 냄</tspan></text>
+<line x1="424.0" y1="212.0" x2="330.0" y2="246.0" stroke="#3e4c59" stroke-width="3" stroke-linecap="round"/>
+<text x="320.0" y="268.0" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="320.0" dy="0.0">은색 띠 = 캐소드</tspan></text>
+<line x1="470.0" y1="192.0" x2="560.0" y2="246.0" stroke="#3e4c59" stroke-width="3" stroke-linecap="round"/>
+<text x="566.0" y="268.0" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="566.0" dy="0.0">띠 쪽에 빨간 점을 찍음</tspan></text>
+<text x="30.0" y="318.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">두 다리를 12mm만 남기고 니퍼로 자름 (점선은 잘라 낼 부분)</tspan></text>
+<line x1="20.0" y1="345.0" x2="980.0" y2="345.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="395.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">② 레버 커넥터 2개에 꽂기 — 펌프 자리는 비워 둠</tspan></text>
+<rect x="720.0" y="640.0" width="245.0" height="42.0" rx="10" fill="#e9ecef" stroke="#adb5bd" stroke-width="2"/>
+<polyline points="583.0,560.0 583.0,650.0 958.0,650.0" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="583.0,760.0 583.0,672.0 958.0,672.0" fill="none" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.0" y="712.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="652.0" dy="0.0">5cm 가름</tspan></text>
+<text x="962.0" y="628.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="962.0" dy="0.0">→ 박스 쪽 끝 (70cm)</tspan></text>
+<text x="598.0" y="605.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="598.0" dy="0.0">연장선 빨강</tspan></text>
+<text x="598.0" y="752.0" font-size="24" font-weight="bold" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="598.0" dy="0.0">연장선 검정</tspan></text>
+<line x1="470.0" y1="560.0" x2="470.0" y2="605.0" stroke="#8c96a0" stroke-width="5" stroke-linecap="round"/>
+<line x1="470.0" y1="715.0" x2="470.0" y2="760.0" stroke="#8c96a0" stroke-width="5" stroke-linecap="round"/>
+<rect x="452.0" y="605.0" width="36.0" height="110.0" rx="6" fill="#222222" stroke="none" stroke-width="0"/>
+<rect x="452.0" y="610.5" width="36.0" height="16.5" rx="0" fill="#d5dbe1" stroke="none" stroke-width="0"/>
+<circle cx="470.0" cy="639.0" r="8.0" fill="#d62828" stroke="#ffffff" stroke-width="2"/>
+<rect x="300.0" y="440.0" width="340.0" height="120.0" rx="12" fill="#e3eefa" stroke="#4a6d94" stroke-width="3"/>
+<line x1="470.0" y1="560.0" x2="470.0" y2="488.0" stroke="#c87533" stroke-width="7" stroke-linecap="round"/>
+<line x1="583.0" y1="560.0" x2="583.0" y2="488.0" stroke="#c87533" stroke-width="7" stroke-linecap="round"/>
+<rect x="339.0" y="550.6" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="332.0" y="448.4" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<rect x="452.0" y="550.6" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="445.0" y="448.4" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<rect x="565.0" y="550.6" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="558.0" y="448.4" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<circle cx="266.0" cy="470.0" r="26.0" fill="#d62828" stroke="#ffffff" stroke-width="3"/>
+<text x="266.0" y="484.4" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="266.0" dy="0.0">+</tspan></text>
+<rect x="300.0" y="760.0" width="340.0" height="120.0" rx="12" fill="#e3eefa" stroke="#4a6d94" stroke-width="3"/>
+<line x1="470.0" y1="760.0" x2="470.0" y2="832.0" stroke="#c87533" stroke-width="7" stroke-linecap="round"/>
+<line x1="583.0" y1="760.0" x2="583.0" y2="832.0" stroke="#c87533" stroke-width="7" stroke-linecap="round"/>
+<rect x="339.0" y="761.0" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="332.0" y="818.8" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<rect x="452.0" y="761.0" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="445.0" y="818.8" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<rect x="565.0" y="761.0" width="36.0" height="8.4" rx="2" fill="#33475b" stroke="none" stroke-width="0"/>
+<rect x="558.0" y="818.8" width="50.0" height="52.8" rx="6" fill="#f08c00" stroke="#a85a00" stroke-width="2" opacity="0.95"/>
+<circle cx="266.0" cy="850.0" r="26.0" fill="#222222" stroke="#ffffff" stroke-width="3"/>
+<text x="266.0" y="864.4" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="266.0" dy="0.0">−</tspan></text>
+<text x="660.0" y="490.0" font-size="30" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="660.0" dy="0.0">&quot;+&quot; 커넥터</tspan></text>
+<text x="660.0" y="526.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="660.0" dy="0.0">PCT-413</tspan></text>
+<text x="660.0" y="812.0" font-size="30" font-weight="bold" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="660.0" dy="0.0">&quot;−&quot; 커넥터</tspan></text>
+<text x="660.0" y="848.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="660.0" dy="0.0">PCT-413</tspan></text>
+<rect x="329.0" y="563.0" width="56.0" height="36.0" rx="6" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="329.0" y="721.0" width="56.0" height="36.0" rx="6" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="40.0" y="578.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">비워 둠</tspan></text>
+<text x="40.0" y="610.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">(펌프 빨강 자리)</tspan></text>
+<line x1="232.0" y1="600.0" x2="325.0" y2="585.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="40.0" y="746.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">비워 둠</tspan></text>
+<text x="40.0" y="778.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">(펌프 검정 자리)</tspan></text>
+<line x1="232.0" y1="768.0" x2="325.0" y2="742.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="40.0" y="668.0" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">다이오드</tspan></text>
+<text x="40.0" y="700.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">띠(빨간 점) → &quot;+&quot;</tspan></text>
+<line x1="160.0" y1="660.0" x2="448.0" y2="645.0" stroke="#3e4c59" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="940.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">• 한 구멍에 한 가닥 · 피복은 9~10mm</tspan></text>
+<text x="30.0" y="980.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">• 레버 올림 → 끝까지 넣음 → 레버 내림 → 살짝 당겨 봄</tspan></text>
+<text x="30.0" y="1020.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">• 커넥터 안의 구멍 3개는 모두 서로 이어져 있음</tspan></text>
+</svg>

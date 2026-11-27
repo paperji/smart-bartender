@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="26" markerHeight="26" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="790" fill="#fff"/>
+<text x="500" y="56" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">펌프마다 '1초에 몇 ml'인지 재서 저장하기</text>
+
+<!-- 왼쪽 휴대폰: 재기 전 -->
+<rect x="50" y="92" width="390" height="440" rx="34" fill="#f8fafc" stroke="#222" stroke-width="4"/>
+<rect x="205" y="105" width="80" height="10" rx="5" fill="#9aa5b1"/>
+<text x="245" y="158" text-anchor="middle" font-size="30" font-weight="bold" fill="#52606d">지금 (재기 전)</text>
+<rect x="72" y="180" width="346" height="100" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="245" y="220" text-anchor="middle" font-size="25" font-weight="bold" fill="#e8590c">⚠ 캘리브레이션 전 —</text>
+<text x="245" y="258" text-anchor="middle" font-size="24" fill="#222">실제보다 적게 나올 수 있어요</text>
+<g stroke="#d9e2ec" stroke-width="3">
+<line x1="72" y1="350" x2="418" y2="350"/>
+<line x1="72" y1="400" x2="418" y2="400"/>
+<line x1="72" y1="450" x2="418" y2="450"/>
+</g>
+<g font-size="27" fill="#222">
+<text x="84" y="335">펌프 1</text>
+<text x="84" y="385">펌프 2</text>
+<text x="84" y="435">펌프 3</text>
+<text x="84" y="485">펌프 4</text>
+</g>
+<g font-size="26" fill="#9aa5b1" text-anchor="end">
+<text x="408" y="335">20 ml/초 (임시)</text>
+<text x="408" y="385">20 ml/초 (임시)</text>
+<text x="408" y="435">20 ml/초 (임시)</text>
+<text x="408" y="485">20 ml/초 (임시)</text>
+</g>
+
+<!-- 가운데 화살표 -->
+<text x="500" y="282" text-anchor="middle" font-size="27" font-weight="bold" fill="#e8590c">10단계</text>
+<line x1="452" y1="310" x2="548" y2="310" stroke="#e8590c" stroke-width="8" marker-end="url(#ao)"/>
+
+<!-- 오른쪽 휴대폰: 10단계 끝 -->
+<rect x="560" y="92" width="390" height="440" rx="34" fill="#f8fafc" stroke="#222" stroke-width="4"/>
+<rect x="715" y="105" width="80" height="10" rx="5" fill="#9aa5b1"/>
+<text x="755" y="158" text-anchor="middle" font-size="30" font-weight="bold" fill="#15803d">10단계 끝</text>
+<rect x="582" y="180" width="346" height="100" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="755" y="220" text-anchor="middle" font-size="24" fill="#222">'캘리브레이션 전' 배너가</text>
+<text x="755" y="258" text-anchor="middle" font-size="25" font-weight="bold" fill="#15803d">사라짐 ✔</text>
+<g stroke="#d9e2ec" stroke-width="3">
+<line x1="582" y1="350" x2="928" y2="350"/>
+<line x1="582" y1="400" x2="928" y2="400"/>
+<line x1="582" y1="450" x2="928" y2="450"/>
+</g>
+<g font-size="27" fill="#222">
+<text x="594" y="335">펌프 1</text>
+<text x="594" y="385">펌프 2</text>
+<text x="594" y="435">펌프 3</text>
+<text x="594" y="485">펌프 4</text>
+</g>
+<g font-size="27" font-weight="bold" fill="#15803d" text-anchor="end">
+<text x="918" y="335">저장됨 ✔</text>
+<text x="918" y="385">저장됨 ✔</text>
+<text x="918" y="435">저장됨 ✔</text>
+<text x="918" y="485">저장됨 ✔</text>
+</g>
+<text x="500" y="570" text-anchor="middle" font-size="24" fill="#52606d">저장되는 값은 펌프마다 다릅니다 (약 3~6 ml/초, 추정)</text>
+
+<!-- 아래 설명 -->
+<rect x="40" y="596" width="920" height="180" rx="16" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="70" y="640" font-size="29" font-weight="bold" fill="#1d4ed8">왜? 기기는 양을 '시간'으로 정합니다</text>
+<text x="70" y="682" font-size="27" fill="#222">구동 시간(초) = 원하는 양(ml) ÷ 유량(ml/초)</text>
+<text x="70" y="722" font-size="25" fill="#222">예) 50 ml 요청 → 재기 전에는 50 ÷ 20 = 2.5초만 돎</text>
+<text x="70" y="758" font-size="25" fill="#222">→ 실제 유량이 4.6이면 약 12 ml만 나옴 (적게 — 넘치지는 않음)</text>
+</svg>

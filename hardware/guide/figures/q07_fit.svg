@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1090" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="dimO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="1090" fill="#fff"/>
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">긴 튜브를 펌프에 끼우기 (펌프 4개 모두)</text>
+
+<!-- ===== 1 ===== -->
+<rect x="15" y="80" width="480" height="490" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="122" r="24" fill="#e8590c"/>
+<text x="55" y="132" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="92" y="132" font-size="28" font-weight="bold" fill="#222">뚜껑 위에서 아래로</text>
+<!-- 이미 만든 것 (회색): 뚜껑 · 덩어리 · 선 · 펌프 -->
+<line x1="330" y1="262" x2="330" y2="420" stroke="#9aa5b1" stroke-width="5"/>
+<line x1="340" y1="262" x2="340" y2="420" stroke="#9aa5b1" stroke-width="5"/>
+<rect x="300" y="224" width="74" height="40" rx="7" fill="#e5e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M374,236 Q430,230 470,196" fill="none" stroke="#9aa5b1" stroke-width="5"/>
+<rect x="85" y="300" width="330" height="26" rx="5" fill="#e5e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="225" y="296" width="30" height="34" fill="#fff"/>
+<rect x="322" y="296" width="26" height="34" fill="#fff"/>
+<rect x="392" y="296" width="9" height="34" fill="#fff"/>
+<rect x="290" y="420" width="96" height="50" rx="10" fill="#9aa5b1"/>
+<text x="338" y="454" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">펌프</text>
+<!-- 튜브 (지금 할 일) -->
+<path d="M240,150 L240,405" fill="none" stroke="#1d4ed8" stroke-width="22"/>
+<path d="M240,150 L240,405" fill="none" stroke="#93c5fd" stroke-width="12"/>
+<polygon points="166,196 190,196 190,243 204,243 178,281 152,243 166,243" fill="#e8590c"/>
+<text x="218" y="362" font-size="24" fill="#222" text-anchor="end">Ø7 구멍</text>
+<line x1="200" y1="338" x2="226" y2="322" stroke="#6b7280" stroke-width="3"/>
+<text x="60" y="510" font-size="24" fill="#222">튜브 끝이 뚜껑 아래로 나오게</text>
+<text x="60" y="545" font-size="24" fill="#6b7280">회색 = 3단계에서 만든 것</text>
+
+<!-- ===== 2 ===== -->
+<rect x="505" y="80" width="480" height="490" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="545" cy="122" r="24" fill="#e8590c"/>
+<text x="545" y="132" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="582" y="132" font-size="28" font-weight="bold" fill="#222">뜨거운 물에 10초</text>
+<path d="M600,250 Q590,225 600,200 Q610,178 600,160" fill="none" stroke="#e8590c" stroke-width="4"/>
+<path d="M650,250 Q640,225 650,200 Q660,178 650,160" fill="none" stroke="#e8590c" stroke-width="4"/>
+<path d="M700,250 Q690,225 700,200 Q710,178 700,160" fill="none" stroke="#e8590c" stroke-width="4"/>
+<path d="M560,270 L580,460 L720,460 L740,270" fill="#fff" stroke="#222" stroke-width="4"/>
+<polygon points="566,320 580,458 720,458 734,320" fill="#ffe4d6"/>
+<line x1="566" y1="320" x2="734" y2="320" stroke="#e8590c" stroke-width="3"/>
+<path d="M900,170 Q820,170 790,230 Q760,290 680,420" fill="none" stroke="#1d4ed8" stroke-width="22"/>
+<path d="M900,170 Q820,170 790,230 Q760,290 680,420" fill="none" stroke="#93c5fd" stroke-width="12"/>
+<text x="870" y="320" font-size="40" font-weight="bold" fill="#e8590c" text-anchor="middle">10초</text>
+<text x="870" y="360" font-size="24" fill="#222" text-anchor="middle">튜브 끝만</text>
+<text x="530" y="510" font-size="24" fill="#222">실리콘이 말랑해져 잘 늘어남</text>
+<text x="530" y="545" font-size="24" fill="#d62828">용기에는 넣지 않음 (PET 60℃까지)</text>
+
+<!-- ===== 3 ===== -->
+<rect x="15" y="585" width="480" height="490" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="55" cy="627" r="24" fill="#e8590c"/>
+<text x="55" y="637" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="92" y="637" font-size="28" font-weight="bold" fill="#222">출수구에 끝까지 (약 8mm)</text>
+<rect x="60" y="830" width="300" height="100" rx="18" fill="#374151"/>
+<text x="150" y="892" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">펌프</text>
+<rect x="222" y="782" width="40" height="50" fill="#4b5563"/>
+<rect x="212" y="690" width="60" height="140" fill="#93c5fd" fill-opacity="0.75" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="222" y="782" width="40" height="48" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 4"/>
+<polygon points="232,654 252,654 252,676 264,676 242,700 220,676 232,676" fill="#e8590c"/>
+<line x1="300" y1="782" x2="300" y2="828" stroke="#e8590c" stroke-width="4" marker-start="url(#dimO)" marker-end="url(#dimO)"/>
+<line x1="272" y1="782" x2="310" y2="782" stroke="#e8590c" stroke-width="3"/>
+<text x="316" y="815" font-size="28" font-weight="bold" fill="#e8590c">약 8mm</text>
+<text x="200" y="770" font-size="24" fill="#222" text-anchor="end">출수구</text>
+<text x="200" y="800" font-size="24" fill="#222" text-anchor="end">바깥 7.5mm</text>
+<text x="40" y="985" font-size="24" fill="#222">출수구에는 내경5 튜브만 끼움</text>
+<text x="40" y="1020" font-size="24" fill="#d62828">내경4는 출수구가 부러질 수 있음</text>
+
+<!-- ===== 4 ===== -->
+<rect x="505" y="585" width="480" height="490" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="545" cy="627" r="24" fill="#e8590c"/>
+<text x="545" y="637" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="582" y="637" font-size="28" font-weight="bold" fill="#222">Ø7 구멍 둘레 글루건</text>
+<text x="745" y="680" font-size="24" fill="#6b7280" text-anchor="middle">뚜껑을 위에서 본 모습</text>
+<circle cx="745" cy="830" r="140" fill="#f1f5f9" stroke="#222" stroke-width="3"/>
+<circle cx="700" cy="840" r="28" fill="#fde68a" stroke="#e0a800" stroke-width="4"/>
+<circle cx="700" cy="840" r="16" fill="#93c5fd" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="700" cy="840" r="8" fill="#fff"/>
+<circle cx="786" cy="840" r="12" fill="#9aa5b1"/>
+<circle cx="672" cy="764" r="8" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="640" y1="840" x2="668" y2="840" stroke="#6b7280" stroke-width="3"/>
+<text x="636" y="848" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="end" stroke="#fff" stroke-width="6" paint-order="stroke">글루건</text>
+<text x="812" y="848" font-size="24" fill="#6b7280" stroke="#fff" stroke-width="6" paint-order="stroke">Ø5 (전선)</text>
+<line x1="690" y1="756" x2="750" y2="718" stroke="#6b7280" stroke-width="3"/>
+<text x="752" y="724" font-size="24" fill="#d62828" stroke="#fff" stroke-width="6" paint-order="stroke">Ø3 — 막지 않음</text>
+<text x="530" y="1010" font-size="24" fill="#222">튜브가 미끄러져 펌프가</text>
+<text x="530" y="1045" font-size="24" fill="#222">들리지 않게 살짝 고정</text>
+</svg>

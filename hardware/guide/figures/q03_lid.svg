@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs><marker id="q03_lid-arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="900" fill="#ffffff"/>
+<line x1="490.0" y1="20.0" x2="490.0" y2="880.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="25.0" y="50.0" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">(가) 위에서 본 뚜껑</tspan></text>
+<circle cx="245.0" cy="295.0" r="180.0" fill="none" stroke="#7b8794" stroke-width="7" stroke-dasharray="4 9"/>
+<circle cx="245.0" cy="295.0" r="170.0" fill="#e9eef4" stroke="#52606d" stroke-width="3"/>
+<circle cx="295.0" cy="305.0" r="15.0" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="235.0" cy="305.0" r="11.0" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+<circle cx="141.8" cy="191.8" r="8.0" fill="#ffffff" stroke="#15803d" stroke-width="4"/>
+<line x1="135.8" y1="185.8" x2="124.8" y2="174.8" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="70.0" y="120.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="70.0" dy="0.0">10mm</tspan></text>
+<line x1="235.0" y1="268.0" x2="295.0" y2="268.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="235.0" y1="256.0" x2="235.0" y2="280.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="295.0" y1="256.0" x2="295.0" y2="280.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="265.0" y="256.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="265.0" dy="0.0">20mm</tspan></text>
+<text x="318.0" y="345.0" font-size="28" font-weight="bold" fill="#1d4ed8" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="318.0" dy="0.0">Ø7</tspan></text>
+<text x="176.0" y="350.0" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="176.0" dy="0.0">Ø5</tspan></text>
+<text x="157.8" y="203.8" font-size="28" font-weight="bold" fill="#15803d" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="157.8" dy="0.0">Ø3</tspan></text>
+<rect x="226.6" y="385.0" width="36.8" height="42.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="245.0" y="416.1" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="245.0" dy="0.0">1</tspan></text>
+<text x="25.0" y="530.0" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">Ø7  튜브 구멍 (출수구 쪽)</tspan></text>
+<text x="25.0" y="570.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">Ø5  전선 구멍 (Ø7에서 20mm)</tspan></text>
+<text x="25.0" y="610.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">Ø3  공기 구멍 (가장자리 10mm 안)</tspan></text>
+<text x="25.0" y="650.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">번호 = 몸통과 같은 번호</tspan></text>
+<text x="25.0" y="715.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">구멍이 없으면 2단계를 먼저!</tspan></text>
+<text x="25.0" y="790.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">돌림 뚜껑: 뚜껑을 잡고</tspan></text>
+<text x="25.0" y="826.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="25.0" dy="0.0">용기 몸통을 돌려서 여닫음</tspan></text>
+<text x="515.0" y="50.0" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="515.0" dy="0.0">(나) 옆에서 — 리드 통과</tspan></text>
+<path d="M580,430 L580,800 Q580,822 602,822 L798,822 Q820,822 820,800 L820,430" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M622,778 C584,760 588,560 640,500 C654,482 656,462 656,430 L656,262" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M622,794 C576,772 598,556 652,506 C666,490 668,462 668,430 L668,262" fill="none" stroke="#222222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="568.0" y="394.0" width="264.0" height="36.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="646.0" y="392.0" width="32.0" height="40.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<line x1="646.0" y1="394.0" x2="646.0" y2="430.0" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="678.0" y1="394.0" x2="678.0" y2="430.0" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<polyline points="656.0,390.0 656.0,434.0" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="668.0,390.0 668.0,434.0" fill="none" stroke="#222222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="656.0" y1="262.0" x2="656.0" y2="250.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="668.0" y1="262.0" x2="668.0" y2="250.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<rect x="620.0" y="762.0" width="150.0" height="50.0" rx="14" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<ellipse cx="762.0" cy="787.0" rx="10.0" ry="22.0" fill="#4a5868" stroke="none" stroke-width="0"/>
+<rect x="730.0" y="736.0" width="20.0" height="28.0" rx="3" fill="#3e4c59" stroke="none" stroke-width="0"/>
+<text x="687.0" y="796.0" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="687.0" dy="0.0">펌프</tspan></text>
+<line x1="625.0" y1="298.0" x2="625.0" y2="394.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="613.0" y1="298.0" x2="637.0" y2="298.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="613.0" y1="394.0" x2="637.0" y2="394.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="609.0" y="355.1" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="609.0" dy="0.0">최소 3cm</tspan></text>
+<line x1="730.0" y1="500.0" x2="730.0" y2="330.0" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#q03_lid-arr1)"/>
+<text x="745.0" y="372.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="745.0" dy="0.0">안 → 밖</tspan></text>
+<text x="690.0" y="470.0" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="690.0" dy="0.0">Ø5</tspan></text>
+<text x="835.0" y="540.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="835.0" dy="0.0">안쪽 여유</tspan></text>
+<text x="835.0" y="572.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="835.0" dy="0.0">1~2cm</tspan></text>
+<text x="835.0" y="604.0" font-size="24" font-weight="normal" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="835.0" dy="0.0">(팽팽하지</tspan></text>
+<text x="835.0" y="636.0" font-size="24" font-weight="normal" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="835.0" dy="0.0">않게)</tspan></text>
+<line x1="830.0" y1="552.0" x2="650.0" y2="498.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="515.0" y="870.0" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="515.0" dy="0.0">3cm가 안 되면 → 이 단계의 &quot;라&quot;</tspan></text>
+</svg>

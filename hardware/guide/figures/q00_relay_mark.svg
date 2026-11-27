@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 935" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="935" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">릴레이 단자 표시 — 전원 없이, 도통(•))) 모드</text>
+<rect x="170" y="90" width="600" height="600" rx="14" fill="#1e2f6b" stroke="#0b1640" stroke-width="3"/>
+<rect x="190" y="116" width="62" height="112" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="221" cy="134" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="125" x2="230" y2="143" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="143" font-size="24" font-weight="bold" fill="#fff">NO</text>
+<circle cx="221" cy="172" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="163" x2="230" y2="181" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="181" font-size="24" font-weight="bold" fill="#fff">COM</text>
+<circle cx="221" cy="210" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="201" x2="230" y2="219" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="219" font-size="24" font-weight="bold" fill="#fff">NC</text>
+<rect x="350" y="120" width="200" height="104" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+<text x="450" y="182" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">릴레이 1</text>
+<rect x="78" y="116" width="70" height="36" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="113" y="143" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">NO</text>
+<line x1="148" y1="134" x2="206" y2="134" stroke="#8a6d00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="190" y="261" width="62" height="112" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="221" cy="279" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="270" x2="230" y2="288" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="288" font-size="24" font-weight="bold" fill="#fff">NO</text>
+<circle cx="221" cy="317" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="308" x2="230" y2="326" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="326" font-size="24" font-weight="bold" fill="#fff">COM</text>
+<circle cx="221" cy="355" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="346" x2="230" y2="364" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="364" font-size="24" font-weight="bold" fill="#fff">NC</text>
+<rect x="350" y="265" width="200" height="104" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+<text x="450" y="327" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">릴레이 2</text>
+<rect x="78" y="261" width="70" height="36" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="113" y="288" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">NO</text>
+<line x1="148" y1="279" x2="206" y2="279" stroke="#8a6d00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="190" y="406" width="62" height="112" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="221" cy="424" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="415" x2="230" y2="433" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="433" font-size="24" font-weight="bold" fill="#fff">NO</text>
+<circle cx="221" cy="462" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="453" x2="230" y2="471" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="471" font-size="24" font-weight="bold" fill="#fff">COM</text>
+<circle cx="221" cy="500" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="491" x2="230" y2="509" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="509" font-size="24" font-weight="bold" fill="#fff">NC</text>
+<rect x="350" y="410" width="200" height="104" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+<text x="450" y="472" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">릴레이 3</text>
+<rect x="78" y="406" width="70" height="36" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="113" y="433" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">NO</text>
+<line x1="148" y1="424" x2="206" y2="424" stroke="#8a6d00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="190" y="551" width="62" height="112" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="221" cy="569" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="560" x2="230" y2="578" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="578" font-size="24" font-weight="bold" fill="#fff">NO</text>
+<circle cx="221" cy="607" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="598" x2="230" y2="616" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="616" font-size="24" font-weight="bold" fill="#fff">COM</text>
+<circle cx="221" cy="645" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="212" y1="636" x2="230" y2="654" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="266" y="654" font-size="24" font-weight="bold" fill="#fff">NC</text>
+<rect x="350" y="555" width="200" height="104" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+<text x="450" y="617" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">릴레이 4</text>
+<rect x="78" y="551" width="70" height="36" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="113" y="578" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">NO</text>
+<line x1="148" y1="569" x2="206" y2="569" stroke="#8a6d00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="616" y="139" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="159" font-size="24" font-weight="bold" fill="#fff">GND</text>
+<rect x="616" y="183" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="203" font-size="24" font-weight="bold" fill="#fff">IN1</text>
+<rect x="616" y="227" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="247" font-size="24" font-weight="bold" fill="#fff">IN2</text>
+<rect x="616" y="271" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="291" font-size="24" font-weight="bold" fill="#fff">IN3</text>
+<rect x="616" y="315" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="335" font-size="24" font-weight="bold" fill="#fff">IN4</text>
+<rect x="616" y="359" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="379" font-size="24" font-weight="bold" fill="#fff">VCC</text>
+<text x="690" y="450" font-size="24" fill="#c7d2fe" text-anchor="middle">입력 헤더</text>
+<rect x="616" y="529" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="549" font-size="24" font-weight="bold" fill="#fff">VCC</text>
+<rect x="616" y="579" width="22" height="22" fill="#e0a800" stroke="#8a6d00" stroke-width="2"/>
+<text x="652" y="599" font-size="24" font-weight="bold" fill="#fff">JD-VCC</text>
+<rect x="610" y="522" width="34" height="86" rx="5" fill="#111" stroke="#555" stroke-width="2"/>
+<text x="690" y="660" font-size="24" fill="#c7d2fe" text-anchor="middle">점퍼 캡</text>
+<circle cx="590" cy="590" r="11" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<line x1="770" y1="590" x2="810" y2="590" stroke="#d62828" stroke-width="3" stroke-linecap="round"/>
+<text x="816" y="584" font-size="24" font-weight="bold" fill="#d62828"><tspan x="816" dy="0">빨간 점</tspan><tspan x="816" dy="32">(JD-VCC)</tspan></text>
+<line x1="30" y1="202" x2="200" y2="172" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
+<polygon points="200.869,176.924 199.131,167.076 223.635,167.829" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="30" y1="250" x2="200" y2="210" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<polygon points="201.145,214.867 198.855,205.133 223.362,204.503" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<text x="42" y="174" font-size="34" font-weight="bold" fill="#15803d" text-anchor="middle">삐!</text>
+<text x="30" y="740" font-size="24" fill="#1f2933"><tspan x="30" dy="0">1. 채널마다 COM(보통 가운데)과 나머지 두 단자를 차례로 잽니다.</tspan><tspan x="30" dy="40">2. COM–NC = 삐, COM–NO = 조용이 정상 (꺼져 있을 땐 COM–NC가 붙어 있음).</tspan><tspan x="30" dy="40">3. 조용한 단자 옆에 "NO"라고 적습니다 — 4채널 모두. 펌프는 NO에 겁니다.</tspan><tspan x="30" dy="40">4. JD-VCC 핀 옆에 빨간 점 (VCC 핀과 바로 붙어 있어 헷갈리기 쉬움).</tspan><tspan x="30" dy="40">⚠ 단자 순서는 제품마다 다를 수 있음 — 보드 인쇄와 멀티미터 결과가 정답.</tspan></text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1330" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1330" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">바텐더 앱 연결 — 기기 탭에서</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">Serial Bluetooth Terminal 연결을 먼저 끊기 (한 번에 휴대폰 한 대만)</text>
+<rect x="40" y="120" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="80" cy="164" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="80" y="174.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="120" y="174" font-size="28" fill="#102a43" font-weight="bold">아래 탭 '기기' 누르기</text>
+<rect x="115" y="232" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="235" y="246" width="60" height="8" rx="4" fill="#555"/>
+<rect x="129" y="268" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="510" y="120" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="164" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="550" y="174.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="590" y="174" font-size="28" fill="#102a43" font-weight="bold">데모 모드 끄기</text>
+<rect x="585" y="232" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="705" y="246" width="60" height="8" rx="4" fill="#555"/>
+<rect x="599" y="268" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="40" y="650" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="80" cy="694" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="80" y="704.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="120" y="704" font-size="28" fill="#102a43" font-weight="bold"><tspan x="120" dy="0">주변 기기 검색</tspan><tspan x="120" dy="36">→ 이름 누르기</tspan></text>
+<rect x="115" y="762" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="235" y="776" width="60" height="8" rx="4" fill="#555"/>
+<rect x="129" y="798" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="510" y="650" width="450" height="510" rx="18" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="550" cy="694" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="550" y="704.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="590" y="704" font-size="28" fill="#102a43" font-weight="bold">연결됨 — 기기 정보</text>
+<rect x="585" y="762" width="300" height="384" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="705" y="776" width="60" height="8" rx="4" fill="#555"/>
+<rect x="599" y="798" width="272" height="324" rx="6" fill="#fff"/>
+<rect x="129" y="268" width="272" height="52" fill="#102a43"/>
+<text x="143" y="303" font-size="24" fill="#fff" font-weight="bold">AI 스마트 바텐더</text>
+<rect x="145" y="344" width="240" height="24" rx="6" fill="#e4e7eb"/>
+<rect x="145" y="388" width="180" height="24" rx="6" fill="#e4e7eb"/>
+<rect x="145" y="432" width="240" height="24" rx="6" fill="#e4e7eb"/>
+<rect x="145" y="476" width="180" height="24" rx="6" fill="#e4e7eb"/>
+<rect x="129" y="528" width="272" height="64" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="3"/>
+<text x="159" y="569" font-size="24" fill="#3e4c59" text-anchor="middle">…</text>
+<text x="227" y="569" font-size="24" fill="#3e4c59" text-anchor="middle">재료</text>
+<text x="295" y="569" font-size="24" fill="#3e4c59" text-anchor="middle">기록</text>
+<text x="365" y="569" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">기기</text>
+<rect x="333" y="534" width="64" height="52" rx="8" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="599" y="268" width="272" height="52" fill="#334e68"/>
+<text x="615" y="303" font-size="24" fill="#fff" font-weight="bold">기기</text>
+<text x="615" y="380" font-size="26" fill="#102a43" font-weight="bold">데모 모드</text>
+<text x="615" y="414" font-size="24" fill="#3e4c59">(가상 기기)</text>
+<rect x="785" y="360" width="72" height="38" rx="19" fill="#cbd2d9" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="805" cy="379" r="15" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<line x1="821" y1="464" x2="821" y2="420.8" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<polygon points="821,408 830.6,424 811.4,424" fill="#e8590c"/>
+<text x="821" y="500" font-size="26" fill="#e8590c" font-weight="bold" text-anchor="middle">끄기</text>
+<text x="615" y="568" font-size="24" fill="#3e4c59">자동 재연결</text>
+<rect x="129" y="798" width="272" height="52" fill="#334e68"/>
+<text x="145" y="833" font-size="24" fill="#fff" font-weight="bold">기기</text>
+<rect x="145" y="864" width="240" height="50" rx="10" fill="#1d4ed8"/>
+<text x="265" y="897" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">주변 기기 검색</text>
+<rect x="137" y="928" width="256" height="92" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="147" y="962" font-size="24" fill="#102a43" font-weight="bold">SmartBartender-</text>
+<text x="147" y="998" font-size="24" fill="#102a43" font-weight="bold">XXXX · 강함</text>
+<rect x="137" y="1030" width="256" height="50" rx="8" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="147" y="1064" font-size="24" fill="#9aa5b1">(다른 기기 · 약함)</text>
+<text x="265" y="1116" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">근처 기기 권한 허용</text>
+<rect x="599" y="798" width="272" height="52" fill="#334e68"/>
+<text x="615" y="833" font-size="24" fill="#fff" font-weight="bold">기기</text>
+<circle cx="625" cy="885" r="9" fill="#15803d"/>
+<text x="643" y="894" font-size="26" fill="#15803d" font-weight="bold">연결됨</text>
+<text x="615" y="932" font-size="24" fill="#102a43">펌웨어 2.1.x</text>
+<text x="615" y="964" font-size="24" fill="#102a43">펌프 4개 · 유량표</text>
+<rect x="607" y="976" width="256" height="104" rx="8" fill="#fff8db" stroke="#e0a800" stroke-width="3"/>
+<text x="617" y="1006" font-size="24" fill="#102a43">캘리브레이션 전 —</text>
+<text x="617" y="1036" font-size="24" fill="#102a43">실제보다 적게</text>
+<text x="617" y="1066" font-size="24" fill="#102a43">나올 수 있어요</text>
+<text x="735" y="1110" font-size="24" fill="#15803d" font-weight="bold" text-anchor="middle">(지금은 정상)</text>
+<rect x="40" y="1186" width="920" height="130" rx="14" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="64" y="1226" font-size="26" fill="#102a43" font-weight="bold">웹앱(Chrome·Edge): '기기 선택 (브라우저 창)' → 창에서 고르기</text>
+<text x="64" y="1262" font-size="24" fill="#102a43">아이폰(사파리)은 블루투스가 안 됩니다</text>
+<text x="64" y="1296" font-size="24" fill="#e8590c" font-weight="bold">그다음: 재료 탭에 '물' 등록 → 기기 탭 프라이밍 길게 → 딸깍</text>
+</svg>

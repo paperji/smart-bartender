@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1000" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">1단계에서 만드는 것 — 판 19조각</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">포맥스 5T(두께 5mm) 3장에서 잘라 냅니다 · 크기 단위 mm</text>
+<rect x="30" y="140" width="168" height="104" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="114" y="207" font-size="44" text-anchor="middle" font-weight="bold" fill="#1f2933">A</text>
+<text x="114" y="282" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">바닥판</text>
+<text x="114" y="314" font-size="24" text-anchor="middle" fill="#52606d">420×260</text>
+<rect x="226" y="140" width="168" height="104" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="310" y="207" font-size="44" text-anchor="middle" font-weight="bold" fill="#1f2933">C</text>
+<text x="310" y="282" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">상판</text>
+<text x="310" y="314" font-size="24" text-anchor="middle" fill="#52606d">420×260</text>
+<rect x="422" y="140" width="164" height="100" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="504" y="205" font-size="44" text-anchor="middle" font-weight="bold" fill="#1f2933">D</text>
+<text x="504" y="282" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">중간 선반</text>
+<text x="504" y="314" font-size="24" text-anchor="middle" fill="#52606d">410×250</text>
+<rect x="614" y="140" width="164" height="102" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="696" y="206" font-size="44" text-anchor="middle" font-weight="bold" fill="#1f2933">E</text>
+<text x="696" y="282" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">칸막이</text>
+<text x="696" y="314" font-size="24" text-anchor="middle" fill="#52606d">410×255</text>
+<rect x="806" y="140" width="163.2" height="101.2" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="887.6" y="205.6" font-size="44" text-anchor="middle" font-weight="bold" fill="#1f2933">H</text>
+<text x="887.6" y="282" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">뒤 덮개</text>
+<text x="887.6" y="314" font-size="24" text-anchor="middle" fill="#52606d">408×253</text>
+<rect x="30" y="345" width="104" height="148" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="82" y="432" font-size="36" text-anchor="middle" font-weight="bold" fill="#1f2933">B좌</text>
+<rect x="146" y="345" width="104" height="148" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="198" y="432" font-size="36" text-anchor="middle" font-weight="bold" fill="#1f2933">B우</text>
+<text x="140" y="531" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">측판</text>
+<text x="140" y="561" font-size="24" text-anchor="middle" fill="#52606d"><tspan x="140" dy="0">×2</tspan><tspan x="140" dy="28.8">260×370</tspan></text>
+<rect x="290" y="345" width="164" height="46" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="372" y="381" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">F</text>
+<text x="372" y="531" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">앞판 상부</text>
+<text x="372" y="561" font-size="24" text-anchor="middle" fill="#52606d"><tspan x="372" dy="0">×1</tspan><tspan x="372" dy="28.8">410×115</tspan></text>
+<rect x="494" y="345" width="164" height="46" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="576" y="381" font-size="40" text-anchor="middle" font-weight="bold" fill="#1f2933">G</text>
+<text x="576" y="531" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">뒤판 상부</text>
+<text x="576" y="561" font-size="24" text-anchor="middle" fill="#52606d"><tspan x="576" dy="0">×1</tspan><tspan x="576" dy="28.8">410×115</tspan></text>
+<rect x="702" y="345" width="50" height="102" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="727" y="390" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933"><tspan x="727" dy="0">I</tspan><tspan x="727" dy="32.2">좌</tspan></text>
+<rect x="762" y="345" width="50" height="102" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="787" y="390" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933"><tspan x="787" dy="0">I</tspan><tspan x="787" dy="32.2">우</tspan></text>
+<text x="757" y="531" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">앞판 하부</text>
+<text x="757" y="561" font-size="24" text-anchor="middle" fill="#52606d"><tspan x="757" dy="0">×2</tspan><tspan x="757" dy="28.8">125×255</tspan></text>
+<rect x="864" y="345" width="42" height="102" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="885" y="390" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933"><tspan x="885" dy="0">J</tspan><tspan x="885" dy="32.2">좌</tspan></text>
+<rect x="916" y="345" width="42" height="102" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="937" y="390" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933"><tspan x="937" dy="0">J</tspan><tspan x="937" dy="32.2">우</tspan></text>
+<text x="911" y="531" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">잔 칸 옆벽</text>
+<text x="911" y="561" font-size="24" text-anchor="middle" fill="#52606d"><tspan x="911" dy="0">×2</tspan><tspan x="911" dy="28.8">105×255</tspan></text>
+<text x="30" y="680" font-size="26" font-weight="bold" fill="#1f2933">작은 조각 — 2배로 크게 그림</text>
+<rect x="40" y="706" width="116" height="16" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="40" y="734" width="116" height="16" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<text x="98" y="792" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">K 선반 받침대</text>
+<text x="98" y="824" font-size="24" text-anchor="middle" fill="#52606d">×2 · 145×20</text>
+<rect x="196" y="720" width="328" height="12" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<text x="360" y="792" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">L 걸림턱</text>
+<text x="360" y="824" font-size="24" text-anchor="middle" fill="#52606d">×1 · 410×15</text>
+<rect x="570" y="706" width="112" height="12" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="570" y="728" width="112" height="12" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="570" y="750" width="112" height="12" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<text x="626" y="792" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">N 용기 칸 가이드</text>
+<text x="626" y="824" font-size="24" text-anchor="middle" fill="#52606d">×3 · 140×15</text>
+<rect x="820" y="700" width="48" height="48" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="880" y="700" width="48" height="16" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="880" y="726" width="48" height="16" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="812" y1="756" x2="936" y2="692" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<text x="874" y="792" font-size="26" text-anchor="middle" font-weight="bold" fill="#52606d">M1·M2</text>
+<text x="874" y="824" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">자르지 않음</text>
+<rect x="30" y="870" width="940" height="100" fill="#fff4e6" stroke="#e8590c" stroke-width="3" rx="14"/>
+<text x="500" y="910" font-size="32" text-anchor="middle" font-weight="bold" fill="#e8590c">모두 19조각</text>
+<text x="500" y="950" font-size="26" text-anchor="middle" font-weight="bold" fill="#1f2933">A1 · B2 · C1 · D1 · E1 · F1 · G1 · H1 · I2 · J2 · K2 · L1 · N3</text>
+</svg>

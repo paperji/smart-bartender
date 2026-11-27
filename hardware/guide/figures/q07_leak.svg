@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="dimO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="820" fill="#fff"/>
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">물 새는지 시험 — 큰 대야 안에서</text>
+<text x="30" y="90" font-size="24" fill="#6b7280">그림은 1세트만 · 4세트를 모두 같이 놓고 시험</text>
+
+<!-- 대야 -->
+<path d="M 30,430 L 60,770 L 640,770 L 670,430 Z" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="4"/>
+<text x="350" y="758" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="middle">큰 대야</text>
+
+<!-- 용기 -->
+<rect x="80" y="510" width="140" height="250" rx="10" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="84" y="630" width="132" height="126" rx="6" fill="#bfdbfe"/>
+<line x1="84" y1="630" x2="216" y2="630" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="72" y="492" width="156" height="18" rx="4" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<rect x="150" y="694" width="14" height="18" fill="#374151"/>
+<rect x="96" y="710" width="84" height="44" rx="8" fill="#374151"/>
+<text x="138" y="740" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">펌프</text>
+<text x="230" y="640" font-size="24" fill="#1d4ed8">← 물 반쯤 (약 500ml)</text>
+
+<!-- 레버 커넥터 덩어리 + 펌프 선 -->
+<path d="M 110,458 L 110,230 L 740,230 L 740,260" fill="none" stroke="#d62828" stroke-width="5"/>
+<path d="M 120,458 L 120,240 L 750,240 L 750,260" fill="none" stroke="#222" stroke-width="5"/>
+<rect x="94" y="456" width="44" height="28" rx="5" fill="#9aa5b1" stroke="#64748b" stroke-width="3"/>
+<text x="430" y="218" font-size="24" fill="#222" text-anchor="middle">펌프 선 (박스에 임시 연결)</text>
+<line x1="236" y1="500" x2="142" y2="474" stroke="#6b7280" stroke-width="3"/>
+<text x="240" y="512" font-size="24" fill="#222" stroke="#fff" stroke-width="6" paint-order="stroke">레버 커넥터: 방수 아님</text>
+
+<!-- 튜브 · 체크밸브 -->
+<path d="M 410,313 L 450,313 Q 520,313 520,380 L 520,672" fill="none" stroke="#1d4ed8" stroke-width="12"/>
+<path d="M 410,313 L 450,313 Q 520,313 520,380 L 520,672" fill="none" stroke="#93c5fd" stroke-width="5"/>
+<line x1="270" y1="313" x2="326" y2="313" stroke="#1d4ed8" stroke-width="12"/>
+<path d="M 157,694 L 157,333 Q 157,313 177,313 L 290,313" fill="none" stroke="#1d4ed8" stroke-width="16"/>
+<path d="M 157,694 L 157,333 Q 157,313 177,313 L 290,313" fill="none" stroke="#93c5fd" stroke-width="8"/>
+<rect x="320" y="293" width="90" height="40" rx="8" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="334" y1="313" x2="380" y2="313" stroke="#e8590c" stroke-width="5"/>
+<polygon points="376,303 394,313 376,323" fill="#e8590c"/>
+<!-- 키친타월 -->
+<rect x="262" y="286" width="50" height="54" rx="6" fill="#fff" fill-opacity="0.35" stroke="#64748b" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="316" y="282" width="104" height="62" rx="6" fill="#fff" fill-opacity="0.3" stroke="#64748b" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="340" y="272" font-size="26" font-weight="bold" fill="#222" text-anchor="middle">마른 키친타월</text>
+
+<!-- 높이 10cm -->
+<line x1="240" y1="322" x2="240" y2="486" stroke="#e8590c" stroke-width="4" marker-start="url(#dimO)" marker-end="url(#dimO)"/>
+<text x="252" y="376" font-size="28" font-weight="bold" fill="#e8590c">약 10cm</text>
+<text x="252" y="410" font-size="24" fill="#e8590c">뚜껑 위로</text>
+
+<!-- 컵 -->
+<path d="M 470,610 L 482,765 L 578,765 L 590,610" fill="#fff" stroke="#222" stroke-width="3"/>
+<polygon points="478,710 482,763 578,763 582,710" fill="#bfdbfe"/>
+<circle cx="520" cy="686" r="5" fill="#1d4ed8"/>
+<circle cx="520" cy="702" r="5" fill="#1d4ed8"/>
+<text x="555" y="750" font-size="24" fill="#1e3a8a" text-anchor="middle">컵</text>
+
+<!-- 마른 곳 -->
+<rect x="690" y="380" width="290" height="16" fill="#d4a373" stroke="#8a6d00" stroke-width="3"/>
+<line x1="700" y1="396" x2="700" y2="510" stroke="#8a6d00" stroke-width="8"/>
+<line x1="970" y1="396" x2="970" y2="510" stroke="#8a6d00" stroke-width="8"/>
+<rect x="720" y="260" width="190" height="120" rx="10" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<text x="815" y="330" font-size="26" font-weight="bold" fill="#222" text-anchor="middle">전장 박스</text>
+<rect x="930" y="310" width="40" height="66" rx="6" fill="#222"/>
+<line x1="910" y1="340" x2="930" y2="340" stroke="#222" stroke-width="4"/>
+<text x="950" y="298" font-size="24" fill="#222" text-anchor="middle">어댑터</text>
+<text x="835" y="438" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">마른 곳 · 물보다 높게</text>
+<text x="835" y="472" font-size="24" fill="#15803d" text-anchor="middle">대야에서 떨어뜨림</text>
+
+<!-- 순서 -->
+<rect x="690" y="522" width="290" height="248" rx="12" fill="#fff7ed" stroke="#e8590c" stroke-width="3"/>
+<text x="706" y="560" font-size="24" font-weight="bold" fill="#222">1. 앱 프라이밍</text>
+<text x="730" y="594" font-size="24" fill="#222">물이 나올 때까지</text>
+<text x="706" y="636" font-size="24" font-weight="bold" fill="#222">2. 10초씩 돌리기</text>
+<text x="706" y="678" font-size="24" font-weight="bold" fill="#222">3. 타월이 젖었나?</text>
+<text x="730" y="712" font-size="24" fill="#d62828">젖은 곳 = 새는 곳</text>
+<text x="706" y="752" font-size="24" font-weight="bold" fill="#222">4. 멈추고 역류 확인</text>
+</svg>

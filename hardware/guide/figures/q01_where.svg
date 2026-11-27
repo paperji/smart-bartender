@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1200" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">자른 판이 들어가는 곳</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">주황 동그라미 = 판 기호 · 판 두께는 알아보기 쉽게 두껍게 그림</text>
+<text x="250" y="150" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933">(가) 앞에서 본 모습</text>
+<rect x="70" y="200" width="360" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="70" y="520" width="360" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="70" y="210" width="10" height="310" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="420" y="210" width="10" height="310" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="80" y="210" width="340" height="96.3" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="80" y="306.3" width="104" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="316" y="306.3" width="104" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="184" y="306.3" width="132" height="213.7" fill="#dfe6ee" stroke="#222" stroke-width="3"/>
+<rect x="184" y="306.3" width="8" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="308" y="306.3" width="8" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="250" y="450" font-size="26" text-anchor="middle" font-weight="bold" fill="#52606d">잔 칸</text>
+<circle cx="250" cy="205" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="213.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">C</text>
+<circle cx="250" cy="526" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="534.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<circle cx="75" cy="250" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="75" y="258.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+<circle cx="425" cy="250" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="425" y="258.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+<circle cx="250" cy="262" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="270.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">F</text>
+<circle cx="132" cy="420" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="132" y="428.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
+<circle cx="368" cy="420" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="368" y="428.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
+<circle cx="188" cy="340" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="188" y="348.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">J</text>
+<circle cx="312" cy="340" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="312" y="348.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">J</text>
+<circle cx="250" cy="380" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="388.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">E</text>
+<text x="250" y="572" font-size="24" text-anchor="middle" fill="#52606d">D 선반 = 잔 칸 천장 (F 뒤)</text>
+<text x="730" y="150" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933">(나) 옆에서 자른 모습</text>
+<rect x="600" y="210" width="217.9" height="310" fill="#f5f7fa" stroke="#cfd8e3" stroke-width="3"/>
+<rect x="600" y="200" width="217.9" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="600" y="520" width="217.9" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="600" y="210" width="10" height="96.3" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="600" y="306.3" width="10" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="610" y="296.3" width="197.9" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="688" y="306.3" width="10" height="213.7" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="702.2" y="306.3" width="101.5" height="16" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="807.9" y="210" width="10" height="86.3" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="807.9" y="306.3" width="10" height="213.7" fill="#fff" stroke="#222" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="795.9" y="506" width="12" height="14" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<text x="643.6" y="440" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d">잔 칸</text>
+<text x="750.8" y="440" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d">용기 칸</text>
+<text x="708.9" y="260" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d">전장부</text>
+<circle cx="708.9" cy="205" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="708.9" y="213.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">C</text>
+<circle cx="708.9" cy="526" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="708.9" y="534.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<circle cx="602.1" cy="250" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="602.1" y="258.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">F</text>
+<circle cx="602.1" cy="400" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="602.1" y="408.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
+<circle cx="650.3" cy="301.3" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="650.3" y="309.9" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">D</text>
+<circle cx="690.1" cy="380" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="690.1" y="388.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">E</text>
+<circle cx="767.6" cy="336.3" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="767.6" y="344.9" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">K</text>
+<circle cx="815.8" cy="250" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="815.8" y="258.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">G</text>
+<circle cx="815.8" cy="380" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="815.8" y="388.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">H</text>
+<circle cx="804.5" cy="470" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="804.5" y="478.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">L</text>
+<text x="600" y="570" font-size="24" font-weight="bold" fill="#222">← 앞</text>
+<text x="817.9" y="570" font-size="24" text-anchor="end" font-weight="bold" fill="#222">뒤 →</text>
+<text x="250" y="640" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933">(다) 용기 칸을 앞에서 자른 모습</text>
+<rect x="70" y="960" width="360" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="70" y="680" width="10" height="280" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="420" y="680" width="10" height="280" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="80" y="736.3" width="340" height="10" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="80" y="746.3" width="12" height="16.8" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="408" y="746.3" width="12" height="16.8" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="160.6" y="946" width="8" height="14" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="245.9" y="946" width="8" height="14" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="330.5" y="946" width="8" height="14" fill="#f3e8d8" stroke="#222" stroke-width="3"/>
+<rect x="88.2" y="834" width="66" height="126" fill="#eaf3fb" stroke="#1d4ed8" stroke-width="3" rx="8"/>
+<text x="121.2" y="904" font-size="28" text-anchor="middle" font-weight="bold" fill="#1d4ed8">1</text>
+<rect x="174.3" y="834" width="66" height="126" fill="#eaf3fb" stroke="#1d4ed8" stroke-width="3" rx="8"/>
+<text x="207.3" y="904" font-size="28" text-anchor="middle" font-weight="bold" fill="#1d4ed8">2</text>
+<rect x="259.2" y="834" width="66" height="126" fill="#eaf3fb" stroke="#1d4ed8" stroke-width="3" rx="8"/>
+<text x="292.2" y="904" font-size="28" text-anchor="middle" font-weight="bold" fill="#1d4ed8">3</text>
+<rect x="345.2" y="834" width="66" height="126" fill="#eaf3fb" stroke="#1d4ed8" stroke-width="3" rx="8"/>
+<text x="378.2" y="904" font-size="28" text-anchor="middle" font-weight="bold" fill="#1d4ed8">4</text>
+<line x1="250" y1="952" x2="250" y2="990" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="250" cy="741.3" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="749.9" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">D</text>
+<circle cx="112" cy="780.3" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="112" y="788.9" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">K</text>
+<circle cx="388" cy="780.3" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="388" y="788.9" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">K</text>
+<circle cx="250" cy="1004" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="250" y="1012.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">N</text>
+<circle cx="75" cy="880" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="75" y="888.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+<circle cx="425" cy="880" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="425" y="888.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+<circle cx="48" cy="965" r="19" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="48" y="973.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<text x="250" y="1060" font-size="24" text-anchor="middle" fill="#52606d">용기 1~4 사이에 N 3개 · D 아래에 K 2개</text>
+<rect x="520" y="630" width="460" height="540" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="544" y="674" font-size="28" font-weight="bold" fill="#1f2933">판 기호와 이름</text>
+<circle cx="564" cy="710" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="718.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<text x="592" y="718" font-size="24" fill="#222">바닥판</text>
+<circle cx="564" cy="744.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="753.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+<text x="592" y="752.5" font-size="24" fill="#222">측판 (좌·우)</text>
+<circle cx="564" cy="779" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="787.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">C</text>
+<text x="592" y="787" font-size="24" fill="#222">상판 — 떼었다 붙임</text>
+<circle cx="564" cy="813.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="822.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">D</text>
+<text x="592" y="821.5" font-size="24" fill="#222">중간 선반</text>
+<circle cx="564" cy="848" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="856.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">E</text>
+<text x="592" y="856" font-size="24" fill="#222">칸막이</text>
+<circle cx="564" cy="882.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="891.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">F</text>
+<text x="592" y="890.5" font-size="24" fill="#222">앞판 상부 (버튼·LED)</text>
+<circle cx="564" cy="917" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="925.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">G</text>
+<text x="592" y="925" font-size="24" fill="#222">뒤판 상부 (스위치)</text>
+<circle cx="564" cy="951.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="960.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">H</text>
+<text x="592" y="959.5" font-size="24" fill="#222">뒤 덮개 — 떼었다 붙임</text>
+<circle cx="564" cy="986" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="994.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
+<text x="592" y="994" font-size="24" fill="#222">앞판 하부 (좌·우)</text>
+<circle cx="564" cy="1020.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="1029.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">J</text>
+<text x="592" y="1028.5" font-size="24" fill="#222">잔 칸 옆벽 (좌·우)</text>
+<circle cx="564" cy="1055" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="1063.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">K</text>
+<text x="592" y="1063" font-size="24" fill="#222">선반 받침대 ×2</text>
+<circle cx="564" cy="1089.5" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="1098.1" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">L</text>
+<text x="592" y="1097.5" font-size="24" fill="#222">뒤 덮개 걸림턱</text>
+<circle cx="564" cy="1124" r="17" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="564" y="1132.6" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">N</text>
+<text x="592" y="1132" font-size="24" fill="#222">용기 칸 가이드 ×3</text>
+<text x="250" y="1096" font-size="24" text-anchor="middle" fill="#52606d">용기는 좁은 80mm 쪽이 좌우</text>
+</svg>

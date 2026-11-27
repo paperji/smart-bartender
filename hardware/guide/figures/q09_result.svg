@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 다 만든 모습 (옆 단면)</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1110" fill="#fff"/>
+<text x="30.0" y="52.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">다 만든 모습 — 오른쪽 옆판을 떼고 옆에서 본 모습</text>
+<text x="30.0" y="96.0" font-size="24" fill="#52606d" text-anchor="start">왼쪽 = 앞 (잔 넣는 쪽) · 오른쪽 = 뒤 (뒤 덮개 H)</text>
+<rect x="259.5" y="197.0" width="475.0" height="209.0" fill="#fff3bf" stroke="none" stroke-width="0"/>
+<rect x="250.0" y="415.5" width="199.5" height="484.5" fill="#ebfbee" stroke="none" stroke-width="0"/>
+<rect x="459.0" y="415.5" width="275.5" height="484.5" fill="#e7f5ff" stroke="none" stroke-width="0"/>
+<rect x="250.0" y="900.0" width="494.0" height="9.5" fill="#ced4da" stroke="#222" stroke-width="3"/>
+<rect x="278.5" y="909.5" width="38.0" height="19.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<rect x="677.5" y="909.5" width="38.0" height="19.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<rect x="250.0" y="187.5" width="494.0" height="9.5" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="250.0" y="197.0" width="9.5" height="218.5" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="734.5" y="197.0" width="9.5" height="218.5" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="259.5" y="406.0" width="475.0" height="9.5" fill="#adb5bd" stroke="#222" stroke-width="3"/>
+<rect x="449.5" y="415.5" width="9.5" height="8.5" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="449.5" y="471.6" width="9.5" height="428.4" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="734.5" y="415.5" width="9.5" height="484.5" fill="#f8f9fa" stroke="#222" stroke-width="3" stroke-dasharray="10 6"/>
+<rect x="725.0" y="871.5" width="9.5" height="28.5" fill="#dee2e6" stroke="#222" stroke-width="2"/>
+<rect x="326.0" y="216.0" width="285.0" height="190.0" rx="6" fill="#f8f9fa" stroke="#222" stroke-width="4"/>
+<text x="468.5" y="273.0" font-size="30" font-weight="bold" fill="#222" text-anchor="middle">전장 박스</text>
+<text x="468.5" y="307.2" font-size="24" fill="#222" text-anchor="middle">ESP32 · 릴레이</text>
+<rect x="348.8" y="356.6" width="92.0" height="34.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
+<rect x="459.0" y="360.4" width="120.0" height="30.0" rx="4" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
+<rect x="242.0" y="273.0" width="8.0" height="66.5" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="234.0" y="292.0" width="10.0" height="24.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<circle cx="246.0" cy="337.6" r="6.0" fill="#d62828" stroke="#7a0d0d" stroke-width="2"/>
+<path d="M261.5,307.20000000000005 C297.5,307.20000000000005 288.0,379.4 326.0,379.4" fill="none" stroke="#8a6d00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261.5,307.20000000000005 C297.5,307.20000000000005 288.0,379.4 326.0,379.4" fill="none" stroke="#e0a800" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="702.2" y="263.5" width="32.3" height="40.0" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<rect x="705.2" y="255.5" width="26.3" height="10.0" rx="2" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<path d="M702.2,273.0 C658.5,273.0 639.5,358.5 611.0,358.5" fill="none" stroke="#d62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M790,307.20000000000005 L734.5,307.20000000000005 C677.5,307.20000000000005 649.0,364.20000000000005 611.0,364.20000000000005" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="732.6" y="293.2" width="14.0" height="28.0" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="659.6" y="402.2" width="32.0" height="8.0" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="664.6" y="415.5" width="22.0" height="9.5" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="497.0" y="710.0" width="199.5" height="190.0" fill="#a5d8ff" stroke="none" stroke-width="0" opacity="0.8"/>
+<rect x="497.0" y="634.0" width="199.5" height="266.0" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="493.0" y="615.0" width="207.5" height="19.0" rx="3" fill="#dee2e6" stroke="#222" stroke-width="3"/>
+<rect x="516.0" y="856.3" width="81.7" height="43.7" rx="6" fill="#495057" stroke="#222" stroke-width="2"/>
+<text x="626.2" y="767.0" font-size="26" font-weight="bold" fill="#222" text-anchor="middle"><tspan x="626.2" dy="0.0">용기</tspan><tspan x="626.2" dy="32.5">+ 펌프</tspan></text>
+<rect x="626.2" y="561.8" width="49.4" height="30.4" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<rect x="630.2" y="554.8" width="41.4" height="9.0" rx="2" fill="#f08c00" stroke="#a85d00" stroke-width="2"/>
+<line x1="635.7" y1="592.2" x2="635.7" y2="615.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<path d="M630.0,561.8 L630.0,459.20000000000005 C630.0,432.6 652.8,432.6 652.8,459.20000000000005 L652.8,504.8 C652.8,535.2 675.5999999999999,535.2 675.5999999999999,504.8 L675.5999999999999,375.6 Q675.5999999999999,366.1 662.3,366.1 L611.0,366.1" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="611.0" cy="366.1" r="5.0" fill="#d62828" stroke="#d62828" stroke-width="1"/>
+<rect x="506.5" y="417.5" width="24.0" height="8.0" fill="#868e96" stroke="#222" stroke-width="2"/>
+<path d="M544.5,444.0 L582.5,444.0 C611.0,444.0 554.0,510.5 535.0,510.5 L535.0,615.0" fill="none" stroke="#1d4ed8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544.5,444.0 L582.5,444.0 C611.0,444.0 554.0,510.5 535.0,510.5 L535.0,615.0" fill="none" stroke="#bfdbfe" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535.0,611.2 L535.0,843.0" fill="none" stroke="#1d4ed8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535.0,611.2 L535.0,843.0" fill="none" stroke="#bfdbfe" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="487.5" y="432.6" width="57.0" height="22.8" rx="5" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="538.8" y1="444.0" x2="495.1" y2="444.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ahe8590c)"/>
+<path d="M487.5,444.0 L440.0,445.90000000000003 C383.0,445.90000000000003 348.8,444.0 348.8,466.8 L348.8,482.0" fill="none" stroke="#1d4ed8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M487.5,444.0 L440.0,445.90000000000003 C383.0,445.90000000000003 348.8,444.0 348.8,466.8 L348.8,482.0" fill="none" stroke="#bfdbfe" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="444.5" y="417.4" width="5.0" height="60.8" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="291.8" y="415.5" width="114.0" height="47.5" fill="#fff" stroke="#222" stroke-width="3" opacity="0.85"/>
+<rect x="291.8" y="453.5" width="114.0" height="9.5" fill="#e9ecef" stroke="#222" stroke-width="2"/>
+<path d="M348.8,451.6 L348.8,482.0" fill="none" stroke="#1d4ed8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M348.8,451.6 L348.8,482.0" fill="none" stroke="#bfdbfe" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="334.8" y1="482.0" x2="362.8" y2="482.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<path d="M291.8,539.0 L301.3,900.0 L402.0,900.0 L411.5,539.0" fill="#f1f8ff" stroke="#5c7c99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<rect x="253.8" y="892.4" width="190.0" height="7.6" rx="3" fill="#868e96" stroke="#222" stroke-width="2"/>
+<text x="28.0" y="273.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start"><tspan x="28.0" dy="0.0">앞판 F</tspan><tspan x="28.0" dy="32.5">버튼 · LED</tspan></text>
+<line x1="160.0" y1="295.8" x2="232.0" y2="295.8" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="28.0" y="425.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">노즐 블록 02</text>
+<line x1="200.0" y1="432.6" x2="289.8" y2="432.6" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="28.0" y="510.5" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start"><tspan x="28.0" dy="0.0">튜브 끝</tspan><tspan x="28.0" dy="32.5">바닥 위 220</tspan></text>
+<line x1="165.0" y1="482.0" x2="332.8" y2="482.0" stroke="#e8590c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="28.0" y="691.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start"><tspan x="28.0" dy="0.0">잔</tspan><tspan x="28.0" dy="32.5">(높이 190</tspan><tspan x="28.0" dy="32.5">까지)</tspan></text>
+<line x1="64.0" y1="682.0" x2="291.7" y2="682.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="28.0" y="877.2" font-size="26" font-weight="bold" fill="#222" text-anchor="start">드립 매트</text>
+<line x1="150.0" y1="884.8" x2="251.8" y2="892.4" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="770.0" y="195.5" font-size="26" font-weight="bold" fill="#222" text-anchor="start">상판 C</text>
+<text x="770.0" y="231.2" font-size="24" fill="#222" text-anchor="start"><tspan x="770.0" dy="0.0">뒤판 G</tspan><tspan x="770.0" dy="30.0">(퓨즈 · G1~G3</tspan><tspan x="770.0" dy="30.0">안쪽에 묶음)</tspan></text>
+<text x="800.0" y="341.2" font-size="24" font-weight="bold" fill="#222" text-anchor="start">어댑터 선 ①</text>
+<text x="770.0" y="418.8" font-size="26" font-weight="bold" fill="#222" text-anchor="start">선반 D</text>
+<text x="770.0" y="459.2" font-size="24" fill="#222" text-anchor="start">그로밋 04</text>
+<line x1="766.0" y1="451.2" x2="687.6" y2="409.8" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="770.0" y="512.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start"><tspan x="770.0" dy="0.0">체크밸브</tspan><tspan x="770.0" dy="30.0">화살표 → 앞</tspan></text>
+<line x1="766.0" y1="504.0" x2="546.5" y2="444.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="770.0" y="602.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="770.0" dy="0.0">펌프 선</tspan><tspan x="770.0" dy="30.0">U자 드립 루프</tspan></text>
+<line x1="766.0" y1="594.0" x2="683.6" y2="523.8" stroke="#d62828" stroke-width="2" stroke-linecap="round"/>
+<text x="770.0" y="700.0" font-size="24" fill="#222" text-anchor="start"><tspan x="770.0" dy="0.0">뒤 덮개 H</tspan><tspan x="770.0" dy="30.0">(자석, 열고</tspan><tspan x="770.0" dy="30.0">용기를 넣음)</tspan></text>
+<rect x="30.0" y="958.0" width="30.0" height="30.0" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="72.0" y="980.0" font-size="24" fill="#222" text-anchor="start">선반 위 = 전장부 (전기만)</text>
+<rect x="520.0" y="958.0" width="30.0" height="30.0" fill="#e7f5ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="562.0" y="980.0" font-size="24" fill="#222" text-anchor="start">아래 뒤 = 용기 칸 (물)</text>
+<rect x="30.0" y="1004.0" width="30.0" height="30.0" fill="#ebfbee" stroke="#15803d" stroke-width="2"/>
+<text x="72.0" y="1026.0" font-size="24" fill="#222" text-anchor="start">아래 앞 = 잔 칸</text>
+<line x1="520.0" y1="1018.0" x2="560.0" y2="1018.0" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<text x="572.0" y="1026.0" font-size="24" fill="#222" text-anchor="start">펌프 선</text>
+<path d="M690,1018 L730,1018" fill="none" stroke="#1d4ed8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,1018 L730,1018" fill="none" stroke="#bfdbfe" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742.0" y="1026.0" font-size="24" fill="#222" text-anchor="start">튜브</text>
+<line x1="30.0" y1="1064.0" x2="62.0" y2="1064.0" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/>
+<text x="72.0" y="1072.0" font-size="24" fill="#222" text-anchor="start">앞판 선 (노랑)</text>
+<line x1="520.0" y1="1064.0" x2="560.0" y2="1064.0" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<text x="572.0" y="1072.0" font-size="24" fill="#222" text-anchor="start">어댑터 선</text>
+</svg>

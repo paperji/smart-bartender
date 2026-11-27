@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="1000" fill="#fff"/>
+<text x="500" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">시운전 — 물로 이 4가지를 해 봅니다</text>
+
+<g fill="#fff" stroke="#222" stroke-width="3">
+<rect x="30" y="90" width="455" height="410" rx="18"/>
+<rect x="515" y="90" width="455" height="410" rx="18"/>
+<rect x="30" y="525" width="455" height="410" rx="18"/>
+<rect x="515" y="525" width="455" height="410" rx="18"/>
+</g>
+<g fill="#e8590c">
+<circle cx="70" cy="132" r="25"/>
+<circle cx="555" cy="132" r="25"/>
+<circle cx="70" cy="567" r="25"/>
+<circle cx="555" cy="567" r="25"/>
+</g>
+<g fill="#fff" font-size="29" font-weight="bold" text-anchor="middle">
+<text x="70" y="142">1</text>
+<text x="555" y="142">2</text>
+<text x="70" y="577">3</text>
+<text x="555" y="577">4</text>
+</g>
+<g font-size="28" font-weight="bold" fill="#222">
+<text x="106" y="142">연결 끊김 시험</text>
+<text x="591" y="142">10잔 연속 (200 ml)</text>
+<text x="106" y="577">오래 도는 레시피</text>
+<text x="591" y="577">(선택) 동시 모드</text>
+</g>
+
+<!-- ① 연결 끊김 -->
+<rect x="70" y="180" width="110" height="170" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="125" y="218" text-anchor="middle" font-size="24" fill="#1d4ed8">블루투스</text>
+<line x1="98" y1="238" x2="152" y2="292" stroke="#d62828" stroke-width="6"/>
+<line x1="152" y1="238" x2="98" y2="292" stroke="#d62828" stroke-width="6"/>
+<text x="125" y="330" text-anchor="middle" font-size="25" font-weight="bold" fill="#d62828">끔</text>
+<line x1="195" y1="265" x2="255" y2="265" stroke="#e8590c" stroke-width="5" marker-end="url(#ao)"/>
+<rect x="270" y="190" width="180" height="150" fill="#e2e8f0" stroke="#222" stroke-width="3"/>
+<rect x="330" y="235" width="60" height="105" fill="#cbd5e1" stroke="#222" stroke-width="3"/>
+<line x1="360" y1="240" x2="360" y2="300" stroke="#1d4ed8" stroke-width="5"/>
+<path d="M340,295 L380,295 L376,338 L344,338 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<g font-size="24" fill="#222">
+<text x="60" y="400">제조 중에 휴대폰 블루투스를 끔</text>
+<text x="60" y="436">→ 기기는 정해진 양까지 붓고 멈춤</text>
+<text x="60" y="472">→ 다시 켜면 앱이 자동 재연결</text>
+</g>
+
+<!-- ② 10잔 연속 -->
+<g fill="#fff" stroke="#222" stroke-width="3">
+<path d="M550,200 L582,200 L579,250 L553,250 Z"/>
+<path d="M591,200 L623,200 L620,250 L594,250 Z"/>
+<path d="M632,200 L664,200 L661,250 L635,250 Z"/>
+<path d="M673,200 L705,200 L702,250 L676,250 Z"/>
+<path d="M714,200 L746,200 L743,250 L717,250 Z"/>
+<path d="M755,200 L787,200 L784,250 L758,250 Z"/>
+<path d="M796,200 L828,200 L825,250 L799,250 Z"/>
+<path d="M837,200 L869,200 L866,250 L840,250 Z"/>
+<path d="M878,200 L910,200 L907,250 L881,250 Z"/>
+<path d="M919,200 L951,200 L948,250 L922,250 Z"/>
+</g>
+<text x="750" y="290" text-anchor="middle" font-size="25" font-weight="bold" fill="#1d4ed8">× 10잔 연달아</text>
+<g font-size="24" fill="#222">
+<text x="545" y="340">이것이 생기는지 봅니다</text>
+<text x="545" y="376">• 재부팅 (LED가 다시 천천히 깜빡)</text>
+<text x="545" y="412">• 새는 곳 · 뜨거운 곳</text>
+<text x="545" y="448">• 이상한 소리</text>
+<text x="545" y="484" fill="#52606d">물이 모자라면 중간에 채움</text>
+</g>
+
+<!-- ③ 오래 도는 레시피 -->
+<text x="60" y="640" font-size="24" fill="#52606d">레시피</text>
+<rect x="60" y="655" width="260" height="30" rx="6" fill="#e8590c"/>
+<text x="190" y="679" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">한 재료 150 ml 이상</text>
+<rect x="345" y="615" width="100" height="135" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="348" y="680" width="94" height="67" rx="6" fill="#bfdbfe"/>
+<rect x="337" y="600" width="116" height="20" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<path d="M370,712 q8,-10 16,0 t16,0" fill="none" stroke="#e8590c" stroke-width="3"/>
+<g font-size="24" fill="#222">
+<text x="60" y="732" fill="#52606d">펌프가 오래 돌게 함</text>
+<text x="60" y="800">끝난 뒤 그 펌프 용기를 만져 봄</text>
+<text x="60" y="836">→ <tspan font-weight="bold" fill="#15803d">미지근한 정도면 OK</tspan></text>
+<text x="60" y="896" fill="#52606d">펌프 1개는 한 번에 최대 120초</text>
+</g>
+
+<!-- ④ 동시 모드 -->
+<text x="545" y="640" font-size="24" fill="#52606d">기기 탭 → 배출 모드</text>
+<rect x="545" y="655" width="300" height="56" rx="28" fill="#f1f5f9" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="695" y="659" width="146" height="48" rx="24" fill="#1d4ed8"/>
+<text x="620" y="692" text-anchor="middle" font-size="25" fill="#52606d">순차</text>
+<text x="768" y="692" text-anchor="middle" font-size="25" font-weight="bold" fill="#fff">동시</text>
+<g font-size="24" fill="#222">
+<text x="545" y="770">'동시'로 바꿔 2잔 만들어 봄</text>
+<text x="545" y="830">재부팅이 생기면</text>
+<text x="545" y="866">→ <tspan font-weight="bold">'순차'로 되돌림</tspan></text>
+</g>
+
+<text x="500" y="975" text-anchor="middle" font-size="25" fill="#222">받은 물은 모두 버립니다 (마시지 않음)</text>
+</svg>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1396" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1396" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">릴레이 A안 · B안 — 헤더 핀 그림</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">처음에는 A안(5단계 배선 그대로). A안이 안 될 때만 B안으로.</text>
+<rect x="40" y="112" width="450" height="470" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<text x="62" y="150" font-size="28" fill="#102a43" font-weight="bold">A안 (기본) — 캡 없음</text>
+<rect x="54" y="172" width="172" height="372" rx="10" fill="#1d4ed8"/>
+<text x="102" y="204" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">JD-VCC</text>
+<text x="190" y="204" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">VCC</text>
+<rect x="91" y="221" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="98" y="228" width="8" height="8" fill="#d4a017"/>
+<rect x="179" y="221" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="186" y="228" width="8" height="8" fill="#d4a017"/>
+<rect x="190" y="320" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="326" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="338" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">VCC</text>
+<rect x="190" y="358" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="364" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="376" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN4</text>
+<rect x="190" y="396" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="402" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="414" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN3</text>
+<rect x="190" y="434" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="440" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="452" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN2</text>
+<rect x="190" y="472" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="478" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="490" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN1</text>
+<rect x="190" y="510" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="196" y="516" width="8" height="8" fill="#d4a017"/>
+<text x="178" y="528" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">GND</text>
+<rect x="186" y="357" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#7e22ce" stroke-width="3"/>
+<line x1="215" y1="368" x2="290" y2="368" stroke="#7e22ce" stroke-width="5" stroke-linecap="round"/>
+<rect x="186" y="395" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#e0a800" stroke-width="3"/>
+<line x1="215" y1="406" x2="290" y2="406" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/>
+<rect x="186" y="433" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#15803d" stroke-width="3"/>
+<line x1="215" y1="444" x2="290" y2="444" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+<rect x="186" y="471" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#93c5fd" stroke-width="3"/>
+<line x1="215" y1="482" x2="290" y2="482" stroke="#93c5fd" stroke-width="5" stroke-linecap="round"/>
+<line x1="298" y1="362" x2="298" y2="488" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="310" y="400" font-size="26" fill="#102a43" font-weight="bold">⑫~⑮</text>
+<text x="310" y="428" font-size="24" fill="#3e4c59">ESP32 GPIO</text>
+<rect x="186" y="509" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#cbd2d9" stroke-width="3"/>
+<line x1="215" y1="520" x2="302" y2="520" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<text x="310" y="529" font-size="26" fill="#102a43" font-weight="bold">⑯ GND</text>
+<rect x="87" y="219" width="30" height="26" rx="3" fill="#1b1b1b" stroke="#d62828" stroke-width="3"/>
+<path d="M102,245 V266 H302" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="262" font-size="26" fill="#d62828" font-weight="bold">⑨ TB1-6</text>
+<text x="310" y="292" font-size="24" fill="#d62828">(+5V)</text>
+<rect x="186" y="319" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#e8590c" stroke-width="3"/>
+<line x1="215" y1="330" x2="302" y2="330" stroke="#e8590c" stroke-width="6" stroke-linecap="round"/>
+<text x="310" y="334" font-size="26" fill="#e8590c" font-weight="bold">⑪ TB3-1</text>
+<text x="310" y="362" font-size="24" fill="#e8590c">(3V3)</text>
+<rect x="78" y="216" width="136" height="32" rx="6" fill="none" stroke="#fca5a5" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="62" y="568" font-size="24" fill="#3e4c59">VCC 3.3V · JD-VCC 5V</text>
+<rect x="510" y="112" width="450" height="470" rx="16" fill="#f8fafc" stroke="#e8590c" stroke-width="3"/>
+<text x="532" y="150" font-size="28" fill="#e8590c" font-weight="bold">B안 — 캡 끼움</text>
+<rect x="524" y="172" width="172" height="372" rx="10" fill="#1d4ed8"/>
+<text x="572" y="204" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">JD-VCC</text>
+<text x="660" y="204" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">VCC</text>
+<rect x="561" y="221" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="568" y="228" width="8" height="8" fill="#d4a017"/>
+<rect x="649" y="221" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="656" y="228" width="8" height="8" fill="#d4a017"/>
+<rect x="660" y="320" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="326" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="338" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">VCC</text>
+<rect x="660" y="358" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="364" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="376" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN4</text>
+<rect x="660" y="396" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="402" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="414" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN3</text>
+<rect x="660" y="434" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="440" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="452" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN2</text>
+<rect x="660" y="472" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="478" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="490" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">IN1</text>
+<rect x="660" y="510" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="666" y="516" width="8" height="8" fill="#d4a017"/>
+<text x="648" y="528" font-size="24" fill="#fff" font-weight="bold" text-anchor="end">GND</text>
+<rect x="656" y="357" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#7e22ce" stroke-width="3"/>
+<line x1="685" y1="368" x2="760" y2="368" stroke="#7e22ce" stroke-width="5" stroke-linecap="round"/>
+<rect x="656" y="395" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#e0a800" stroke-width="3"/>
+<line x1="685" y1="406" x2="760" y2="406" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/>
+<rect x="656" y="433" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#15803d" stroke-width="3"/>
+<line x1="685" y1="444" x2="760" y2="444" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+<rect x="656" y="471" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#93c5fd" stroke-width="3"/>
+<line x1="685" y1="482" x2="760" y2="482" stroke="#93c5fd" stroke-width="5" stroke-linecap="round"/>
+<line x1="768" y1="362" x2="768" y2="488" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="780" y="400" font-size="26" fill="#102a43" font-weight="bold">⑫~⑮</text>
+<text x="780" y="428" font-size="24" fill="#3e4c59">ESP32 GPIO</text>
+<rect x="656" y="509" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#cbd2d9" stroke-width="3"/>
+<line x1="685" y1="520" x2="772" y2="520" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<text x="780" y="529" font-size="26" fill="#102a43" font-weight="bold">⑯ GND</text>
+<rect x="548" y="216" width="136" height="34" rx="6" fill="#f5c400" stroke="#8a6d00" stroke-width="3"/>
+<text x="616" y="241" font-size="24" fill="#3d2e00" font-weight="bold" text-anchor="middle">점퍼 캡</text>
+<text x="780" y="262" font-size="26" fill="#9aa5b1" font-weight="bold">⑪ 없음</text>
+<text x="780" y="292" font-size="24" fill="#9aa5b1">TB3-1 비움</text>
+<rect x="656" y="319" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#d62828" stroke-width="3"/>
+<line x1="685" y1="330" x2="772" y2="330" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<text x="780" y="334" font-size="26" fill="#d62828" font-weight="bold">⑨ TB1-6</text>
+<text x="780" y="362" font-size="24" fill="#d62828">(+5V)</text>
+<text x="532" y="568" font-size="24" fill="#3e4c59">VCC 5V = JD-VCC 5V</text>
+<text x="40" y="630" font-size="30" fill="#102a43" font-weight="bold">B안으로 바꾸는 순서</text>
+<text x="40" y="666" font-size="24" fill="#d62828" font-weight="bold">먼저: SW1 OFF → 어댑터를 콘센트에서 뽑기 → USB도 안 꽂혔는지 확인</text>
+<rect x="40" y="688" width="290" height="352" rx="16" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="74" cy="728" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="74" y="738.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="110" y="738" font-size="26" fill="#102a43" font-weight="bold">⑪ 먼저 빼기</text>
+<text x="96" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">JD-VCC</text>
+<text x="176" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">VCC</text>
+<text x="266" y="796" font-size="24" fill="#1d4ed8" font-weight="bold" text-anchor="middle">입력 VCC</text>
+<rect x="50" y="808" width="270" height="120" rx="8" fill="#1d4ed8"/>
+<rect x="85" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="92" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="165" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="172" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="256" y="834" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="262" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="256" y="882" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="262" y="888" width="8" height="8" fill="#d4a017"/>
+<rect x="252" y="881" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#7e22ce" stroke-width="3"/>
+<rect x="81" y="831" width="30" height="26" rx="3" fill="#1b1b1b" stroke="#d62828" stroke-width="3"/>
+<line x1="96" y1="857" x2="96" y2="928" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<rect x="251" y="832" width="30" height="24" rx="3" fill="none" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M280,852 Q336,894 319.8,945.8" fill="none" stroke="#e8590c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="316,958 311.609,939.865 329.935,945.592" fill="#e8590c"/>
+<text x="56" y="970" font-size="24" fill="#102a43" font-weight="bold">릴레이 쪽 소켓 뽑기</text>
+<text x="56" y="1000" font-size="24" fill="#102a43">TB3-1 레버 올려 빼기</text>
+<text x="56" y="1030" font-size="24" fill="#3e4c59">→ 박스 밖에 치움</text>
+<rect x="355" y="688" width="290" height="352" rx="16" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="389" cy="728" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="389" y="738.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="425" y="738" font-size="26" fill="#102a43" font-weight="bold">⑨ 옮기기</text>
+<text x="411" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">JD-VCC</text>
+<text x="491" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">VCC</text>
+<text x="581" y="796" font-size="24" fill="#1d4ed8" font-weight="bold" text-anchor="middle">입력 VCC</text>
+<rect x="365" y="808" width="270" height="120" rx="8" fill="#1d4ed8"/>
+<rect x="400" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="407" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="480" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="487" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="571" y="834" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="577" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="571" y="882" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="577" y="888" width="8" height="8" fill="#d4a017"/>
+<rect x="567" y="881" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#7e22ce" stroke-width="3"/>
+<rect x="396" y="831" width="30" height="26" rx="3" fill="none" stroke="#d62828" stroke-width="3" stroke-dasharray="5 4"/>
+<rect x="567" y="833" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#d62828" stroke-width="3"/>
+<line x1="581" y1="855" x2="549" y2="928" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<path d="M421,860 Q495,914 555.1,864.2" fill="none" stroke="#e8590c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="565,856 558.805,873.6 546.555,858.816" fill="#e8590c"/>
+<text x="371" y="970" font-size="24" fill="#102a43" font-weight="bold">JD-VCC에서 빼서</text>
+<text x="371" y="1000" font-size="24" fill="#102a43">입력 VCC 핀에 꽂기</text>
+<text x="371" y="1030" font-size="24" fill="#3e4c59">(TB1-6 쪽은 그대로)</text>
+<rect x="670" y="688" width="290" height="352" rx="16" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="704" cy="728" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="704" y="738.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="740" y="738" font-size="26" fill="#102a43" font-weight="bold">점퍼 캡 끼우기</text>
+<text x="726" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">JD-VCC</text>
+<text x="806" y="796" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">VCC</text>
+<text x="896" y="796" font-size="24" fill="#1d4ed8" font-weight="bold" text-anchor="middle">입력 VCC</text>
+<rect x="680" y="808" width="270" height="120" rx="8" fill="#1d4ed8"/>
+<rect x="715" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="722" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="795" y="833" width="22" height="22" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="802" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="886" y="834" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="892" y="840" width="8" height="8" fill="#d4a017"/>
+<rect x="886" y="882" width="20" height="20" rx="2" fill="#111" stroke="#444" stroke-width="3"/>
+<rect x="892" y="888" width="8" height="8" fill="#d4a017"/>
+<rect x="882" y="881" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#7e22ce" stroke-width="3"/>
+<rect x="702" y="827" width="128" height="34" rx="6" fill="#f5c400" stroke="#8a6d00" stroke-width="3"/>
+<text x="766" y="852" font-size="24" fill="#3d2e00" font-weight="bold" text-anchor="middle">점퍼 캡</text>
+<rect x="882" y="833" width="28" height="22" rx="3" fill="#1b1b1b" stroke="#d62828" stroke-width="3"/>
+<line x1="896" y1="855" x2="864" y2="928" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<text x="686" y="970" font-size="24" fill="#102a43" font-weight="bold">점퍼 헤더 2핀에 끼움</text>
+<text x="686" y="1000" font-size="24" fill="#102a43">JD-VCC 핀엔 캡만</text>
+<text x="686" y="1030" font-size="24" fill="#3e4c59">(선은 없음)</text>
+<rect x="40" y="1058" width="920" height="128" rx="14" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="78" cy="1094" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="78" y="1103.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="112" y="1103" font-size="26" fill="#102a43" font-weight="bold">도통 확인 — 전원 없이, 멀티미터 도통 모드</text>
+<text x="64" y="1140" font-size="24" fill="#102a43">TB1(K1 COM 나사) ↔ 입력 VCC 핀 · ↔ JD-VCC 핀 = 둘 다 '삐'</text>
+<text x="64" y="1172" font-size="24" fill="#d62828" font-weight="bold">TB1(K1 COM 나사) ↔ TB3(확장보드 3V3 단자) = 조용 ← 꼭 확인</text>
+<text x="40" y="1224" font-size="24" fill="#102a43" font-weight="bold">왜 이 순서?</text>
+<text x="176" y="1224" font-size="24" fill="#102a43">⑪(3V3)과 캡이 한순간이라도 같이 이어지면</text>
+<text x="40" y="1256" font-size="24" fill="#102a43">5V가 ESP32의 3.3V 쪽으로 들어가 보드가 상할 수 있습니다.</text>
+<rect x="40" y="1280" width="920" height="100" rx="14" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<text x="64" y="1320" font-size="26" fill="#9b1c1c" font-weight="bold">⚠ B안에서는 VCC를 절대 3V3에 연결하지 않음</text>
+<text x="64" y="1358" font-size="24" fill="#9b1c1c">두 안 모두 LOW = 켜짐 → 펌웨어는 그대로</text>
+</svg>

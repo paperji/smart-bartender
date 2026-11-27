@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1235" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1235" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">브래킷 01로 두 판 잇기</text>
+<text x="40" y="96" font-size="24" fill="#475569">너트는 브래킷 안쪽 홈에 · 볼트는 판 바깥에서 · 브래킷 1개 = 볼트·너트 2쌍</text>
+<text x="40" y="150" font-size="28" fill="#222" font-weight="bold">옆에서 자른 모습 (바닥판 A + 측판 B)</text>
+<rect x="285" y="500" width="477" height="45" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="285" y="158" width="45" height="342" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="458.2" y="500" width="31.5" height="45" fill="#fff"/>
+<rect x="285" y="340.2" width="45" height="31.5" fill="#fff"/>
+<polygon points="348,500 564,500 564,455 438,455 375,392 375,266 330,266 330,482" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="458.2" y="455" width="31.5" height="45" fill="#fff"/>
+<rect x="330" y="340.2" width="45" height="31.5" fill="#fff"/>
+<rect x="447.4" y="455" width="53.1" height="27" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="348" y="329.5" width="27" height="53.1" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="449.2" y="460.4" width="49.5" height="21.6" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="348" y="331.2" width="21.6" height="49.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="449.2" y="545" width="49.5" height="22.5" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="460.5" y="455" width="27" height="90" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="262.5" y="331.2" width="22.5" height="49.5" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="285" y="342.5" width="90" height="27" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="449.2" y="460.4" width="11.2" height="21.6" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="487.5" y="460.4" width="11.2" height="21.6" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="348" y="369.5" width="21.6" height="11.2" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="348" y="331.2" width="21.6" height="11.2" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<text x="150" y="230" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">측판 B</text>
+<text x="775" y="532" font-size="30" fill="#222" font-weight="bold">바닥판 A</text>
+<text x="600" y="225" font-size="30" fill="#e8590c" font-weight="bold">출력 브래킷 01</text>
+<line x1="596" y1="222" x2="362" y2="292" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="600" y="330" font-size="26" fill="#222" font-weight="bold">너트 — 브래킷 안쪽 홈에</text>
+<text x="600" y="364" font-size="24" fill="#475569">미리 눌러 끼움</text>
+<line x1="596" y1="322" x2="372" y2="350" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<line x1="596" y1="340" x2="482" y2="466" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="40" y="330" font-size="26" fill="#222" font-weight="bold">볼트 —</text>
+<text x="40" y="364" font-size="24" fill="#475569">B 바깥에서</text>
+<line x1="170" y1="340" x2="256" y2="355" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="530" y="630" font-size="26" fill="#222" font-weight="bold">볼트 — A 아래에서 위로</text>
+<line x1="524" y1="620" x2="498" y2="572" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="40" y="600" font-size="26" fill="#222" font-weight="bold">바깥 모서리(모따기)를</text>
+<text x="40" y="634" font-size="24" fill="#475569"><tspan x="40" dy="0">두 판이 만나는</tspan><tspan x="40" dy="31.2">안쪽 모서리에 댐</tspan></text>
+<line x1="305" y1="572" x2="333" y2="506" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<line x1="30" y1="700" x2="970" y2="700" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="745" font-size="28" fill="#222" font-weight="bold">너트 홈 방향</text>
+<rect x="115" y="920" width="275" height="25" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="115" y="760" width="25" height="160" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="211.2" y="920" width="17.5" height="25" fill="#fff"/>
+<rect x="115" y="831.2" width="25" height="17.5" fill="#fff"/>
+<polygon points="150,920 270,920 270,895 200,895 165,860 165,790 140,790 140,910" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="211.2" y="895" width="17.5" height="25" fill="#fff"/>
+<rect x="140" y="831.2" width="25" height="17.5" fill="#fff"/>
+<rect x="205.2" y="895" width="29.5" height="15" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="150" y="825.2" width="15" height="29.5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="206.2" y="898" width="27.5" height="12" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="150" y="826.2" width="12" height="27.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="206.2" y="945" width="27.5" height="12.5" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="212.5" y="895" width="15" height="50" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="102.5" y="826.2" width="12.5" height="27.5" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="115" y="832.5" width="50" height="15" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<text x="310" y="812" font-size="40" fill="#15803d" text-anchor="middle" font-weight="bold">✔</text>
+<text x="340" y="812" font-size="28" fill="#15803d" font-weight="bold">홈이 안쪽</text>
+<text x="310" y="850" font-size="24" fill="#475569"><tspan x="310" dy="0">볼트가 너트에</tspan><tspan x="310" dy="31.2">물려 단단히 조임</tspan></text>
+<rect x="562" y="925" width="336" height="30" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="695.5" y="925" width="21" height="30" fill="#fff"/>
+<polygon points="610,925 766,925 766,895 610,895" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="695.5" y="895" width="21" height="30" fill="#fff"/>
+<rect x="688.3" y="907" width="35.4" height="18" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<rect x="689.5" y="908.8" width="33" height="14.4" fill="#fecaca" stroke="#d62828" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="575" y="918" font-size="44" fill="#d62828" text-anchor="middle" font-weight="bold">✘</text>
+<text x="800" y="790" font-size="28" fill="#d62828" text-anchor="middle" font-weight="bold">홈이 판 쪽</text>
+<text x="800" y="826" font-size="24" fill="#475569" text-anchor="middle"><tspan x="800" dy="0">너트가 판에 막혀</tspan><tspan x="800" dy="31.2">볼트가 물리지 않음</tspan></text>
+<line x1="30" y1="960" x2="970" y2="960" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="1005" font-size="28" fill="#222" font-weight="bold">붙이는 순서 (브래킷이 들어가는 이음새)</text>
+<rect x="30" y="1030" width="215" height="190" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="60" cy="1062" r="20" fill="#e8590c"/>
+<text x="60" y="1071.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="46" y="1112" font-size="24" fill="#222"><tspan x="46" dy="0">너트 2개를</tspan><tspan x="46" dy="30">홈에 눌러 끼움</tspan><tspan x="46" dy="30">헐거우면</tspan><tspan x="46" dy="30">순간접착제 1방울</tspan></text>
+<line x1="249" y1="1125" x2="266" y2="1125" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="270" y="1030" width="215" height="190" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="300" cy="1062" r="20" fill="#e8590c"/>
+<text x="300" y="1071.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="286" y="1112" font-size="24" fill="#222"><tspan x="286" dy="0">바깥 모서리를</tspan><tspan x="286" dy="30">두 판이 만나는</tspan><tspan x="286" dy="30">안쪽 모서리에 댐</tspan></text>
+<line x1="489" y1="1125" x2="506" y2="1125" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="510" y="1030" width="215" height="190" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
+<circle cx="540" cy="1062" r="20" fill="#e8590c"/>
+<text x="540" y="1071.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="526" y="1112" font-size="24" fill="#222"><tspan x="526" dy="0">판 바깥에서</tspan><tspan x="526" dy="30">볼트를 넣어</tspan><tspan x="526" dy="30">너트에 조임</tspan></text>
+<line x1="729" y1="1125" x2="746" y2="1125" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
+<rect x="750" y="1030" width="215" height="190" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3" rx="12"/>
+<circle cx="780" cy="1062" r="20" fill="#1d4ed8"/>
+<text x="780" y="1071.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="766" y="1112" font-size="24" fill="#222"><tspan x="766" dy="0">조인 다음에</tspan><tspan x="766" dy="30">이음새에</tspan><tspan x="766" dy="30">순간접착제 →</tspan><tspan x="766" dy="30">굳으면 글루건</tspan></text>
+</svg>

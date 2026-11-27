@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1075" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1075" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">자른 판에 기호와 방향 쓰기</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">연필로, 조립하면 안 보이는 안쪽 면에 씁니다 · 2단계에서 구멍 자리를 잴 때 씁니다</text>
+<rect x="40" y="150" width="260.4" height="161.2" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="170.2" y="220" font-size="46" text-anchor="middle" font-weight="bold" fill="#444">A</text>
+<line x1="170.2" y1="242" x2="170.2" y2="301.2" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="184.2" y="281.2" font-size="28" font-weight="bold" fill="#e8590c">앞</text>
+<text x="170.2" y="347.2" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">바닥판 — 윗면에</text>
+<rect x="370" y="150" width="260.4" height="161.2" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="500.2" y="220" font-size="46" text-anchor="middle" font-weight="bold" fill="#444">C</text>
+<line x1="500.2" y1="242" x2="500.2" y2="301.2" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="514.2" y="281.2" font-size="28" font-weight="bold" fill="#e8590c">앞</text>
+<text x="500.2" y="347.2" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">상판 — 아랫면에</text>
+<rect x="700" y="150" width="254.2" height="155" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="827.1" y="220" font-size="46" text-anchor="middle" font-weight="bold" fill="#444">D</text>
+<line x1="827.1" y1="242" x2="827.1" y2="295" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="841.1" y="275" font-size="28" font-weight="bold" fill="#e8590c">앞</text>
+<text x="827.1" y="341" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">선반 — 윗면에</text>
+<text x="500" y="410" font-size="24" text-anchor="middle" fill="#52606d">화살표 = 앞쪽 끝 (긴 변) — 2단계에서 구멍을 이 끝에서 잽니다</text>
+<rect x="330" y="450" width="161.2" height="229.4" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="410.6" y="520" font-size="40" text-anchor="middle" font-weight="bold" fill="#444">B좌</text>
+<line x1="420.6" y1="580" x2="340" y2="580" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="348" y="568" font-size="28" font-weight="bold" fill="#e8590c">앞</text>
+<line x1="340" y1="671.4" x2="481.2" y2="671.4" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+<text x="410.6" y="657.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d4ed8">아래</text>
+<rect x="510" y="450" width="161.2" height="229.4" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<text x="590.6" y="520" font-size="40" text-anchor="middle" font-weight="bold" fill="#444">B우</text>
+<line x1="580.6" y1="580" x2="661.2" y2="580" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="653.2" y="568" font-size="28" text-anchor="end" font-weight="bold" fill="#e8590c">앞</text>
+<line x1="520" y1="671.4" x2="661.2" y2="671.4" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+<text x="590.6" y="657.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d4ed8">아래</text>
+<text x="30" y="490" font-size="28" font-weight="bold" fill="#1f2933">B는 거울 모양</text>
+<text x="30" y="530" font-size="24" fill="#222">두 장을 안쪽 면이</text>
+<text x="30" y="562" font-size="24" fill="#222">위로 오게 놓고</text>
+<text x="30" y="594" font-size="24" fill="#222">짧은 변을 내 쪽으로</text>
+<text x="30" y="640" font-size="24" font-weight="bold" fill="#e8590c">→ 앞 화살표가</text>
+<text x="30" y="672" font-size="24" font-weight="bold" fill="#e8590c">   서로 반대</text>
+<text x="720" y="490" font-size="26" font-weight="bold" fill="#222">B좌 = 왼쪽 옆판</text>
+<text x="720" y="530" font-size="26" font-weight="bold" fill="#222">B우 = 오른쪽 옆판</text>
+<text x="720" y="580" font-size="24" fill="#52606d">370mm 긴 변이</text>
+<text x="720" y="612" font-size="24" fill="#52606d">세로(높이)입니다</text>
+<text x="720" y="658" font-size="24" font-weight="bold" fill="#1d4ed8">내 쪽 변에 &#x27;아래&#x27;</text>
+<text x="720" y="690" font-size="24" font-weight="bold" fill="#1d4ed8">라고 씀</text>
+<rect x="110" y="770" width="254.2" height="71.3" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="237.1" y="817.6" font-size="34" text-anchor="middle" font-weight="bold" fill="#444">앞(바깥)</text>
+<text x="237.1" y="879.3" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">F 앞판 상부 — 바깥면에</text>
+<rect x="640" y="770" width="254.2" height="71.3" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="767.1" y="817.6" font-size="34" text-anchor="middle" font-weight="bold" fill="#444">뒤(바깥)</text>
+<text x="767.1" y="879.3" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">G 뒤판 상부 — 바깥면에</text>
+<text x="500" y="926" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c">긴 변을 가로로 두고 글자를 바로 세워 씀 → 글자의 위쪽 = 판의 위 끝</text>
+<text x="500" y="960" font-size="24" text-anchor="middle" fill="#52606d">2단계에서 이 바깥면을 보며 잽니다 · 안쪽 면에는 기호 F · G</text>
+<rect x="30" y="990" width="940" height="60" fill="#f5f7fa" stroke="#cfd8e3" stroke-width="3" rx="12"/>
+<text x="500" y="1030" font-size="26" text-anchor="middle" font-weight="bold" fill="#1f2933">나머지 E · H · I · J · K · L · N 은 안쪽 면에 기호만 씁니다</text>
+</svg>

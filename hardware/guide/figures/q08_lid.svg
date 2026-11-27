@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1275" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1275" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">⑥ 상판 C · 뒤 덮개 H · 고무발</text>
+<text x="40" y="96" font-size="24" fill="#475569">C와 H는 붙이지 않습니다 — C는 볼트 4개, H는 자석으로 열고 닫음</text>
+<rect x="20" y="120" width="470" height="660" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="54" cy="158" r="22" fill="#e8590c"/>
+<text x="54" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="86" y="168" font-size="26" fill="#222" font-weight="bold">상판용 브래킷 4개</text>
+<text x="86" y="202" font-size="24" fill="#475569">측판 B 안쪽 맨 위 (앞에서 60·200)</text>
+<rect x="90" y="273" width="286" height="407" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<line x1="90" y1="396.8" x2="376" y2="396.8" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="233" y="424.8" font-size="24" fill="#475569" text-anchor="middle">선반 D</text>
+<rect x="130.5" y="653.4" width="18" height="18" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" rx="3"/>
+<rect x="180" y="653.4" width="18" height="18" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" rx="3"/>
+<rect x="246" y="367.4" width="18" height="18" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" rx="3"/>
+<rect x="323" y="367.4" width="18" height="18" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" rx="3"/>
+<rect x="142" y="273" width="28" height="28.6" fill="#fed7aa" stroke="#e8590c" stroke-width="3" rx="3"/>
+<circle cx="156" cy="290.6" r="5" fill="#334155"/>
+<rect x="296" y="273" width="28" height="28.6" fill="#fed7aa" stroke="#e8590c" stroke-width="3" rx="3"/>
+<circle cx="310" cy="290.6" r="5" fill="#334155"/>
+<text x="156" y="261" font-size="26" fill="#e8590c" text-anchor="middle" font-weight="bold">60</text>
+<text x="310" y="261" font-size="26" fill="#e8590c" text-anchor="middle" font-weight="bold">200</text>
+<line x1="90" y1="706" x2="180" y2="706" stroke="#222" stroke-width="3" stroke-linecap="round" marker-start="url(#ak)"/>
+<text x="190" y="714" font-size="26" fill="#222" font-weight="bold">앞</text>
+<text x="390" y="298.6" font-size="26" fill="#e8590c" font-weight="bold">지금</text>
+<text x="390" y="384.4" font-size="24" fill="#9aa5b1" font-weight="bold">④에서</text>
+<text x="390" y="670.4" font-size="24" fill="#9aa5b1" font-weight="bold">①에서</text>
+<text x="40" y="760" font-size="24" fill="#475569">왼쪽 B 안쪽 (오른쪽 B는 거울 모양)</text>
+<rect x="510" y="120" width="470" height="390" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="544" cy="158" r="22" fill="#e8590c"/>
+<text x="544" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="576" y="168" font-size="26" fill="#222" font-weight="bold">C를 얹고 위에서 볼트 4개</text>
+<text x="576" y="202" font-size="24" fill="#475569">좌·우 끝에서 21 · 앞에서 60·200</text>
+<rect x="545" y="223" width="399" height="247" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<rect x="545" y="449.1" width="20.9" height="20.9" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="923.1" y="449.1" width="20.9" height="20.9" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="545" y="223" width="20.9" height="20.9" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="923.1" y="223" width="20.9" height="20.9" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3"/>
+<circle cx="565" cy="413" r="9" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="565" cy="280" r="9" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="924" cy="413" r="9" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="924" cy="280" r="9" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<text x="744.5" y="356.5" font-size="30" fill="#cbd5e1" text-anchor="middle" font-weight="bold">상판 C</text>
+<text x="744.5" y="500" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">앞</text>
+<rect x="510" y="525" width="470" height="255" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="544" cy="563" r="22" fill="#e8590c"/>
+<text x="544" y="573.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="576" y="573" font-size="26" fill="#222" font-weight="bold">모서리 캡 06 — C에만 접착</text>
+<rect x="590" y="650" width="24" height="110" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="590" y="626" width="190" height="24" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<path d="M 573,672 L 573,612 L 690,612 L 690,626 L 590,626 L 590,650 L 587,650 L 587,672 Z" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="582" y="678" width="8" height="60" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>
+<text x="700" y="618" font-size="24" fill="#7e22ce" font-weight="bold">캡 → C에만 접착</text>
+<text x="640" y="700" font-size="24" fill="#1d4ed8" font-weight="bold">마스킹테이프로</text>
+<text x="640" y="732" font-size="24" fill="#475569">B·F·G 윗부분 가림</text>
+<line x1="636" y1="692" x2="594" y2="700" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" marker-end="url(#ab)"/>
+<text x="810" y="650" font-size="26" fill="#475569" font-weight="bold">C</text>
+<text x="626" y="768" font-size="26" fill="#475569" font-weight="bold">B</text>
+<rect x="20" y="800" width="470" height="460" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="54" cy="838" r="22" fill="#e8590c"/>
+<text x="54" y="848.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="86" y="848" font-size="26" fill="#222" font-weight="bold">뒤 덮개 H — 자석 2 · 철판 2</text>
+<text x="86" y="882" font-size="24" fill="#475569">뒤쪽 열린 곳에 1mm 여유로 끼움</text>
+<rect x="45" y="905" width="400" height="165" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<text x="245" y="965" font-size="26" fill="#94a3b8" text-anchor="middle" font-weight="bold">뒤 덮개 H (안쪽 면)</text>
+<rect x="109.1" y="1028" width="28" height="28" fill="#9ca3af" stroke="#374151" stroke-width="3" rx="3"/>
+<circle cx="123.1" cy="1130" r="12" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<line x1="123.1" y1="1116" x2="123.1" y2="1060" stroke="#e8590c" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="353.1" y="1028" width="28" height="28" fill="#9ca3af" stroke="#374151" stroke-width="3" rx="3"/>
+<circle cx="367.1" cy="1130" r="12" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<line x1="367.1" y1="1116" x2="367.1" y2="1060" stroke="#e8590c" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="45" y="1120" width="400" height="20" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<circle cx="123.1" cy="1130" r="12" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="367.1" cy="1130" r="12" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<text x="145" y="1050" font-size="24" fill="#222" font-weight="bold">철판 P80 (H 안쪽)</text>
+<text x="40" y="1178" font-size="24" fill="#222" font-weight="bold">자석 P45 — 걸림턱 L 뒷면,</text>
+<text x="40" y="1208" font-size="24" fill="#475569">양 끝에서 약 80mm</text>
+<text x="40" y="1244" font-size="24" fill="#e8590c" font-weight="bold">철판은 붙이고 24시간 뒤에 씀</text>
+<rect x="510" y="800" width="470" height="460" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="544" cy="838" r="22" fill="#e8590c"/>
+<text x="544" y="848.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="576" y="848" font-size="26" fill="#222" font-weight="bold">고무발 4개 — 바닥판 A 아래</text>
+<text x="576" y="882" font-size="24" fill="#475569">네 모서리에서 20mm 안쪽</text>
+<rect x="545" y="913" width="399" height="247" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<circle cx="564" cy="1141" r="13" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="925" cy="1141" r="13" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="564" cy="932" r="13" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="925" cy="932" r="13" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+<circle cx="565" cy="1117.2" r="5" fill="#9ca3af"/>
+<circle cx="565" cy="1074.5" r="5" fill="#9ca3af"/>
+<circle cx="924" cy="1117.2" r="5" fill="#9ca3af"/>
+<circle cx="924" cy="1074.5" r="5" fill="#9ca3af"/>
+<text x="744.5" y="1046.5" font-size="26" fill="#94a3b8" text-anchor="middle" font-weight="bold">바닥판 A (아랫면)</text>
+<text x="744.5" y="1190" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">앞</text>
+<text x="530" y="1244" font-size="24" fill="#475569">작은 점 = 브래킷 볼트 머리</text>
+</svg>

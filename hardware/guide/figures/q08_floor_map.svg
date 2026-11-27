@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1110" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">바닥판 A 위 판 자리 — 위에서 본 모습</text>
+<text x="40" y="96" font-size="24" fill="#475569">단위 mm · 연필로 A 위에 자리를 그려 두면 편합니다</text>
+<rect x="150" y="206" width="798" height="494" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<text x="549" y="192" font-size="24" fill="#475569" text-anchor="middle">뒤 — 뒤 덮개 H 자리</text>
+<rect x="159.5" y="215.5" width="9.5" height="275.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3" stroke-dasharray="7 5" fill-opacity="0.7"/>
+<rect x="929" y="215.5" width="9.5" height="275.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3" stroke-dasharray="7 5" fill-opacity="0.7"/>
+<rect x="150" y="206" width="9.5" height="494" fill="#fed7aa" stroke="#e8590c" stroke-width="3"/>
+<rect x="938.5" y="206" width="9.5" height="494" fill="#fed7aa" stroke="#e8590c" stroke-width="3"/>
+<rect x="159.5" y="599.3" width="49.4" height="30.4" fill="#ea580c" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="189.9" cy="614.5" r="4.5" fill="#fff"/>
+<rect x="889.1" y="599.3" width="49.4" height="30.4" fill="#ea580c" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="908.1" cy="614.5" r="4.5" fill="#fff"/>
+<rect x="159.5" y="513.8" width="49.4" height="30.4" fill="#ea580c" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="189.9" cy="529" r="4.5" fill="#fff"/>
+<rect x="889.1" y="513.8" width="49.4" height="30.4" fill="#ea580c" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="908.1" cy="529" r="4.5" fill="#fff"/>
+<rect x="159.5" y="491" width="779" height="9.5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="159.5" y="215.5" width="779" height="9.5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="348.5" y="225" width="9.5" height="266" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="544.2" y="225" width="9.5" height="266" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="738" y="225" width="9.5" height="266" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="159.5" y="690.5" width="237.5" height="9.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="701" y="690.5" width="237.5" height="9.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="397" y="500.5" width="9.5" height="199.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="691.5" y="500.5" width="9.5" height="199.5" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="451.1" y="310.5" font-size="30" fill="#1e3a8a" text-anchor="middle" font-weight="bold">용기 칸</text>
+<text x="549" y="563.2" font-size="30" fill="#15803d" text-anchor="middle" font-weight="bold">잔 칸</text>
+<line x1="408.4" y1="639.2" x2="689.6" y2="639.2" stroke="#15803d" stroke-width="3" stroke-linecap="round" marker-end="url(#ag)" marker-start="url(#ag)"/>
+<rect x="519" y="605.2" width="60" height="28" fill="#f8fafc"/>
+<text x="549" y="627.2" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">150</text>
+<text x="302" y="574.6" font-size="24" fill="#64748b" text-anchor="middle">빈 공간</text>
+<text x="302" y="604.6" font-size="24" fill="#64748b" text-anchor="middle">(막힘)</text>
+<text x="796" y="574.6" font-size="24" fill="#64748b" text-anchor="middle">빈 공간</text>
+<text x="796" y="604.6" font-size="24" fill="#64748b" text-anchor="middle">(막힘)</text>
+<rect x="323.3" y="229.6" width="60" height="30" fill="#fff" stroke="#1d4ed8" stroke-width="3" rx="5"/>
+<text x="353.3" y="251.6" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">107</text>
+<circle cx="353.3" cy="415" r="19" fill="#1d4ed8"/>
+<text x="353.3" y="423.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<rect x="519" y="229.6" width="60" height="30" fill="#fff" stroke="#1d4ed8" stroke-width="3" rx="5"/>
+<text x="549" y="251.6" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">210</text>
+<circle cx="549" cy="415" r="19" fill="#1d4ed8"/>
+<text x="549" y="423.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<rect x="712.8" y="229.6" width="60" height="30" fill="#fff" stroke="#1d4ed8" stroke-width="3" rx="5"/>
+<text x="742.8" y="251.6" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">312</text>
+<circle cx="742.8" cy="415" r="19" fill="#1d4ed8"/>
+<text x="742.8" y="423.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="154.8" cy="571.8" r="20" fill="#e8590c"/>
+<text x="154.8" y="581.1" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="943.2" cy="571.8" r="20" fill="#e8590c"/>
+<text x="943.2" y="581.1" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="872" cy="495.8" r="20" fill="#1d4ed8"/>
+<text x="872" y="505.1" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="872" cy="220.2" r="20" fill="#1d4ed8"/>
+<text x="872" y="229.6" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="207" cy="354.2" r="19" fill="#15803d"/>
+<text x="207" y="362.8" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="891" cy="354.2" r="19" fill="#15803d"/>
+<text x="891" y="362.8" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="278.2" cy="695.2" r="19" fill="#15803d"/>
+<text x="278.2" y="703.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="819.8" cy="695.2" r="19" fill="#15803d"/>
+<text x="819.8" y="703.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="401.8" cy="600.2" r="19" fill="#15803d"/>
+<text x="401.8" y="608.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">J</text>
+<circle cx="696.2" cy="600.2" r="19" fill="#15803d"/>
+<text x="696.2" y="608.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">J</text>
+<text x="20" y="192" font-size="24" fill="#475569" font-weight="bold">앞에서</text>
+<line x1="124" y1="614.5" x2="148" y2="614.5" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="118" y="623.5" font-size="24" fill="#222" text-anchor="end" font-weight="bold">45</text>
+<line x1="124" y1="529" x2="148" y2="529" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="118" y="538" font-size="24" fill="#222" text-anchor="end" font-weight="bold">90</text>
+<line x1="124" y1="495.8" x2="148" y2="495.8" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="118" y="504.8" font-size="24" fill="#222" text-anchor="end" font-weight="bold">105~110</text>
+<line x1="124" y1="220.2" x2="148" y2="220.2" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="118" y="229.2" font-size="24" fill="#222" text-anchor="end" font-weight="bold">250~255</text>
+<text x="16" y="744" font-size="24" fill="#475569" font-weight="bold">왼쪽에서</text>
+<text x="278.2" y="744" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">5~130</text>
+<text x="401.8" y="744" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">130~135</text>
+<text x="696.2" y="744" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">285~290</text>
+<text x="819.8" y="744" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">290~415</text>
+<text x="549" y="790" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">▼ 앞 (잔을 넣는 쪽)</text>
+<rect x="40" y="824" width="44" height="34" fill="#fed7aa" stroke="#e8590c" stroke-width="3" rx="6"/>
+<text x="62" y="850" font-size="26" fill="#e8590c" text-anchor="middle" font-weight="bold">①</text>
+<text x="100" y="850" font-size="25" fill="#222" font-weight="bold">B 좌·우 — 양 끝 0~5 · 415~420</text>
+<text x="100" y="894" font-size="25" fill="#475569">브래킷 4개(진한 주황) — 앞에서 45 · 90, 볼트 구멍은 좌·우 끝에서 21</text>
+<rect x="40" y="914" width="44" height="34" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3" rx="6"/>
+<text x="62" y="940" font-size="26" fill="#1d4ed8" text-anchor="middle" font-weight="bold">②</text>
+<text x="100" y="940" font-size="25" fill="#222" font-weight="bold">E — 앞에서 105~110 · L — 앞에서 250~255 (세워서)</text>
+<text x="100" y="984" font-size="25" fill="#475569">N 3개 — 왼쪽에서 약 107 · 210 · 312 (E와 L 사이)</text>
+<rect x="40" y="1004" width="44" height="34" fill="#bbf7d0" stroke="#15803d" stroke-width="3" rx="6"/>
+<text x="62" y="1030" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">③</text>
+<text x="100" y="1030" font-size="25" fill="#222" font-weight="bold">I — 앞 끝 · J — 앞에서 0~105, 두 J 사이 150</text>
+<text x="100" y="1074" font-size="25" fill="#475569">K(점선) — B 안쪽, 앞에서 110~255 · 높이 235~255</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1185" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1185" fill="#fff"/>
+<text x="500" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">매번 쓰고 나면 — 세척 ①~⑤</text>
+
+<g fill="#fff" stroke="#222" stroke-width="3">
+<rect x="30" y="90" width="455" height="345" rx="18"/>
+<rect x="515" y="90" width="455" height="345" rx="18"/>
+<rect x="30" y="455" width="455" height="345" rx="18"/>
+<rect x="515" y="455" width="455" height="345" rx="18"/>
+<rect x="30" y="820" width="455" height="345" rx="18"/>
+</g>
+<rect x="515" y="820" width="455" height="345" rx="18" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<g fill="#e8590c">
+<circle cx="70" cy="132" r="25"/>
+<circle cx="555" cy="132" r="25"/>
+<circle cx="70" cy="497" r="25"/>
+<circle cx="555" cy="497" r="25"/>
+<circle cx="70" cy="862" r="25"/>
+</g>
+<g fill="#fff" font-size="29" font-weight="bold" text-anchor="middle">
+<text x="70" y="142">1</text>
+<text x="555" y="142">2</text>
+<text x="70" y="507">3</text>
+<text x="555" y="507">4</text>
+<text x="70" y="872">5</text>
+</g>
+<g font-size="28" font-weight="bold" fill="#222">
+<text x="106" y="142">물 바꾸기</text>
+<text x="591" y="142">세척 10초 × 2번</text>
+<text x="106" y="507">맑은 물로 한 번 더</text>
+<text x="591" y="507">튜브 물 빼기</text>
+<text x="106" y="872">씻어 말리기</text>
+<text x="545" y="872" fill="#d62828">⚠ 하지 말 것</text>
+</g>
+
+<!-- ① 물 바꾸기 -->
+<rect x="70" y="175" width="110" height="140" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="73" y="215" width="104" height="97" rx="6" fill="#dbeafe"/>
+<rect x="225" y="170" width="22" height="130" rx="11" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="231" y="235" width="10" height="70" fill="#d62828"/>
+<circle cx="236" cy="308" r="17" fill="#d62828" stroke="#222" stroke-width="3"/>
+<text x="275" y="250" font-size="31" font-weight="bold" fill="#e8590c">40℃ 이하</text>
+<g font-size="25" fill="#222">
+<text x="60" y="357">재료를 비우고</text>
+<text x="60" y="389">미지근한 물(40℃ 이하)을 채움</text>
+<text x="60" y="421" fill="#52606d" font-size="24">용기 몸체(PET)는 60℃까지만</text>
+</g>
+
+<!-- ② 세척 2번 -->
+<rect x="545" y="170" width="200" height="58" rx="10" fill="#1d4ed8"/>
+<text x="645" y="208" text-anchor="middle" font-size="25" font-weight="bold" fill="#fff">세척 시작</text>
+<text x="560" y="290" font-size="34" font-weight="bold" fill="#e8590c">× 2번</text>
+<rect x="790" y="165" width="90" height="24" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<line x1="820" y1="189" x2="820" y2="268" stroke="#1d4ed8" stroke-width="6"/>
+<path d="M760,255 L940,255 C940,298 900,318 850,318 C800,318 760,298 760,255 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M767,266 L933,266 C929,296 895,311 850,311 C805,311 771,296 767,266 Z" fill="#dbeafe"/>
+<text x="850" y="298" text-anchor="middle" font-size="24" font-weight="bold" fill="#1d4ed8">큰 그릇</text>
+<g font-size="25" fill="#222">
+<text x="545" y="357">잔 칸에 큰 그릇을 먼저 놓기</text>
+<text x="545" y="389">기기 탭 → 세척(펌프당 10초)</text>
+<text x="545" y="421">→ [세척 시작]을 2번</text>
+</g>
+
+<!-- ③ 맑은 물로 한 번 더 -->
+<rect x="70" y="540" width="110" height="140" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="73" y="580" width="104" height="97" rx="6" fill="#e0f2fe"/>
+<path d="M300,570 A52,52 0 1 1 248,622" fill="none" stroke="#e8590c" stroke-width="6"/>
+<path d="M236,606 L248,630 L262,608 Z" fill="#e8590c"/>
+<text x="300" y="634" text-anchor="middle" font-size="30" font-weight="bold" fill="#e8590c">+1번</text>
+<g font-size="25" fill="#222">
+<text x="60" y="722">물을 맑은 물로 바꿔서</text>
+<text x="60" y="754">세척을 한 번 더</text>
+</g>
+
+<!-- ④ 튜브 물 빼기 -->
+<rect x="560" y="628" width="120" height="70" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="563" y="662" width="114" height="33" rx="6" fill="#dbeafe"/>
+<rect x="550" y="552" width="140" height="18" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="590" y="534" width="34" height="18" rx="3" fill="#222"/>
+<rect x="594" y="530" width="8" height="6" fill="#e8590c"/>
+<rect x="610" y="530" width="8" height="6" fill="#e8590c"/>
+<line x1="600" y1="570" x2="600" y2="596" stroke="#d62828" stroke-width="3"/>
+<line x1="610" y1="570" x2="610" y2="596" stroke="#222" stroke-width="3"/>
+<path d="M640,606 C652,606 652,584 652,570 L652,540" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<rect x="580" y="596" width="56" height="20" rx="9" fill="#64748b"/>
+<rect x="634" y="600" width="12" height="11" fill="#64748b"/>
+<line x1="740" y1="606" x2="662" y2="606" stroke="#222" stroke-width="3"/>
+<text x="745" y="614" font-size="25" font-weight="bold" fill="#222">물 밖</text>
+<text x="745" y="672" font-size="32" font-weight="bold" fill="#e8590c">1~2초만</text>
+<g font-size="24" fill="#222">
+<text x="545" y="726">뚜껑을 잡고 몸통을 돌려 열기</text>
+<text x="545" y="758">펌프를 물 밖으로 들고 펌프마다</text>
+<text x="545" y="790">1~2초만 돌림 <tspan fill="#d62828">(길게 돌리면 공회전 ✗)</tspan></text>
+</g>
+
+<!-- ⑤ 씻어 말리기 -->
+<rect x="60" y="910" width="95" height="125" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="150" y="950" width="58" height="36" rx="10" fill="#e0a800" stroke="#8a6d00" stroke-width="3"/>
+<ellipse cx="275" cy="1018" rx="52" ry="15" fill="#9aa5b1" stroke="#222" stroke-width="3"/>
+<text x="262" y="990" text-anchor="middle" font-size="24" fill="#52606d">드립 매트</text>
+<rect x="340" y="935" width="115" height="18" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="385" y="917" width="34" height="18" rx="3" fill="#222"/>
+<rect x="378" y="970" width="50" height="20" rx="9" fill="#64748b"/>
+<line x1="395" y1="953" x2="395" y2="970" stroke="#222" stroke-width="3"/>
+<rect x="330" y="985" width="135" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="345" y1="925" x2="452" y2="1042" stroke="#d62828" stroke-width="6"/>
+<line x1="452" y1="925" x2="345" y2="1042" stroke="#d62828" stroke-width="6"/>
+<g font-size="24" fill="#222">
+<text x="55" y="1087">용기·드립 매트: 부드러운 스펀지로</text>
+<text x="55" y="1119">뚜껑(펌프 모듈)은 물에 담그지 말고</text>
+<text x="55" y="1151">젖은 키친타월로 닦기</text>
+</g>
+
+<!-- ⑥ 하지 말 것 -->
+<g font-size="25" fill="#222">
+<text x="545" y="925"><tspan fill="#d62828" font-weight="bold">✗</tspan> 60℃가 넘는 뜨거운 물</text>
+<text x="545" y="967"><tspan fill="#d62828" font-weight="bold">✗</tspan> 뚜껑을 물에 담그기</text>
+<text x="572" y="999" font-size="24" fill="#52606d">(레버 커넥터는 방수 아님)</text>
+<text x="545" y="1041"><tspan fill="#d62828" font-weight="bold">✗</tspan> 큰 그릇 없이 세척 → 넘침</text>
+<text x="545" y="1083"><tspan fill="#d62828" font-weight="bold">✗</tspan> 솔·연마분 → 용기 긁힘</text>
+<text x="545" y="1125"><tspan fill="#d62828" font-weight="bold">✗</tspan> 재료를 넣은 채 하룻밤</text>
+</g>
+</svg>

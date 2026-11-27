@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="880" fill="#fff"/>
+<text x="500" y="56" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">재기 전 준비 — 용기는 절반, 노즐 아래에 컵</text>
+
+<!-- ① 용기 절반 -->
+<text x="40" y="114" font-size="29" font-weight="bold" fill="#e8590c">① 용기 4개에 물을 절반씩 (약 500 ml)</text>
+
+<!-- 가득 -->
+<g>
+<rect x="125" y="170" width="130" height="210" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="128" y="180" width="124" height="197" rx="6" fill="#bfdbfe"/>
+<rect x="118" y="150" width="144" height="24" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="150" y="350" width="60" height="24" rx="11" fill="#64748b"/>
+<rect x="208" y="355" width="16" height="12" fill="#64748b"/>
+<path d="M222,361 C236,361 236,330 236,300 L236,130" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+</g>
+<!-- 절반 -->
+<g>
+<rect x="420" y="135" width="160" height="260" rx="14" fill="none" stroke="#e8590c" stroke-width="5" stroke-dasharray="12 7"/>
+<rect x="435" y="170" width="130" height="210" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="438" y="275" width="124" height="102" rx="6" fill="#bfdbfe"/>
+<rect x="428" y="150" width="144" height="24" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="460" y="350" width="60" height="24" rx="11" fill="#64748b"/>
+<rect x="518" y="355" width="16" height="12" fill="#64748b"/>
+<path d="M532,361 C546,361 546,330 546,300 L546,130" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+<line x1="592" y1="275" x2="616" y2="275" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="592" y1="377" x2="616" y2="377" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="604" y1="275" x2="604" y2="377" stroke="#1d4ed8" stroke-width="3"/>
+<text x="624" y="322" font-size="25" font-weight="bold" fill="#1d4ed8">약</text>
+<text x="624" y="352" font-size="25" font-weight="bold" fill="#1d4ed8">500 ml</text>
+</g>
+<!-- 거의 빔 -->
+<g>
+<rect x="745" y="170" width="130" height="210" rx="10" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<rect x="748" y="352" width="124" height="25" rx="6" fill="#bfdbfe"/>
+<rect x="738" y="150" width="144" height="24" rx="6" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<rect x="770" y="350" width="60" height="24" rx="11" fill="#64748b"/>
+<rect x="828" y="355" width="16" height="12" fill="#64748b"/>
+<path d="M842,361 C856,361 856,330 856,300 L856,130" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+</g>
+<g text-anchor="middle">
+<text x="190" y="430" font-size="28" font-weight="bold" fill="#52606d">가득</text>
+<text x="190" y="466" font-size="25" fill="#52606d">조금 많이 나옴</text>
+<text x="500" y="430" font-size="28" font-weight="bold" fill="#15803d">절반 ✔</text>
+<text x="500" y="466" font-size="25" fill="#15803d">평균에 가까움</text>
+<text x="810" y="430" font-size="28" font-weight="bold" fill="#52606d">거의 빔</text>
+<text x="810" y="466" font-size="25" fill="#52606d">적게 나옴</text>
+</g>
+<text x="500" y="514" text-anchor="middle" font-size="25" fill="#222">물 높이에 따라 나오는 양이 15~20% 달라짐 (추정)</text>
+<line x1="40" y1="540" x2="960" y2="540" stroke="#d9e2ec" stroke-width="3"/>
+
+<!-- ② 노즐 아래 컵 -->
+<text x="40" y="590" font-size="29" font-weight="bold" fill="#e8590c">② 노즐 아래에 컵 놓기 (잔 칸 가운데)</text>
+
+<!-- 먼저: 버릴 컵 -->
+<rect x="60" y="610" width="400" height="44" rx="22" fill="#eef2f6"/>
+<text x="260" y="641" text-anchor="middle" font-size="25" font-weight="bold" fill="#52606d">먼저 — 튜브 채우기 할 때</text>
+<rect x="210" y="668" width="100" height="30" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<g fill="#93c5fd" stroke="#1d4ed8" stroke-width="3">
+<rect x="219" y="698" width="10" height="14"/>
+<rect x="240" y="698" width="10" height="14"/>
+<rect x="261" y="698" width="10" height="14"/>
+<rect x="282" y="698" width="10" height="14"/>
+</g>
+<line x1="224" y1="716" x2="224" y2="752" stroke="#1d4ed8" stroke-width="5" stroke-dasharray="6 8"/>
+<path d="M195,752 L325,752 L313,840 L207,840 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="345" y="790" font-size="27" font-weight="bold" fill="#222">버릴 컵</text>
+<text x="196" y="692" text-anchor="end" font-size="24" fill="#52606d">노즐 →</text>
+<text x="676" y="692" text-anchor="end" font-size="24" fill="#52606d">노즐 →</text>
+<!-- 그다음: 계량컵 -->
+<rect x="540" y="610" width="400" height="44" rx="22" fill="#fff4e6"/>
+<text x="740" y="641" text-anchor="middle" font-size="25" font-weight="bold" fill="#e8590c">그다음 — 10초 잴 때</text>
+<rect x="690" y="668" width="100" height="30" fill="#cbd2d9" stroke="#222" stroke-width="3"/>
+<g fill="#93c5fd" stroke="#1d4ed8" stroke-width="3">
+<rect x="699" y="698" width="10" height="14"/>
+<rect x="720" y="698" width="10" height="14"/>
+<rect x="741" y="698" width="10" height="14"/>
+<rect x="762" y="698" width="10" height="14"/>
+</g>
+<line x1="704" y1="716" x2="704" y2="790" stroke="#1d4ed8" stroke-width="6"/>
+<rect x="670" y="752" width="110" height="88" rx="6" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M780,770 C812,770 812,820 780,820" fill="none" stroke="#222" stroke-width="4"/>
+<rect x="673" y="800" width="104" height="37" fill="#bfdbfe"/>
+<g stroke="#222" stroke-width="3">
+<line x1="670" y1="772" x2="690" y2="772"/>
+<line x1="670" y1="792" x2="684" y2="792"/>
+<line x1="670" y1="812" x2="690" y2="812"/>
+</g>
+<text x="824" y="784" font-size="27" font-weight="bold" fill="#222">빈 계량컵</text>
+<text x="824" y="818" font-size="24" fill="#52606d">저울이면</text>
+<text x="824" y="848" font-size="24" fill="#52606d">컵 올리고 0점</text>
+</svg>

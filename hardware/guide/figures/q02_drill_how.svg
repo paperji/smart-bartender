@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1120" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1120" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">드릴로 구멍 뚫기 — 안전 3가지 · 순서 4칸</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">판·뚜껑은 무른 재료입니다. 천천히, 작은 구멍부터 넓혀 갑니다</text>
+<rect x="20" y="110" width="300" height="250" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="38" y="156" font-size="26" font-weight="bold" fill="#1f2933">클램프로 고정</text>
+<rect x="350" y="110" width="300" height="250" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="368" y="156" font-size="26" font-weight="bold" fill="#1f2933">보안경 쓰기</text>
+<rect x="680" y="110" width="300" height="250" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<text x="698" y="156" font-size="26" font-weight="bold" fill="#1f2933">장갑은 끼지 않기</text>
+<rect x="50" y="270" width="240" height="50" fill="#d9b88f" stroke="#222" stroke-width="3"/>
+<rect x="80" y="256" width="180" height="14" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<path d="M210,240 L270,240 L270,340 L210,340" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220" y1="228" x2="220" y2="256" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<rect x="206" y="214" width="28" height="16" fill="#555" stroke="#222" stroke-width="3"/>
+<circle cx="70" cy="210" r="22" fill="#15803d"/>
+<path d="M60.1,210 L67.8,218.4 L81,201.2" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390,260 Q500,230 610,260" fill="none" stroke="#555" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="410" y="240" width="80" height="56" fill="#d0ebff" stroke="#222" stroke-width="4" rx="20"/>
+<rect x="510" y="240" width="80" height="56" fill="#d0ebff" stroke="#222" stroke-width="4" rx="20"/>
+<line x1="490" y1="262" x2="510" y2="262" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="400" cy="210" r="22" fill="#15803d"/>
+<path d="M390.1,210 L397.8,218.4 L411,201.2" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="334" font-size="24" text-anchor="middle" fill="#52606d">부스러기가 튐</text>
+<rect x="790" y="250" width="80" height="70" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="16"/>
+<rect x="792" y="208" width="16" height="46" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="8"/>
+<rect x="812" y="208" width="16" height="46" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="8"/>
+<rect x="832" y="208" width="16" height="46" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="8"/>
+<rect x="852" y="208" width="16" height="46" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="8"/>
+<rect x="866" y="266" width="34" height="16" fill="#ffe8cc" stroke="#222" stroke-width="3" rx="8"/>
+<circle cx="730" cy="210" r="22" fill="#d62828"/>
+<line x1="721.2" y1="201.2" x2="738.8" y2="218.8" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<line x1="721.2" y1="218.8" x2="738.8" y2="201.2" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<text x="830" y="346" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">날에 말려 들어감</text>
+<rect x="20" y="380" width="225" height="380" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="54" cy="416" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="54" y="425.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
+<text x="84" y="426" font-size="24" font-weight="bold" fill="#1f2933">송곳으로 중심</text>
+<rect x="265" y="380" width="225" height="380" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="299" cy="416" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="299" y="425.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<text x="329" y="426" font-size="24" font-weight="bold" fill="#1f2933">Ø3 안내 구멍</text>
+<rect x="510" y="380" width="225" height="380" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="544" cy="416" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="544" y="425.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">③</text>
+<text x="574" y="426" font-size="24" font-weight="bold" fill="#1f2933">스텝드릴</text>
+<rect x="755" y="380" width="225" height="380" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="789" cy="416" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="789" y="425.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">④</text>
+<text x="819" y="426" font-size="24" font-weight="bold" fill="#1f2933">거스러미 정리</text>
+<rect x="45" y="630" width="175" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<line x1="132" y1="500" x2="132" y2="628" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+<rect x="116" y="460" width="32" height="56" fill="#d9b88f" stroke="#222" stroke-width="3" rx="10"/>
+<line x1="120" y1="630" x2="144" y2="630" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="132" y="700" font-size="24" text-anchor="middle" fill="#52606d">+ 표시 한가운데를</text>
+<text x="132" y="732" font-size="24" text-anchor="middle" fill="#52606d">꾹 찍음</text>
+<rect x="290" y="630" width="83.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="381.5" y="630" width="83.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="371" y="480" width="12" height="170" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="357" y="450" width="40" height="40" fill="#555" stroke="#222" stroke-width="3"/>
+<text x="377" y="700" font-size="24" text-anchor="middle" fill="#52606d">일반 드릴 날 Ø3</text>
+<text x="377" y="732" font-size="24" text-anchor="middle" fill="#52606d">(Ø3.5도 일반 날)</text>
+<rect x="535" y="630" width="67.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="642.5" y="630" width="67.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="612" y="608" width="20" height="18" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="606" y="590" width="32" height="18" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="600" y="572" width="44" height="18" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="594" y="554" width="56" height="18" fill="#ffd8a8" stroke="#222" stroke-width="3"/>
+<rect x="588" y="536" width="68" height="18" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="582" y="518" width="80" height="18" fill="#c9ced6" stroke="#222" stroke-width="3"/>
+<rect x="614" y="484" width="16" height="34" fill="#555" stroke="#222" stroke-width="3"/>
+<line x1="696" y1="563" x2="656" y2="563" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="684" y="530" font-size="24" font-weight="bold" fill="#e8590c">여기</text>
+<text x="684" y="602" font-size="24" font-weight="bold" fill="#e8590c">까지</text>
+<text x="622" y="700" font-size="24" text-anchor="middle" fill="#52606d">낮은 속도로</text>
+<text x="622" y="732" font-size="24" text-anchor="middle" fill="#52606d">원하는 단까지만</text>
+<rect x="780" y="630" width="67.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="887.5" y="630" width="67.5" height="30" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<polygon points="847.5,626 841.5,618 845.5,630" fill="#888" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="887.5,626 893.5,618 889.5,630" fill="#888" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="905,500 925,510 891,616 879,610" fill="#e8590c" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="867" y="700" font-size="24" text-anchor="middle" fill="#52606d">커터칼로 앞·뒤</text>
+<text x="867" y="732" font-size="24" text-anchor="middle" fill="#52606d">양면 다 정리</text>
+<rect x="20" y="780" width="960" height="150" fill="#f5f7fa" stroke="#cfd8e3" stroke-width="3" rx="12"/>
+<text x="46" y="822" font-size="24" fill="#222">• Ø3.5는 일반 드릴 날로 — 스텝드릴은 4mm부터라 못 뚫음</text>
+<text x="46" y="862" font-size="24" fill="#222">• 스텝드릴에 원하는 단이 없으면 한 단 작게 뚫고 줄로 넓힘</text>
+<text x="46" y="902" font-size="24" fill="#222">• PP 뚜껑은 특히 천천히 — 빨리 돌리면 열로 녹아 지저분해짐</text>
+<rect x="20" y="948" width="960" height="156" fill="#fff" stroke="#7e22ce" stroke-width="3" rx="12"/>
+<text x="46" y="990" font-size="28" font-weight="bold" fill="#7e22ce">드릴을 못 빌리면 — 손공구</text>
+<text x="46" y="1030" font-size="24" fill="#222">송곳으로 작은 구멍 → 테이퍼 리머를 돌려 넓힘</text>
+<text x="46" y="1064" font-size="24" fill="#222">사각 구멍은 커터칼 + 줄 · 구멍이 많아 몇 시간 걸림</text>
+<text x="46" y="1094" font-size="24" fill="#52606d">(리머·줄 세트·대형 커터칼 약 15,990원 — BOM 예산)</text>
+</svg>

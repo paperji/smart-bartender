@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1394" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1394" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">릴레이 4개 확인 — '딸깍' + 표시 LED</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">펌프 선은 꽂지 않은 채 · 명령은 Serial Bluetooth Terminal로 보냄</text>
+<rect x="40" y="134" width="560" height="300" rx="14" fill="#1d4ed8"/>
+<circle cx="118" cy="162" r="20" fill="#fecaca"/>
+<circle cx="118" cy="162" r="11" fill="#d62828" stroke="#fff" stroke-width="3"/>
+<rect x="62" y="186" width="112" height="176" rx="8" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="118" y="286" font-size="32" fill="#fff" font-weight="bold" text-anchor="middle">K1</text>
+<text x="118" y="406" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">GPIO26</text>
+<circle cx="252" cy="162" r="11" fill="#475569" stroke="#fff" stroke-width="3"/>
+<rect x="196" y="186" width="112" height="176" rx="8" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="252" y="286" font-size="32" fill="#fff" font-weight="bold" text-anchor="middle">K2</text>
+<text x="252" y="406" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">GPIO27</text>
+<circle cx="386" cy="162" r="11" fill="#475569" stroke="#fff" stroke-width="3"/>
+<rect x="330" y="186" width="112" height="176" rx="8" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="386" y="286" font-size="32" fill="#fff" font-weight="bold" text-anchor="middle">K3</text>
+<text x="386" y="406" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">GPIO32</text>
+<circle cx="520" cy="162" r="11" fill="#475569" stroke="#fff" stroke-width="3"/>
+<rect x="464" y="186" width="112" height="176" rx="8" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="520" y="286" font-size="32" fill="#fff" font-weight="bold" text-anchor="middle">K4</text>
+<text x="520" y="406" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">GPIO33</text>
+<text x="64" y="126" font-size="30" fill="#e8590c" font-weight="bold">딸깍!</text>
+<text x="40" y="466" font-size="24" fill="#3e4c59">빨간 점 = 켜진 표시 LED (채널마다 하나)</text>
+<rect x="620" y="134" width="340" height="300" rx="14" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<text x="640" y="172" font-size="26" fill="#102a43" font-weight="bold">보내는 명령</text>
+<text x="640" y="212" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">{"cmd":"run",</text>
+<text x="640" y="244" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">"p":1,"ms":2000}</text>
+<line x1="700" y1="258" x2="700" y2="272.8" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="700,284 691.6,270 708.4,270" fill="#e8590c"/>
+<text x="640" y="318" font-size="26" fill="#15803d" font-weight="bold">릴레이 1 딸깍</text>
+<text x="640" y="352" font-size="24" fill="#102a43">LED 2초 켜짐</text>
+<text x="640" y="384" font-size="24" fill="#102a43">→ 딸깍 꺼짐</text>
+<text x="640" y="418" font-size="24" fill="#e8590c" font-weight="bold">p를 2·3·4로 바꿔 반복</text>
+<rect x="40" y="494" width="920" height="80" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="3"/>
+<text x="155" y="542" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">채널</text>
+<text x="340" y="542" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">명령의 p</text>
+<text x="500" y="542" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">딸깍 소리</text>
+<text x="680" y="542" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">표시 LED</text>
+<text x="865" y="527" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle"><tspan x="865" dy="0">꺼질 때</tspan><tspan x="865" dy="30">확실히 꺼짐</tspan></text>
+<rect x="40" y="574" width="920" height="84" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="60" y="612" font-size="26" fill="#102a43" font-weight="bold">릴레이 1</text>
+<text x="60" y="644" font-size="24" fill="#3e4c59">GPIO26 · ⑫</text>
+<text x="340" y="628" font-size="32" fill="#102a43" font-weight="bold" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace">1</text>
+<rect x="482" y="598" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="662" y="598" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="847" y="598" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="40" y="658" width="920" height="84" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="60" y="696" font-size="26" fill="#102a43" font-weight="bold">릴레이 2</text>
+<text x="60" y="728" font-size="24" fill="#3e4c59">GPIO27 · ⑬</text>
+<text x="340" y="712" font-size="32" fill="#102a43" font-weight="bold" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace">2</text>
+<rect x="482" y="682" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="662" y="682" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="847" y="682" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="40" y="742" width="920" height="84" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="60" y="780" font-size="26" fill="#102a43" font-weight="bold">릴레이 3</text>
+<text x="60" y="812" font-size="24" fill="#3e4c59">GPIO32 · ⑭</text>
+<text x="340" y="796" font-size="32" fill="#102a43" font-weight="bold" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace">3</text>
+<rect x="482" y="766" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="662" y="766" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="847" y="766" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="40" y="826" width="920" height="84" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<text x="60" y="864" font-size="26" fill="#102a43" font-weight="bold">릴레이 4</text>
+<text x="60" y="896" font-size="24" fill="#3e4c59">GPIO33 · ⑮</text>
+<text x="340" y="880" font-size="32" fill="#102a43" font-weight="bold" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace">4</text>
+<rect x="482" y="850" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="662" y="850" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<rect x="847" y="850" width="36" height="36" rx="5" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<line x1="270" y1="494" x2="270" y2="910" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="410" y1="494" x2="410" y2="910" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="590" y1="494" x2="590" y2="910" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="770" y1="494" x2="770" y2="910" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="954" font-size="26" fill="#102a43" font-weight="bold">한꺼번에:</text>
+<text x="168" y="954" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">{"cmd":"clean","ms":1000}</text>
+<text x="40" y="990" font-size="24" fill="#102a43">→ 릴레이 1→2→3→4가 1초씩 차례로 딸깍</text>
+<text x="40" y="1038" font-size="26" fill="#102a43" font-weight="bold">정지 확인:</text>
+<text x="180" y="1038" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">{"cmd":"run","p":1,"ms":20000}</text>
+<text x="40" y="1074" font-size="24" fill="#102a43">→ 5초 뒤</text>
+<text x="150" y="1074" font-size="24" fill="#102a43" font-family="Consolas, 'D2Coding', monospace">{"cmd":"stop"}</text>
+<text x="350" y="1074" font-size="24" fill="#102a43">→ 릴레이 1이 바로 꺼짐 (stopped)</text>
+<rect x="40" y="1104" width="450" height="150" rx="14" fill="#ebfbee" stroke="#15803d" stroke-width="3"/>
+<text x="62" y="1150" font-size="26" fill="#15803d" font-weight="bold">✔ 4개 모두 됨 → A안 그대로</text>
+<text x="62" y="1192" font-size="24" fill="#102a43">릴레이에 'A안'이라고 적기</text>
+<text x="62" y="1226" font-size="24" fill="#102a43">→ 바(바텐더 앱)로</text>
+<rect x="510" y="1104" width="450" height="150" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="532" y="1150" font-size="26" fill="#e8590c" font-weight="bold">희미함 · 소리 없음 · 일부만</text>
+<text x="532" y="1192" font-size="24" fill="#102a43">먼저 ⑨⑪⑫~⑯ 소켓 확인</text>
+<text x="532" y="1226" font-size="24" fill="#102a43">→ 그래도 안 되면 B안 (그림 6-7)</text>
+<rect x="40" y="1274" width="920" height="100" rx="14" fill="#fff5f5" stroke="#d62828" stroke-width="3"/>
+<text x="62" y="1316" font-size="26" fill="#9b1c1c" font-weight="bold">⚠ 켜진 뒤 꺼지지 않고 계속 켜짐 → B안 문제 아님</text>
+<text x="62" y="1354" font-size="24" fill="#9b1c1c">전원 끄고: 점퍼 캡이 꽂혀 있지 않은지(A안 = 캡 없음), ⑫~⑮ 소켓 확인</text>
+</svg>

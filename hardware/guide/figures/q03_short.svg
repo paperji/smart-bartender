@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1390" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1390" fill="#ffffff"/>
+<text x="30.0" y="48.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">① 피복 8~10mm 벗기기 · 슬리브를 짧은 선에 먼저</tspan></text>
+<text x="40.0" y="112.0" font-size="24" font-weight="bold" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">펌프 리드 (가는 선)</tspan></text>
+<line x1="40.0" y1="170.0" x2="300.0" y2="170.0" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<line x1="300.0" y1="170.0" x2="350.0" y2="170.0" stroke="#c87533" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.0" y1="200.0" x2="350.0" y2="200.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="300.0" y1="188.0" x2="300.0" y2="212.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="350.0" y1="188.0" x2="350.0" y2="212.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="325.0" y="232.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="325.0" dy="0.0">8~10mm</tspan></text>
+<text x="520.0" y="112.0" font-size="24" font-weight="bold" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="520.0" dy="0.0">짧은 선 AWG20 (빨강·검정 각 약 6cm)</tspan></text>
+<line x1="520.0" y1="170.0" x2="570.0" y2="170.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="570.0" y1="170.0" x2="940.0" y2="170.0" stroke="#d62828" stroke-width="11" stroke-linecap="round"/>
+<line x1="520.0" y1="200.0" x2="570.0" y2="200.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="520.0" y1="188.0" x2="520.0" y2="212.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="570.0" y1="188.0" x2="570.0" y2="212.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="545.0" y="232.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="545.0" dy="0.0">8~10mm</tspan></text>
+<rect x="705.0" y="148.0" width="170.0" height="44.0" rx="16.923076923076923" fill="#e8f4fd" stroke="#6b8bab" stroke-width="3" fill-opacity="0.72"/>
+<rect x="713.0" y="151.0" width="14.0" height="38.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="853.0" y="151.0" width="14.0" height="38.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="775.0" y="151.0" width="30.0" height="38.0" rx="3" fill="#c3cad1" stroke="#7b8794" stroke-width="3"/>
+<text x="790.0" y="232.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="790.0" dy="0.0">솔더 슬리브 (P25)</tspan></text>
+<text x="40.0" y="284.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">슬리브는 굵은 쪽(짧은 선)에 먼저 끼워 둠 → ②에서 이음 위로 밀어 옴</tspan></text>
+<line x1="20.0" y1="310.0" x2="980.0" y2="310.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="360.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">② 같은 색끼리 겹치고, 납 고리를 한가운데</tspan></text>
+<line x1="40.0" y1="450.0" x2="450.0" y2="450.0" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<line x1="450.0" y1="447.0" x2="550.0" y2="447.0" stroke="#c87533" stroke-width="4" stroke-linecap="round"/>
+<line x1="450.0" y1="455.0" x2="550.0" y2="455.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="550.0" y1="455.0" x2="940.0" y2="455.0" stroke="#d62828" stroke-width="11" stroke-linecap="round"/>
+<rect x="400.0" y="429.0" width="200.0" height="46.0" rx="17.692307692307693" fill="#e8f4fd" stroke="#6b8bab" stroke-width="3" fill-opacity="0.72"/>
+<rect x="408.0" y="432.0" width="14.0" height="40.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="578.0" y="432.0" width="14.0" height="40.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="485.0" y="432.0" width="30.0" height="40.0" rx="3" fill="#c3cad1" stroke="#7b8794" stroke-width="3"/>
+<line x1="500.0" y1="428.0" x2="560.0" y2="404.0" stroke="#3e4c59" stroke-width="3" stroke-linecap="round"/>
+<text x="568.0" y="410.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="568.0" dy="0.0">은색 납 고리 = 겹친 곳 한가운데</tspan></text>
+<text x="40.0" y="520.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">두 심선을 나란히 겹쳐 살짝 비튼 뒤 슬리브를 밀어 옴</tspan></text>
+<text x="40.0" y="556.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">빨강-빨강 · 검정-검정 따로 — 이음 하나에 슬리브 1개 (모두 2개)</tspan></text>
+<line x1="20.0" y1="584.0" x2="980.0" y2="584.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="634.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">③ 열풍기 약 250~300℃ (또는 1단) · 약 20~40초</tspan></text>
+<polyline points="440.0,668.0 560.0,668.0 540.0,718.0 460.0,718.0 440.0,668.0" fill="#3e4c59" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M478,728 q9,7 0,14 q-9,7 0,14 q9,7 0,14" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,728 q9,7 0,14 q-9,7 0,14 q9,7 0,14" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M522,728 q9,7 0,14 q-9,7 0,14 q9,7 0,14" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="585.0" y="690.0" font-size="24" font-weight="bold" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="585.0" dy="0.0">열풍기 노즐</tspan></text>
+<text x="585.0" y="724.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="585.0" dy="0.0">가운데부터 쬠</tspan></text>
+<line x1="40.0" y1="800.0" x2="420.0" y2="800.0" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<line x1="580.0" y1="800.0" x2="940.0" y2="800.0" stroke="#d62828" stroke-width="11" stroke-linecap="round"/>
+<rect x="410.0" y="780.0" width="180.0" height="40.0" rx="15.384615384615383" fill="#e8f4fd" stroke="#6b8bab" stroke-width="3" fill-opacity="0.72"/>
+<rect x="418.0" y="783.0" width="14.0" height="34.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="568.0" y="783.0" width="14.0" height="34.0" rx="3" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="485.0" y="783.0" width="30.0" height="34.0" rx="3" fill="#c3cad1" stroke="#7b8794" stroke-width="3"/>
+<text x="40.0" y="860.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">은색 납이 녹아 스미고, 양 끝 빨간 고리가 녹아 붙으면 끝</tspan></text>
+<text x="40.0" y="896.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="40.0" dy="0.0">돌려 가며 고르게 — 한곳에 오래 쬐면 피복이 녹음</tspan></text>
+<line x1="20.0" y1="924.0" x2="980.0" y2="924.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="974.0" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">④ 식힌 뒤 당겨 보기(약 1kg) → 뚜껑 안에서 밖으로</tspan></text>
+<path d="M80,1086 L80,1300 Q80,1318 98,1318 L382,1318 Q400,1318 400,1300 L400,1086" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84.0" y="1200.0" width="312.0" height="114.0" rx="0" fill="#d0ebff" stroke="none" stroke-width="0" opacity="0.7"/>
+<line x1="84.0" y1="1200.0" x2="396.0" y2="1200.0" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+<text x="392.0" y="1190.0" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="392.0" dy="0.0">액면</tspan></text>
+<rect x="66.0" y="1056.0" width="348.0" height="30.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="206.0" y="1054.0" width="50.0" height="34.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<line x1="206.0" y1="1056.0" x2="206.0" y2="1086.0" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="256.0" y1="1056.0" x2="256.0" y2="1086.0" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<polyline points="224.0,1000.0 224.0,1092.0 200.0,1112.0 200.0,1122.0" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="238.0,1000.0 238.0,1092.0 262.0,1112.0 262.0,1122.0" fill="none" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="224.0" y1="1000.0" x2="224.0" y2="988.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="238.0" y1="1000.0" x2="238.0" y2="988.0" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="178.0" y1="1000.0" x2="178.0" y2="1056.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="166.0" y1="1000.0" x2="190.0" y2="1000.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="166.0" y1="1056.0" x2="190.0" y2="1056.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="162.0" y="1036.4" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="162.0" dy="0.0">3cm 이상</tspan></text>
+<rect x="187.0" y="1119.0" width="26.0" height="54.0" rx="8" fill="#e8f4fd" stroke="#6b8bab" stroke-width="3" fill-opacity="0.8"/>
+<rect x="190.0" y="1123.0" width="20.0" height="8.0" rx="2" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="190.0" y="1161.0" width="20.0" height="8.0" rx="2" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="190.0" y="1139.0" width="20.0" height="14.0" rx="2" fill="#c3cad1" stroke="#7b8794" stroke-width="3"/>
+<rect x="249.0" y="1119.0" width="26.0" height="54.0" rx="8" fill="#e8f4fd" stroke="#6b8bab" stroke-width="3" fill-opacity="0.8"/>
+<rect x="252.0" y="1123.0" width="20.0" height="8.0" rx="2" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="252.0" y="1161.0" width="20.0" height="8.0" rx="2" fill="#ef8a8a" stroke="none" stroke-width="0"/>
+<rect x="252.0" y="1139.0" width="20.0" height="14.0" rx="2" fill="#c3cad1" stroke="#7b8794" stroke-width="3"/>
+<path d="M200,1172 C200,1220 180,1250 190,1276" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262,1172 C262,1220 240,1250 214,1276" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150.0" y="1268.0" width="150.0" height="40.0" rx="14" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<ellipse cx="292.0" cy="1288.0" rx="10.0" ry="17.0" fill="#4a5868" stroke="none" stroke-width="0"/>
+<rect x="260.0" y="1242.0" width="20.0" height="28.0" rx="3" fill="#3e4c59" stroke="none" stroke-width="0"/>
+<text x="320.0" y="1298.0" font-size="24" font-weight="bold" fill="#3e4c59" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="320.0" dy="0.0">펌프</tspan></text>
+<text x="450.0" y="1030.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">짧은 선의 다른 끝을 뚜껑</tspan></text>
+<text x="450.0" y="1064.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">안 → 밖으로 Ø5에 넣음</tspan></text>
+<text x="450.0" y="1098.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">뚜껑 위로 3cm 이상 나오게</tspan></text>
+<line x1="282.0" y1="1146.0" x2="442.0" y2="1152.0" stroke="#3e4c59" stroke-width="3" stroke-linecap="round"/>
+<text x="450.0" y="1160.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">이음(슬리브)은 뚜껑 바로 아래,</tspan></text>
+<text x="450.0" y="1194.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">액면보다 높은 곳</tspan></text>
+<text x="450.0" y="1252.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">그다음 9번부터 그대로 —</tspan></text>
+<text x="450.0" y="1286.0" font-size="24" font-weight="normal" fill="#1f2933" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="450.0" dy="0.0">15·16번의 &quot;펌프 리드&quot; = 이 짧은 선</tspan></text>
+<line x1="20.0" y1="1330.0" x2="980.0" y2="1330.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="30.0" y="1372.0" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="30.0" dy="0.0">⚠ 열풍기 노즐은 쓴 뒤 5분 동안 만지지 않음 · 라이터로 데우지 않음</tspan></text>
+</svg>

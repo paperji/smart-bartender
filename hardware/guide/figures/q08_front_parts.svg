@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1150" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1150" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">앞판 F에 버튼·LED 끼우기</text>
+<text x="40" y="96" font-size="24" fill="#475569">몸체에 붙이기 전에 책상 위에서 합니다 · 구멍은 2단계에서 뚫어 둠</text>
+<text x="40" y="150" font-size="28" fill="#222" font-weight="bold">앞(바깥)에서 본 F — 410 × 115mm</text>
+<rect x="49" y="250" width="902" height="253" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<text x="269" y="320" font-size="40" fill="#cbd5e1" text-anchor="middle" font-weight="bold">앞(바깥) 면</text>
+<line x1="59" y1="376.5" x2="941" y2="376.5" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="66.6" y="362.5" font-size="24" fill="#475569">높이 가운데 (57.5)</text>
+<rect x="654" y="332.5" width="220" height="88" fill="none" stroke="#7e22ce" stroke-width="3" rx="10" stroke-dasharray="9 7"/>
+<circle cx="797" cy="376.5" r="20" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<circle cx="797" cy="376.5" r="12" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<circle cx="709" cy="376.5" r="8" fill="#fecaca" stroke="#d62828" stroke-width="3"/>
+<line x1="951" y1="180" x2="951" y2="244" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="797" y1="210" x2="951" y2="210" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)" marker-start="url(#as)"/>
+<line x1="709" y1="180" x2="951" y2="180" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)" marker-start="url(#as)"/>
+<line x1="797" y1="200" x2="797" y2="354.5" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="709" y1="170" x2="709" y2="366.5" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="874" y="202" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">70</text>
+<text x="830" y="172" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">110</text>
+<text x="951" y="539" font-size="24" fill="#475569" text-anchor="end" font-weight="bold">오른쪽 끝 ↑</text>
+<text x="827" y="436.5" font-size="26" fill="#222" font-weight="bold">버튼 Ø16</text>
+<text x="689" y="436.5" font-size="26" fill="#222" text-anchor="end" font-weight="bold">LED Ø5</text>
+<line x1="825" y1="420.5" x2="809" y2="394.5" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<line x1="689" y1="420.5" x2="703" y2="386.5" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="49" y="543" font-size="24" fill="#7e22ce" font-weight="bold">점선 = 베젤 03 자리 (F를 몸체에 붙인 뒤)</text>
+<line x1="30" y1="600" x2="970" y2="600" stroke="#cbd2d9" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="645" font-size="28" fill="#222" font-weight="bold">옆에서 본 모습 — 왼쪽이 앞(바깥), 오른쪽이 안쪽</text>
+<rect x="235" y="690" width="35" height="340" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="234.5" y="804" width="36" height="112" fill="#fff"/>
+<rect x="214" y="690" width="21" height="104.2" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="214" y="925.8" width="21" height="104.2" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="214" y="797" width="21" height="126" fill="#cbd5e1" stroke="#334155" stroke-width="3" rx="4"/>
+<rect x="235" y="807.5" width="110" height="105" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<rect x="270" y="790" width="18" height="140" fill="#94a3b8" stroke="#334155" stroke-width="3" rx="2"/>
+<rect x="345" y="834" width="36" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<rect x="345" y="876" width="36" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<line x1="50" y1="860" x2="206" y2="860" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="40" y="840" font-size="24" fill="#e8590c" font-weight="bold">앞에서 끼움</text>
+<text x="40" y="730" font-size="26" fill="#222" font-weight="bold">버튼 머리</text>
+<line x1="150" y1="740" x2="218" y2="807" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="290" y="1000" font-size="26" fill="#222" font-weight="bold">너트 — 뒤에서 조임</text>
+<line x1="320" y1="976" x2="279" y2="928" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<text x="389" y="868" font-size="24" fill="#222" font-weight="bold"><tspan x="389" dy="0">단자</tspan><tspan x="389" dy="31.2">1·2</tspan></text>
+<rect x="760" y="690" width="35" height="340" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="759.5" y="842.5" width="36" height="35" fill="#fff"/>
+<rect x="739" y="690" width="21" height="147.6" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="739" y="882.4" width="21" height="147.6" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M 760,842.5 L 746,842.5 A 17.5,17.5 0 0 0 746,877.5 L 760,877.5 Z" fill="#fecaca" stroke="#d62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="753" y="839.7" width="7" height="40.6" fill="#fca5a5" stroke="#d62828" stroke-width="3"/>
+<rect x="760" y="842.5" width="45" height="35" fill="#fecaca" stroke="#d62828" stroke-width="3"/>
+<circle cx="743.2" cy="850.2" r="6" fill="#d62828" stroke="#7f1d1d" stroke-width="3"/>
+<path d="M 795,830 q 26,-6 30,30 q -4,36 -30,30 z" fill="#fef3c7" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="805" y1="852" x2="945" y2="852" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+<line x1="805" y1="868" x2="910" y2="868" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+<text x="951" y="858" font-size="32" fill="#d62828" font-weight="bold">+</text>
+<text x="917" y="882" font-size="32" fill="#222" font-weight="bold">−</text>
+<line x1="560" y1="860" x2="720.5" y2="860" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="540" y="836" font-size="24" fill="#e8590c" font-weight="bold">앞에서 밀어 넣음</text>
+<text x="560" y="720" font-size="26" fill="#d62828" font-weight="bold">빨간 점 = 긴 다리(+) 쪽</text>
+<line x1="650" y1="732" x2="739.2" y2="844.2" stroke="#d62828" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="825" y="790" font-size="26" fill="#a16207" font-weight="bold">뒤에서 글루건</text>
+<line x1="850" y1="800" x2="811" y2="832" stroke="#a16207" stroke-width="3" stroke-linecap="round" marker-end="url(#ay)"/>
+<text x="815" y="935" font-size="26" fill="#222" font-weight="bold"><tspan x="815" dy="0">다리는</tspan><tspan x="815" dy="33.8">자르지 않음</tspan></text>
+<text x="815" y="1005" font-size="24" fill="#475569"><tspan x="815" dy="0">뒤로 약 2cm</tspan><tspan x="815" dy="31.2">(추정)</tspan></text>
+<text x="40" y="1090" font-size="24" fill="#7e22ce" font-weight="bold">점선 보라 = 베젤 03 — F를 몸체에 붙인 뒤 폼 양면테이프로 붙임</text>
+<text x="40" y="1124" font-size="24" fill="#475569">버튼 머리는 베젤 구멍(Ø18.8)으로 나오고, LED 테는 베젤 뒤쪽 홈에 들어감</text>
+</svg>

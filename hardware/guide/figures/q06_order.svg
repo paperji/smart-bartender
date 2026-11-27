@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="990" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">처음 전원 켜는 순서</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">한 손은 SW1에 — 이상하면 바로 끕니다</text>
+<rect x="40" y="120" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="88" cy="184" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="196.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="330" y="164" font-size="30" fill="#102a43" font-weight="bold">SW1이 OFF인지 봅니다</text>
+<text x="330" y="200" font-size="24" fill="#3e4c59">ON 표시 'I' 쪽이 눌려 있으면</text>
+<text x="330" y="230" font-size="24" fill="#3e4c59">반대쪽을 눌러 OFF로</text>
+<rect x="185" y="139" width="70" height="90" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
+<rect x="190" y="144" width="60" height="39" rx="4" fill="#4a4a4a"/>
+<rect x="190" y="185" width="60" height="39" rx="4" fill="#111"/>
+<text x="220" y="171.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
+<text x="220" y="216.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
+<text x="275" y="228" font-size="24" fill="#e8590c" font-weight="bold">OFF</text>
+<rect x="40" y="262" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="88" cy="326" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="338.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="330" y="306" font-size="30" fill="#102a43" font-weight="bold">어댑터를 콘센트에 꽂습니다</text>
+<text x="330" y="342" font-size="24" fill="#3e4c59">어댑터 플러그는 J1 DC잭에</text>
+<text x="330" y="372" font-size="24" fill="#3e4c59">꽂혀 있어야 합니다</text>
+<rect x="160" y="286" width="80" height="80" rx="12" fill="#eef1f4" stroke="#6b7785" stroke-width="3"/>
+<circle cx="186" cy="326" r="7" fill="#222"/>
+<circle cx="214" cy="326" r="7" fill="#222"/>
+<line x1="240" y1="318" x2="252" y2="318" stroke="#222" stroke-width="6" stroke-linecap="butt"/>
+<line x1="240" y1="334" x2="252" y2="334" stroke="#222" stroke-width="6" stroke-linecap="butt"/>
+<rect x="252" y="302" width="44" height="48" rx="8" fill="#222" stroke="#111" stroke-width="3"/>
+<line x1="296" y1="326" x2="318" y2="326" stroke="#52606d" stroke-width="8" stroke-linecap="round"/>
+<rect x="40" y="404" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="88" cy="468" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="480.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="330" y="448" font-size="30" fill="#102a43" font-weight="bold">한 손을 SW1에 두고 ON</text>
+<text x="330" y="484" font-size="24" fill="#3e4c59">손을 떼지 말고</text>
+<text x="330" y="514" font-size="24" fill="#3e4c59">다음 3초를 지켜봅니다</text>
+<rect x="185" y="423" width="70" height="90" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
+<rect x="190" y="428" width="60" height="39" rx="4" fill="#111"/>
+<rect x="190" y="469" width="60" height="39" rx="4" fill="#4a4a4a"/>
+<text x="220" y="455.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
+<text x="220" y="500.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
+<line x1="296" y1="416" x2="271.881" y2="435.863" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<polygon points="262,444 268.248,426.418 280.454,441.239" fill="#e8590c"/>
+<text x="268" y="516" font-size="24" fill="#e8590c" font-weight="bold">ON</text>
+<rect x="40" y="546" width="920" height="128" rx="16" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<circle cx="88" cy="610" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="622.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="330" y="590" font-size="30" fill="#102a43" font-weight="bold">3초 동안 지켜봅니다</text>
+<text x="330" y="626" font-size="24" fill="#3e4c59">냄새 · 연기 · '지지직' 소리가 없나?</text>
+<text x="330" y="656" font-size="24" fill="#d62828" font-weight="bold">이상하면 즉시 OFF → 어댑터 뽑기</text>
+<ellipse cx="220" cy="602" rx="50" ry="28" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="220" cy="602" r="15" fill="#222"/>
+<text x="220" y="662" font-size="26" fill="#e8590c" font-weight="bold" text-anchor="middle">3초</text>
+<rect x="40" y="688" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="88" cy="752" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="764.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="330" y="732" font-size="30" fill="#102a43" font-weight="bold">전압 5곳을 잽니다 (그림 6-4)</text>
+<text x="330" y="778" font-size="26" fill="#3e4c59">다이얼:</text>
+<text x="426" y="778" font-size="28" fill="#102a43" font-weight="bold">V</text>
+<line x1="448" y1="760" x2="476" y2="760" stroke="#102a43" stroke-width="3" stroke-linecap="butt"/>
+<line x1="448" y1="768" x2="476" y2="768" stroke="#102a43" stroke-width="3" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<text x="486" y="778" font-size="26" fill="#102a43" font-weight="bold">20V (직류 전압)</text>
+<rect x="180" y="698" width="80" height="110" rx="10" fill="#e0a800" stroke="#8a6d00" stroke-width="3"/>
+<rect x="189" y="708" width="62" height="32" rx="3" fill="#f4f7ec" stroke="#6b7785" stroke-width="3"/>
+<text x="220" y="732" font-size="24" fill="#222" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace">5.02</text>
+<circle cx="220" cy="776" r="20" fill="#333" stroke="#111" stroke-width="3"/>
+<line x1="220" y1="776" x2="230" y2="762" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<line x1="195" y1="808" x2="175" y2="814" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="245" y1="808" x2="265" y2="814" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<rect x="40" y="830" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="88" cy="894" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="88" y="906.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<text x="330" y="874" font-size="30" fill="#102a43" font-weight="bold">켠 지 약 5분 뒤 손등으로 대 봅니다</text>
+<text x="330" y="910" font-size="24" fill="#3e4c59">ESP32는 미지근해도 괜찮음</text>
+<text x="330" y="940" font-size="24" fill="#d62828" font-weight="bold">다른 부품이 뜨거우면 즉시 OFF</text>
+<circle cx="220" cy="888" r="38" fill="#fff" stroke="#222" stroke-width="4"/>
+<line x1="220" y1="888" x2="220" y2="862" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="220" y1="888" x2="240" y2="898" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<text x="220" y="950" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">5분</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="aK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="aO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="aS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="aY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker></defs><rect x="0" y="0" width="1000" height="1400" fill="#ffffff"/><text x="24" y="48" font-size="34" font-weight="bold" fill="#102a43" text-anchor="start"><tspan x="24" dy="0">퓨즈 F1 준비하고 G1·G2·G3로 잇기</tspan></text>
+<text x="24" y="88" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="24" dy="0">G1·G2·G3 = 2구 레버 커넥터 PCT-412. 몸통에 네임펜으로 이름을 씁니다.</tspan></text>
+<rect x="20" y="112" width="470" height="372" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="156" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">①</tspan> 3A 퓨즈 넣기</text>
+<rect x="60" y="230" width="110" height="50" rx="25" fill="#d62828" stroke="#9b1c1c" stroke-width="3" />
+<rect x="160" y="238" width="20" height="34" rx="0" fill="#b71c1c" stroke="#9b1c1c" stroke-width="3" />
+<rect x="330" y="230" width="110" height="50" rx="25" fill="#d62828" stroke="#9b1c1c" stroke-width="3" />
+<rect x="320" y="238" width="20" height="34" rx="0" fill="#b71c1c" stroke="#9b1c1c" stroke-width="3" />
+<polyline points="60,255 30,255" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,255 470,255" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="196" y="238" width="19.8" height="34" rx="4" fill="#c0c7cf" stroke="#6b7785" stroke-width="3" /><rect x="286.2" y="238" width="19.8" height="34" rx="4" fill="#c0c7cf" stroke="#6b7785" stroke-width="3" /><rect x="215.8" y="241" width="70.4" height="28" rx="0" fill="#eef6fb" stroke="#8aa4b8" stroke-width="3" /><line x1="215.8" y1="255.0" x2="286.2" y2="255.0" stroke="#6b7785" stroke-width="3"/><text x="251.0" y="228" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="251.0" dy="0">3A 퓨즈</tspan></text>
+<polyline points="251,330 251,284" fill="none" stroke="#e8590c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aO)"/>
+<text x="42" y="372" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start"><tspan x="42" dy="0">1. 홀더를 돌려 엶</tspan><tspan x="42" dy="32">2. 3A 퓨즈 1개를 넣음</tspan><tspan x="42" dy="32">3. 다시 돌려 닫음</tspan></text>
+<text x="300" y="436" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="300" dy="0">예비 2개는 따로</tspan></text>
+<rect x="510" y="112" width="470" height="372" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="530" y="156" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">②</tspan> 리드 정리</text>
+<rect x="670" y="236" width="150" height="46" rx="23.0" fill="#d62828" stroke="#9b1c1c" stroke-width="3" /><line x1="745.0" y1="239" x2="745.0" y2="279" stroke="#9b1c1c" stroke-width="3"/><text x="745.0" y="268.0" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="745.0" dy="0">3A</tspan></text>
+<polyline points="670,259 560,259" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="560,259 530,259" fill="none" stroke="#c47f2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,259 930,259" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="930,259 960,259" fill="none" stroke="#c47f2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="300" width="70" height="36" rx="3" fill="#f7e7b4" stroke="#c9a227" stroke-width="3" /><text x="580.0" y="326" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="580.0" dy="0">F-a</tspan></text>
+<rect x="886" y="300" width="70" height="36" rx="3" fill="#f7e7b4" stroke="#c9a227" stroke-width="3" /><text x="921.0" y="326" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="921.0" dy="0">F-b</tspan></text>
+<text x="745" y="372" font-size="24" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="745" dy="0">양쪽 리드를 약 10cm로 자름</tspan><tspan x="745" dy="32">끝 피복 9~10mm 벗김</tspan></text>
+<text x="745" y="446" font-size="24" font-weight="normal" fill="#52606d" text-anchor="middle"><tspan x="745" dy="0">번호 테이프: 한쪽 F-a, 다른 쪽 F-b</tspan></text>
+<rect x="20" y="504" width="960" height="516" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="548" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">③</tspan> 선을 레버 커넥터에 꽂기 (한 구멍에 한 가닥)</text>
+<rect x="40" y="600" width="80" height="110" rx="6" fill="#2b2b2b" stroke="#222222" stroke-width="3" />
+<text x="80" y="590" font-size="26" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="80" dy="0">SW1</tspan></text>
+<rect x="265.0" y="595.0" width="130" height="54" rx="10" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" fill-opacity="0.9"/><rect x="279.0" y="582.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><rect x="344.0" y="582.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><text x="330" y="631" font-size="28" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="330" dy="0">G1</tspan></text>
+<rect x="265.0" y="753.0" width="130" height="54" rx="10" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" fill-opacity="0.9"/><rect x="279.0" y="740.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><rect x="344.0" y="740.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><text x="330" y="789" font-size="28" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="330" dy="0">G2</tspan></text>
+<rect x="715.0" y="753.0" width="130" height="54" rx="10" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" fill-opacity="0.9"/><rect x="729.0" y="740.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><rect x="794.0" y="740.0" width="37.0" height="15" rx="4" fill="#f08c00" stroke="#b35c00" stroke-width="3" /><text x="780" y="789" font-size="28" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="780" dy="0">G3</tspan></text>
+<rect x="480" y="757" width="150" height="46" rx="23.0" fill="#d62828" stroke="#9b1c1c" stroke-width="3" /><line x1="555.0" y1="760" x2="555.0" y2="800" stroke="#9b1c1c" stroke-width="3"/><text x="555.0" y="789.0" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="555.0" dy="0">3A</tspan></text>
+<text x="555" y="740" font-size="26" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="555" dy="0">F1</tspan></text>
+<polyline points="120,622 265.0,622" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="610" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="150" dy="0">SW-a</tspan></text>
+<polyline points="120,688 170,688 170,780 265.0,780" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185" y="768" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="185" dy="0">SW-b</tspan></text>
+<polyline points="480,780 395.0,780" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437" y="826" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="437" dy="0">F-a</tspan></text>
+<polyline points="630,780 715.0,780" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="672" y="826" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="672" dy="0">F-b</tspan></text>
+<polyline points="395.0,622 940,622" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aR)"/>
+<text x="470" y="610" font-size="34" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="470" dy="0">②</tspan></text>
+<text x="500" y="606" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="500" dy="0">빨강 약 25cm → J1 +</tspan></text>
+<text x="500" y="664" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="500" dy="0">끝: G1 쪽 9~10mm · J1 쪽 6~7mm</tspan></text>
+<polyline points="845.0,780 940,780" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aR)"/>
+<text x="892" y="762" font-size="34" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="892" dy="0">④</tspan></text>
+<text x="40" y="884" font-size="26" font-weight="bold" fill="#102a43" text-anchor="start"><tspan x="40" dy="0">G1 = ② + SW-a</tspan><tspan x="40" dy="36">G2 = SW-b + F-a (③ 대신)</tspan><tspan x="40" dy="36">G3 = F-b + ④</tspan></text>
+<text x="560" y="884" font-size="26" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="560" dy="0">④ 빨강 약 30cm → TB1-8</tspan></text>
+<text x="560" y="920" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="560" dy="0">끝: G3 쪽 9~10mm</tspan><tspan x="560" dy="32">      TB1 쪽 10~11mm</tspan></text>
+<text x="40" y="1000" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start"><tspan x="40" dy="0">꽂을 때마다 레버를 내리고 살짝 당겨 보기</tspan></text>
+<rect x="20" y="1040" width="960" height="350" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="1084" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">④</tspan> G 안쪽 면 위쪽에 묶기</text>
+<text x="430" y="1083" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="430" dy="0">(위쪽 = 상판 C를 열면 손이 닿는 곳)</tspan></text>
+<rect x="50" y="1104" width="900" height="266" rx="4" fill="#fbfbf8" stroke="#6b7785" stroke-width="3" />
+<text x="935" y="1138" font-size="24" font-weight="normal" fill="#8a96a3" text-anchor="end"><tspan x="935" dy="0">G 안쪽 면</tspan></text>
+<rect x="722" y="1211" width="60" height="52" rx="4" fill="#2b2b2b" stroke="#222222" stroke-width="3" />
+<text x="752" y="1294" font-size="24" font-weight="bold" fill="#52606d" text-anchor="middle"><tspan x="752" dy="0">SW1</tspan></text>
+<circle cx="862" cy="1237" r="13" fill="#ffffff" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="360" y="1124" width="310" height="78" rx="6" fill="#dfe3e8" stroke="#6b7785" stroke-width="3" />
+<rect x="368" y="1142" width="44" height="44" rx="6" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" />
+<rect x="375" y="1130" width="30" height="13" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3" />
+<text x="390" y="1173" font-size="24" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="390" dy="0">G3</tspan></text>
+<rect x="563" y="1142" width="44" height="44" rx="6" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" />
+<rect x="570" y="1130" width="30" height="13" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3" />
+<text x="585" y="1173" font-size="24" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="585" dy="0">G2</tspan></text>
+<rect x="613" y="1142" width="44" height="44" rx="6" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3" />
+<rect x="620" y="1130" width="30" height="13" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3" />
+<text x="635" y="1173" font-size="24" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="635" dy="0">G1</tspan></text>
+<rect x="425" y="1144" width="110" height="40" rx="20.0" fill="#d62828" stroke="#9b1c1c" stroke-width="3" /><line x1="480.0" y1="1147" x2="480.0" y2="1181" stroke="#9b1c1c" stroke-width="3"/><text x="480.0" y="1173.0" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="480.0" dy="0">3A</tspan></text>
+<rect x="543" y="1116" width="12" height="94" rx="3" fill="#111" stroke="#111" stroke-width="3" />
+<polyline points="722,1225 635,1225 635,1186" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="722,1245 585,1245 585,1186" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="657,1164 800,1164 800,1374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,1186 390,1374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1330" font-size="34" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="800" dy="0">②</tspan></text>
+<text x="390" y="1330" font-size="34" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><tspan x="390" dy="0">④</tspan></text>
+<text x="818" y="1342" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="818" dy="0">→ J1 +</tspan></text>
+<text x="408" y="1342" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="408" dy="0">→ TB1-8</tspan></text>
+<text x="70" y="1150" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start"><tspan x="70" dy="0">퓨즈홀더 +</tspan><tspan x="70" dy="30">G1·G2·G3를</tspan><tspan x="70" dy="30">케이블타이로 묶음</tspan><tspan x="70" dy="30">레버가 위</tspan></text>
+<text x="70" y="1290" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="70" dy="0">나중에 ②·④를</tspan><tspan x="70" dy="30">뺐다 꽂기 쉽게</tspan></text></svg>

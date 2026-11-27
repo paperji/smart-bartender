@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="aO" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="990" fill="#fff"/>
+<text x="500" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">50 ml 확인용 레시피 — 펌프 1만 남기기</text>
+
+<!-- 왼쪽 휴대폰: 바꾸기 전 -->
+<text x="240" y="106" text-anchor="middle" font-size="28" font-weight="bold" fill="#52606d">바꾸기 전 (예)</text>
+<rect x="45" y="122" width="390" height="600" rx="32" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="200" y="138" width="80" height="10" rx="5" fill="#9aa5b1"/>
+<text x="75" y="198" font-size="30" font-weight="bold" fill="#222">추천 레시피</text>
+<g stroke="#d9e2ec" stroke-width="3">
+<line x1="70" y1="230" x2="410" y2="230"/>
+<line x1="70" y1="320" x2="410" y2="320"/>
+<line x1="70" y1="410" x2="410" y2="410"/>
+<line x1="70" y1="500" x2="410" y2="500"/>
+<line x1="70" y1="590" x2="410" y2="590"/>
+</g>
+<g font-size="27" fill="#222">
+<text x="80" y="285">펌프 1</text>
+<text x="80" y="375">펌프 2</text>
+<text x="80" y="465">펌프 3</text>
+<text x="80" y="555">펌프 4</text>
+</g>
+<!-- 버튼 -->
+<g fill="#fff" stroke="#52606d" stroke-width="3">
+<rect x="200" y="252" width="48" height="48" rx="10"/>
+<rect x="352" y="252" width="48" height="48" rx="10"/>
+<rect x="200" y="342" width="48" height="48" rx="10"/>
+<rect x="352" y="342" width="48" height="48" rx="10"/>
+<rect x="200" y="432" width="48" height="48" rx="10"/>
+<rect x="352" y="432" width="48" height="48" rx="10"/>
+<rect x="200" y="522" width="48" height="48" rx="10"/>
+<rect x="352" y="522" width="48" height="48" rx="10"/>
+</g>
+<g font-size="34" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="224" y="288">−</text><text x="376" y="288">+</text>
+<text x="224" y="378">−</text><text x="376" y="378">+</text>
+<text x="224" y="468">−</text><text x="376" y="468">+</text>
+<text x="224" y="558">−</text><text x="376" y="558">+</text>
+</g>
+<g font-size="26" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="300" y="286">70</text>
+<text x="300" y="376">60</text>
+<text x="300" y="466">40</text>
+<text x="300" y="556">30</text>
+</g>
+<!-- 펌프 2·3·4 의 [−] 강조 -->
+<g fill="none" stroke="#e8590c" stroke-width="4">
+<rect x="192" y="334" width="64" height="64" rx="12"/>
+<rect x="192" y="424" width="64" height="64" rx="12"/>
+<rect x="192" y="514" width="64" height="64" rx="12"/>
+</g>
+<text x="240" y="650" text-anchor="middle" font-size="25" fill="#52606d">숫자 단위: ml</text>
+
+<!-- 가운데 화살표 -->
+<path d="M448,420 L540,420" stroke="#e8590c" stroke-width="7" marker-end="url(#aO)"/>
+
+<!-- 오른쪽 휴대폰: 바꾼 뒤 -->
+<text x="760" y="106" text-anchor="middle" font-size="28" font-weight="bold" fill="#15803d">바꾼 뒤</text>
+<rect x="565" y="122" width="390" height="600" rx="32" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="720" y="138" width="80" height="10" rx="5" fill="#9aa5b1"/>
+<text x="595" y="198" font-size="30" font-weight="bold" fill="#222">추천 레시피</text>
+<line x1="590" y1="230" x2="930" y2="230" stroke="#d9e2ec" stroke-width="3"/>
+<line x1="590" y1="320" x2="930" y2="320" stroke="#d9e2ec" stroke-width="3"/>
+<text x="600" y="285" font-size="27" fill="#222">펌프 1</text>
+<g fill="#fff" stroke="#e8590c" stroke-width="4">
+<rect x="720" y="252" width="48" height="48" rx="10"/>
+<rect x="872" y="252" width="48" height="48" rx="10"/>
+</g>
+<g font-size="34" font-weight="bold" fill="#e8590c" text-anchor="middle">
+<text x="744" y="288">−</text><text x="896" y="288">+</text>
+</g>
+<rect x="776" y="254" width="88" height="44" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="820" y="286" text-anchor="middle" font-size="28" font-weight="bold" fill="#e8590c">50</text>
+<text x="600" y="368" font-size="25" fill="#9aa5b1">펌프 2 · 3 · 4 — 빠짐</text>
+<text x="600" y="420" font-size="25" fill="#52606d">예: 70에서 [−] 4번</text>
+<text x="600" y="452" font-size="25" fill="#52606d">→ 50 (한 번에 5 ml)</text>
+<rect x="590" y="600" width="340" height="64" rx="14" fill="#e8590c"/>
+<text x="760" y="642" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">기기로 제조 시작</text>
+
+<!-- 아래 설명 -->
+<g font-size="26">
+<text x="45" y="786" font-weight="bold" fill="#e8590c">①</text>
+<text x="82" y="786" fill="#222">펌프 2 · 3 · 4는 <tspan font-weight="bold">[−]</tspan>를 눌러 0 → 레시피에서 빠짐</text>
+<text x="45" y="830" font-weight="bold" fill="#e8590c">②</text>
+<text x="82" y="830" fill="#222">펌프 1은 <tspan font-weight="bold">[−] · [+]</tspan>로 50 ml에 가장 가깝게</text>
+<text x="45" y="874" font-weight="bold" fill="#e8590c">③</text>
+<text x="82" y="874" fill="#222"><tspan font-weight="bold">[기기로 제조 시작]</tspan> → 계량컵에 받기</text>
+</g>
+<rect x="45" y="900" width="910" height="70" rx="14" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="500" y="945" text-anchor="middle" font-size="25" fill="#1d4ed8">펌프 1이 레시피에 없으면 <tspan font-weight="bold">[다른 추천]</tspan>을 눌러 다시 받기</text>
+</svg>

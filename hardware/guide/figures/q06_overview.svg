@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 950" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="950" fill="#fff"/>
+<text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">6단계 한눈에 — 켜 보고 · 연결하고 · 딸깍 확인</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">펌프는 아직 꽂지 않습니다 — 전기와 블루투스만 확인</text>
+<rect x="40" y="150" width="80" height="92" rx="12" fill="#eef1f4" stroke="#6b7785" stroke-width="3"/>
+<circle cx="66" cy="196" r="7" fill="#222"/>
+<circle cx="94" cy="196" r="7" fill="#222"/>
+<text x="80" y="272" font-size="24" fill="#102a43" text-anchor="middle">콘센트</text>
+<line x1="120" y1="196" x2="140" y2="196" stroke="#222" stroke-width="6" stroke-linecap="butt"/>
+<rect x="140" y="162" width="100" height="68" rx="12" fill="#222" stroke="#111" stroke-width="3"/>
+<text x="190" y="205" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">어댑터</text>
+<rect x="50" y="300" width="180" height="150" rx="10" fill="#eef1f4" stroke="#6b7785" stroke-width="3"/>
+<text x="140" y="334" font-size="26" fill="#102a43" font-weight="bold" text-anchor="middle">뒤판 G</text>
+<rect x="105" y="345" width="70" height="74" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
+<rect x="110" y="350" width="60" height="31" rx="4" fill="#111"/>
+<rect x="110" y="383" width="60" height="31" rx="4" fill="#4a4a4a"/>
+<text x="140" y="371.64" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
+<text x="140" y="408.64" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
+<text x="140" y="442" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">SW1</text>
+<line x1="230" y1="360" x2="300" y2="360" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="230" y1="392" x2="300" y2="392" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<text x="262" y="344" font-size="24" fill="#d62828" font-weight="bold" text-anchor="middle">②·④</text>
+<rect x="290" y="140" width="420" height="390" rx="16" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<path d="M240,196 H600" fill="none" stroke="#52606d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="310" y="232" width="250" height="152" rx="10" fill="#1d4ed8"/>
+<rect x="324" y="262" width="48" height="92" rx="5" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="348" y="318" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="348" cy="248" r="8" fill="#d62828" stroke="#fff" stroke-width="3"/>
+<rect x="382" y="262" width="48" height="92" rx="5" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="406" y="318" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="406" cy="248" r="8" fill="#64748b" stroke="#fff" stroke-width="3"/>
+<rect x="440" y="262" width="48" height="92" rx="5" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="464" y="318" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="464" cy="248" r="8" fill="#64748b" stroke="#fff" stroke-width="3"/>
+<rect x="498" y="262" width="48" height="92" rx="5" fill="#3b82f6" stroke="#bfdbfe" stroke-width="3"/>
+<text x="522" y="318" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="522" cy="248" r="8" fill="#64748b" stroke="#fff" stroke-width="3"/>
+<text x="435" y="378" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">릴레이 K1~K4</text>
+<text x="322" y="226" font-size="28" fill="#e8590c" font-weight="bold">딸깍!</text>
+<rect x="600" y="160" width="96" height="56" rx="8" fill="#15803d"/>
+<text x="648" y="197" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">J1</text>
+<rect x="585" y="236" width="110" height="214" rx="8" fill="#15803d"/>
+<rect x="602" y="250" width="76" height="160" rx="4" fill="#1f2937"/>
+<text x="646" y="330" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle" transform="rotate(-90 646 330)">ESP32</text>
+<rect x="625" y="414" width="30" height="24" rx="3" fill="#b0b8c1" stroke="#6b7785" stroke-width="3"/>
+<rect x="312" y="420" width="74" height="70" rx="8" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3"/>
+<rect x="313.757" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="323.007" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="332.257" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="341.507" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="350.757" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="360.007" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="369.257" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="378.507" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<text x="349" y="450" font-size="24" fill="#d62828" font-weight="bold" text-anchor="middle">TB1</text>
+<text x="349" y="478" font-size="24" fill="#d62828" font-weight="bold" text-anchor="middle">+5V</text>
+<rect x="396" y="420" width="74" height="70" rx="8" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3"/>
+<rect x="397.757" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="407.007" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="416.257" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="425.507" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="434.757" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="444.007" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="453.257" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="462.507" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<text x="433" y="450" font-size="24" fill="#222" font-weight="bold" text-anchor="middle">TB2</text>
+<text x="433" y="478" font-size="24" fill="#222" font-weight="bold" text-anchor="middle">GND</text>
+<rect x="480" y="420" width="74" height="70" rx="8" fill="#e6f1fb" stroke="#5b7da3" stroke-width="3"/>
+<rect x="481.757" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="491.007" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="500.257" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="509.507" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="518.758" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="528.008" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="537.258" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<rect x="546.508" y="411" width="5.735" height="12" rx="3" fill="#f08c00" stroke="#b35c00" stroke-width="3"/>
+<text x="517" y="450" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">TB3</text>
+<text x="517" y="478" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">3V3</text>
+<text x="500" y="562" font-size="26" fill="#102a43" font-weight="bold" text-anchor="middle">전장 박스 (뚜껑 연 상태)</text>
+<path d="M722.6,308.0 A16,16 0 0 1 722.6,332.0" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M731.8,297.5 A30,30 0 0 1 731.8,342.5" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M741.0,286.9 A44,44 0 0 1 741.0,353.1" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="765" y="150" width="210" height="370" rx="30" fill="#222" stroke="#111" stroke-width="3"/>
+<rect x="840" y="164" width="60" height="8" rx="4" fill="#555"/>
+<rect x="779" y="186" width="182" height="310" rx="6" fill="#fff"/>
+<text x="870" y="236" font-size="26" fill="#102a43" font-weight="bold" text-anchor="middle">블루투스</text>
+<text x="870" y="274" font-size="26" fill="#15803d" font-weight="bold" text-anchor="middle">연결됨</text>
+<path d="M830,330 L860,362 L912,300" fill="none" stroke="#15803d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="870" y="562" font-size="26" fill="#102a43" font-weight="bold" text-anchor="middle">휴대폰</text>
+<rect x="50" y="498" width="38" height="58" rx="8" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="63" y="488" width="12" height="12" rx="2" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M69,488 C69,470 280,500 300,505" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="102" y="498" width="38" height="58" rx="8" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="115" y="488" width="12" height="12" rx="2" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M121,488 C121,470 280,500 300,505" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="154" y="498" width="38" height="58" rx="8" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="167" y="488" width="12" height="12" rx="2" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M173,488 C173,470 280,500 300,505" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="206" y="498" width="38" height="58" rx="8" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="219" y="488" width="12" height="12" rx="2" fill="#e4e7eb" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M225,488 C225,470 280,500 300,505" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<line x1="255" y1="470" x2="285" y2="520" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<line x1="285" y1="470" x2="255" y2="520" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<text x="40" y="612" font-size="26" fill="#d62828" font-weight="bold">펌프 선 ㉑~㉘: 아직 안 꽂음</text>
+<text x="40" y="646" font-size="24" fill="#3e4c59">(7단계에서 물속에 넣고 꽂음)</text>
+<text x="40" y="712" font-size="28" fill="#102a43" font-weight="bold">하는 순서</text>
+<rect x="40" y="730" width="280" height="90" rx="14" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="74" cy="775" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="74" y="784.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">가</text>
+<text x="108" y="769" font-size="28" fill="#102a43" font-weight="bold">전원 없이 점검</text>
+<text x="108" y="804" font-size="24" fill="#3e4c59">멀티미터 · 눈으로</text>
+<line x1="324" y1="775" x2="344.8" y2="775" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="356,775 342,783.4 342,766.6" fill="#e8590c"/>
+<rect x="360" y="730" width="280" height="90" rx="14" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="394" cy="775" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="394" y="784.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">나</text>
+<text x="428" y="769" font-size="28" fill="#102a43" font-weight="bold">첫 전원 켜기</text>
+<text x="428" y="804" font-size="24" fill="#3e4c59">전압 5곳 재기</text>
+<line x1="644" y1="775" x2="664.8" y2="775" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="676,775 662,783.4 662,766.6" fill="#e8590c"/>
+<rect x="680" y="730" width="280" height="90" rx="14" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="714" cy="775" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="714" y="784.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">다</text>
+<text x="748" y="769" font-size="28" fill="#102a43" font-weight="bold">블루투스 확인</text>
+<text x="748" y="804" font-size="24" fill="#3e4c59">이름 · hello</text>
+<rect x="40" y="842" width="280" height="90" rx="14" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="74" cy="887" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="74" y="896.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">라</text>
+<text x="108" y="881" font-size="28" fill="#102a43" font-weight="bold">릴레이 딸깍</text>
+<text x="108" y="916" font-size="24" fill="#3e4c59">4개 하나씩</text>
+<line x1="324" y1="887" x2="344.8" y2="887" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="356,887 342,895.4 342,878.6" fill="#e8590c"/>
+<rect x="360" y="842" width="280" height="90" rx="14" fill="#fff" stroke="#e8590c" stroke-width="3" stroke-dasharray="10 7"/>
+<circle cx="394" cy="887" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="394" y="896.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">마</text>
+<text x="428" y="881" font-size="28" fill="#102a43" font-weight="bold">B안 바꾸기</text>
+<text x="428" y="916" font-size="24" fill="#3e4c59">A안이 안 될 때만</text>
+<line x1="644" y1="887" x2="664.8" y2="887" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="676,887 662,895.4 662,878.6" fill="#e8590c"/>
+<rect x="680" y="842" width="280" height="90" rx="14" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="714" cy="887" r="25" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="714" y="896.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">바</text>
+<text x="748" y="881" font-size="28" fill="#102a43" font-weight="bold">바텐더 앱</text>
+<text x="748" y="916" font-size="24" fill="#3e4c59">연결 · 프라이밍</text>
+<path d="M820,820 V828 H180 V834" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="180,842 171.6,828 188.4,828" fill="#e8590c"/>
+</svg>

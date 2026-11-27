@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1020" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<title>릴레이 준비</title>
+<rect x="0" y="0" width="1000" height="1020" fill="#fff"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">릴레이 준비 — 표시 확인 · A안 점퍼 캡 빼기</text>
+<text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">빨간 점·NO 표시는 00 시작 손기술 ④ 에서 한 것. 없으면 지금 합니다.</text>
+<rect x="20.0" y="110.0" width="470.0" height="410.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="34.0" y="124.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
+<text x="55.0" y="154.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="88.0" y="156.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">JD-VCC 빨간 점 확인</text>
+<rect x="50.0" y="180.0" width="410.0" height="240.0" rx="8" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+<rect x="175.0" y="265.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
+<rect x="182.5" y="272.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
+<rect x="275.0" y="265.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
+<rect x="282.5" y="272.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
+<rect x="165.0" y="252.0" width="150.0" height="56.0" rx="6" fill="#111827" stroke="#000" stroke-width="2"/>
+<text x="240.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">점퍼 캡</text>
+<text x="190.0" y="350.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">JD-VCC</text>
+<text x="290.0" y="350.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
+<circle cx="190.0" cy="390.0" r="12" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<text x="214.0" y="398.0" font-size="24" fill="#fecaca" text-anchor="start" font-weight="bold">← 빨간 점</text>
+<text x="40.0" y="462.0" font-size="24" fill="#444" text-anchor="start"><tspan x="40" dy="0">VCC 와 바로 붙어 있어 헷갈립니다.</tspan><tspan x="40" dy="28">찍어 두면 A안·B안 모두 편합니다.</tspan></text>
+<rect x="510.0" y="110.0" width="470.0" height="410.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="524.0" y="124.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
+<text x="545.0" y="154.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="578.0" y="156.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">캡 뽑아 옆에 붙이기</text>
+<rect x="540.0" y="180.0" width="410.0" height="240.0" rx="8" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+<rect x="625.0" y="305.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
+<rect x="632.5" y="312.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
+<rect x="725.0" y="305.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
+<rect x="732.5" y="312.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
+<text x="640.0" y="380.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">JD-VCC</text>
+<text x="740.0" y="380.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
+<circle cx="640.0" cy="404.0" r="9" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<rect x="615.0" y="200.0" width="150.0" height="50.0" rx="6" fill="#111827" stroke="#000" stroke-width="2"/>
+<line x1="690.0" y1="292.0" x2="690.0" y2="262.0" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="785.0" y="236.0" font-size="26" fill="#e8590c" text-anchor="start" font-weight="bold">뽑기</text>
+<rect x="820.0" y="300.0" width="120.0" height="88.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<rect x="846.0" y="330.0" width="68.0" height="28.0" rx="4" fill="#111827"/>
+<text x="880.0" y="324.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">A안</text>
+<text x="530.0" y="462.0" font-size="24" fill="#444" text-anchor="start"><tspan x="530" dy="0">테이프로 모듈 옆에 보관하고</tspan><tspan x="530" dy="28">"A안" 이라고 적습니다 (B안 때 다시 씀).</tspan></text>
+<rect x="20.0" y="540.0" width="960.0" height="460.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="34.0" y="554.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
+<text x="55.0" y="584.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="88.0" y="586.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">NO 표시 확인 — 도통 모드 (•)))) · 4채널 모두</text>
+<rect x="48.0" y="620.0" width="150.0" height="250.0" rx="16" fill="#f59f00" stroke="#92400e" stroke-width="3"/>
+<rect x="64.0" y="638.0" width="118.0" height="54.0" rx="4" fill="#d9f99d" stroke="#365314" stroke-width="2"/>
+<text x="123.0" y="675.0" font-size="26" fill="#365314" text-anchor="middle" font-weight="bold">삐!</text>
+<circle cx="123.0" cy="765.0" r="46" fill="#374151" stroke="#111827" stroke-width="3"/>
+<line x1="123.0" y1="765.0" x2="92.0" y2="735.0" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<text x="123.0" y="845.0" font-size="26" fill="#111827" text-anchor="middle" font-weight="bold">•)))</text>
+<circle cx="85.0" cy="880.0" r="9" fill="#111827"/>
+<circle cx="160.0" cy="880.0" r="9" fill="#d62828"/>
+<text x="240.0" y="626.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">재기 1: COM ↔ 한쪽</text>
+<rect x="240.0" y="636.0" width="330.0" height="120.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="300.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="300.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="289.2" y1="701.2" x2="310.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="405.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="405.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="394.2" y1="701.2" x2="415.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="405.0" cy="712.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="510.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="510.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="499.2" y1="701.2" x2="520.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="510.0" cy="712.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<line x1="405.0" y1="736.0" x2="405.0" y2="790.0" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+<rect x="392.0" y="790.0" width="26.0" height="66.0" rx="7" fill="#222" stroke="#111827" stroke-width="1.5"/>
+<line x1="405.0" y1="856.0" x2="405.0" y2="884.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="510.0" y1="736.0" x2="510.0" y2="790.0" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+<rect x="497.0" y="790.0" width="26.0" height="66.0" rx="7" fill="#d62828" stroke="#111827" stroke-width="1.5"/>
+<line x1="510.0" y1="856.0" x2="510.0" y2="884.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<rect x="303.9" y="902.0" width="202.2" height="38.0" rx="19.0" fill="#15803d"/>
+<text x="405.0" y="930.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">삐 → 이쪽은 NC</text>
+<text x="610.0" y="626.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">재기 2: COM ↔ 다른 쪽</text>
+<rect x="610.0" y="636.0" width="330.0" height="120.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="670.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="670.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="659.2" y1="701.2" x2="680.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="670.0" cy="712.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="775.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="775.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="764.2" y1="701.2" x2="785.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="775.0" cy="712.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="880.0" y="666.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="880.0" cy="712.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="869.2" y1="701.2" x2="890.8" y2="722.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="775.0" y1="736.0" x2="775.0" y2="790.0" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+<rect x="762.0" y="790.0" width="26.0" height="66.0" rx="7" fill="#222" stroke="#111827" stroke-width="1.5"/>
+<line x1="775.0" y1="856.0" x2="775.0" y2="884.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="670.0" y1="736.0" x2="670.0" y2="790.0" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+<rect x="657.0" y="790.0" width="26.0" height="66.0" rx="7" fill="#d62828" stroke="#111827" stroke-width="1.5"/>
+<line x1="670.0" y1="856.0" x2="670.0" y2="884.0" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<rect x="628.4" y="902.0" width="293.2" height="38.0" rx="19.0" fill="#1d4ed8"/>
+<text x="775.0" y="930.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">조용 → "NO" 라고 적기</text>
+<text x="240.0" y="980.0" font-size="24" fill="#444" text-anchor="start">꺼진 릴레이는 COM 과 NC 가 붙어 있습니다. 조용한 쪽이 NO.</text>
+</svg>

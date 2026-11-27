@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1330" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="1000" height="1330" fill="#fff"/>
+<text x="500" y="52" text-anchor="middle" font-size="33" font-weight="bold" fill="#222">펌프·액체가 안 나올 때 — 위에서부터 차례로</text>
+
+<!-- 질문 상자 -->
+<g fill="#eef4ff" stroke="#1d4ed8" stroke-width="3">
+<rect x="30" y="85" width="440" height="110" rx="16"/>
+<rect x="30" y="285" width="440" height="110" rx="16"/>
+<rect x="30" y="485" width="440" height="110" rx="16"/>
+<rect x="30" y="685" width="440" height="110" rx="16"/>
+<rect x="30" y="885" width="440" height="110" rx="16"/>
+</g>
+<g font-size="29" font-weight="bold" fill="#1d4ed8">
+<text x="55" y="128">Q1</text>
+<text x="55" y="328">Q2</text>
+<text x="55" y="528">Q3</text>
+<text x="55" y="728">Q4</text>
+<text x="55" y="928">Q5</text>
+</g>
+<g font-size="27" font-weight="bold" fill="#222">
+<text x="110" y="128">앱에 기기가 연결됨?</text>
+<text x="110" y="328">릴레이가 '딸깍'?</text>
+<text x="110" y="528">펌프가 돎?</text>
+<text x="110" y="728">노즐로 액체가 나옴?</text>
+<text x="110" y="928">양이 레시피와 맞음?</text>
+</g>
+<g font-size="24" fill="#52606d">
+<text x="110" y="168">기기 탭에 기기 정보가 보임</text>
+<text x="110" y="368">기기 탭 프라이밍을 눌러 봄</text>
+<text x="110" y="568">윙 소리 · 떨림</text>
+<text x="110" y="768">튜브 끝에서 나옴</text>
+<text x="110" y="968">10단계 50 ml 검증</text>
+</g>
+
+<!-- 예 (아래로) -->
+<g stroke="#15803d" stroke-width="6">
+<line x1="250" y1="197" x2="250" y2="279" marker-end="url(#ag)"/>
+<line x1="250" y1="397" x2="250" y2="479" marker-end="url(#ag)"/>
+<line x1="250" y1="597" x2="250" y2="679" marker-end="url(#ag)"/>
+<line x1="250" y1="797" x2="250" y2="879" marker-end="url(#ag)"/>
+<line x1="250" y1="997" x2="250" y2="1079" marker-end="url(#ag)"/>
+</g>
+<g font-size="26" font-weight="bold" fill="#15803d">
+<text x="268" y="248">예</text>
+<text x="268" y="448">예</text>
+<text x="268" y="648">예</text>
+<text x="268" y="848">예</text>
+<text x="268" y="1048">예</text>
+</g>
+
+<!-- 아니요 (오른쪽) -->
+<g stroke="#d62828" stroke-width="6">
+<line x1="472" y1="140" x2="552" y2="140" marker-end="url(#ar)"/>
+<line x1="472" y1="340" x2="552" y2="340" marker-end="url(#ar)"/>
+<line x1="472" y1="540" x2="552" y2="540" marker-end="url(#ar)"/>
+<line x1="472" y1="740" x2="552" y2="740" marker-end="url(#ar)"/>
+<line x1="472" y1="940" x2="552" y2="940" marker-end="url(#ar)"/>
+</g>
+<g font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">
+<text x="510" y="126">아니요</text>
+<text x="510" y="326">아니요</text>
+<text x="510" y="526">아니요</text>
+<text x="510" y="726">아니요</text>
+<text x="510" y="926">아니요</text>
+</g>
+
+<!-- 답 상자 -->
+<g fill="#fff5f5" stroke="#d62828" stroke-width="3">
+<rect x="560" y="75" width="410" height="135" rx="16"/>
+<rect x="560" y="275" width="410" height="135" rx="16"/>
+<rect x="560" y="475" width="410" height="135" rx="16"/>
+<rect x="560" y="675" width="410" height="135" rx="16"/>
+<rect x="560" y="875" width="410" height="135" rx="16"/>
+</g>
+<g font-size="26" font-weight="bold" fill="#222">
+<text x="580" y="112">나. 앱 · 블루투스 표</text>
+<text x="580" y="312">다. 릴레이 표</text>
+<text x="580" y="512">다. 릴레이 표</text>
+<text x="580" y="712">라. 액체 · 양 표</text>
+<text x="580" y="912">라. 액체 · 양 표</text>
+</g>
+<g font-size="24" fill="#222">
+<text x="580" y="152">SW1 · ⑧ 연결 · 앱 권한</text>
+<text x="580" y="188">다른 폰 연결 끊기 · EN 버튼</text>
+<text x="580" y="352">⑨ · ⑯ · ⑪ 연결 확인</text>
+<text x="580" y="388">A안이 약하면 B안 (6단계)</text>
+<text x="580" y="552">COM에 5V? (⑰~⑳)</text>
+<text x="580" y="588">NO 선 · 펌프 이음 확인</text>
+<text x="580" y="752">체크밸브 화살표 · 튜브 채우기</text>
+<text x="580" y="788">물 높이 30 mm 이상 · 꺾임</text>
+<text x="580" y="952">10단계 캘리브레이션</text>
+<text x="580" y="988">뚜껑 Ø3 공기 구멍 · 물 보충</text>
+</g>
+
+<!-- 끝 -->
+<rect x="30" y="1085" width="440" height="80" rx="16" fill="#f0fdf4" stroke="#15803d" stroke-width="4"/>
+<text x="250" y="1137" text-anchor="middle" font-size="30" font-weight="bold" fill="#15803d">✔ 정상</text>
+
+<!-- 따로 -->
+<rect x="30" y="1190" width="940" height="120" rx="16" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="55" y="1235" font-size="27" font-weight="bold" fill="#e8590c">⚠ 전원을 켜자마자 펌프가 저절로 돌면</text>
+<text x="55" y="1280" font-size="25" fill="#222">펌프 빨강이 NC 단자에 물림 → 어댑터를 뽑고 NO 단자로 옮김</text>
+</svg>

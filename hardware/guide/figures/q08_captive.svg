@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1080" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1080" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">상판용 브래킷 4개 — 너트를 미리 붙여 두기</text>
+<text x="40" y="96" font-size="24" fill="#475569">캡티브 너트 = 브래킷에 붙어 있는 너트 · 상판 C를 위에서 볼트만 돌려 여닫음</text>
+<rect x="20" y="120" width="470" height="400" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="54" cy="158" r="22" fill="#e8590c"/>
+<text x="54" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="86" y="168" font-size="26" fill="#222" font-weight="bold">가로 다리 홈에 너트 넣기</text>
+<text x="86" y="202" font-size="24" fill="#475569">홈 테두리에 순간접착제 조금</text>
+<rect x="510" y="120" width="470" height="400" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="544" cy="158" r="22" fill="#e8590c"/>
+<text x="544" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="576" y="168" font-size="26" fill="#222" font-weight="bold">기름 바른 볼트를 끝까지</text>
+<text x="576" y="202" font-size="24" fill="#475569">홈 반대쪽 평평한 면에서 → 10분</text>
+<rect x="20" y="540" width="470" height="400" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="54" cy="578" r="22" fill="#e8590c"/>
+<text x="54" y="588.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="86" y="588" font-size="26" fill="#222" font-weight="bold">굳으면 볼트만 빼기</text>
+<text x="86" y="622" font-size="24" fill="#475569">너트는 홈에 붙어 남음</text>
+<rect x="510" y="540" width="470" height="400" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="544" cy="578" r="22" fill="#e8590c"/>
+<text x="544" y="588.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="576" y="588" font-size="26" fill="#222" font-weight="bold">(⑥에서) 뒤집어 B 맨 위에</text>
+<text x="576" y="622" font-size="24" fill="#475569">상판 C는 위에서 볼트만 돌림</text>
+<polygon points="144,460 312,460 312,425 214,425 165,376 165,278 130,278 130,446" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="229.8" y="425" width="24.5" height="35" fill="#fff"/>
+<rect x="130" y="335.8" width="35" height="24.5" fill="#fff"/>
+<rect x="221.4" y="425" width="41.3" height="21" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="144" y="327.4" width="21" height="41.3" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="222.8" y="429.2" width="38.5" height="16.8" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="144" y="328.8" width="16.8" height="38.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<circle cx="218.2" cy="420.8" r="6" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="265.8" cy="420.8" r="6" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>
+<text x="350" y="320" font-size="26" fill="#1d4ed8" text-anchor="middle" font-weight="bold">순간접착제</text>
+<line x1="350" y1="330" x2="269.8" y2="410.5" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" marker-end="url(#ab)"/>
+<text x="360" y="505" font-size="24" fill="#475569" text-anchor="middle" font-weight="bold">C가 얹힐 다리</text>
+<line x1="340" y1="482" x2="284" y2="466" stroke="#475569" stroke-width="3" stroke-linecap="round" marker-end="url(#as)"/>
+<polygon points="614,420 782,420 782,385 684,385 635,336 635,238 600,238 600,406" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="699.8" y="385" width="24.5" height="35" fill="#fff"/>
+<rect x="600" y="295.8" width="35" height="24.5" fill="#fff"/>
+<rect x="691.4" y="385" width="41.3" height="21" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="614" y="287.4" width="21" height="41.3" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="692.8" y="389.2" width="38.5" height="16.8" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="614" y="288.8" width="16.8" height="38.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="692.8" y="420" width="38.5" height="17.5" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="701.5" y="350" width="21" height="70" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="692.8" y="389.2" width="8.8" height="16.8" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="722.5" y="389.2" width="8.8" height="16.8" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<line x1="712" y1="483" x2="712" y2="451.5" stroke="#222" stroke-width="4" stroke-linecap="round" marker-end="url(#ak)"/>
+<path d="M 761,434 q -12,18 0,26 q 12,-8 0,-26 z" fill="#fde68a" stroke="#8a6d00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775" y="448" font-size="24" fill="#8a6d00" font-weight="bold">식용유·바셀린</text>
+<circle cx="905" cy="305" r="42" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="905" y1="305" x2="905" y2="277" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="905" y1="305" x2="925" y2="311" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<text x="905" y="387" font-size="28" fill="#e8590c" text-anchor="middle" font-weight="bold">약 10분</text>
+<polygon points="144,840 312,840 312,805 214,805 165,756 165,658 130,658 130,826" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="229.8" y="805" width="24.5" height="35" fill="#fff"/>
+<rect x="130" y="715.8" width="35" height="24.5" fill="#fff"/>
+<rect x="221.4" y="805" width="41.3" height="21" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="144" y="707.4" width="21" height="41.3" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="222.8" y="809.2" width="38.5" height="16.8" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="144" y="708.8" width="16.8" height="38.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="222.8" y="889" width="38.5" height="17.5" fill="#9ca3af" stroke="#222" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="231.5" y="819" width="21" height="70" fill="#9ca3af" stroke="#222" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="298" y1="854" x2="298" y2="917" stroke="#222" stroke-width="4" stroke-linecap="round" marker-end="url(#ak)"/>
+<text x="320" y="870" font-size="24" fill="#222" font-weight="bold"><tspan x="320" dy="0">볼트만</tspan><tspan x="320" dy="31.2">돌려 뺌</tspan></text>
+<text x="365" y="720" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">붙은 너트</text>
+<line x1="350" y1="730" x2="265.6" y2="808.6" stroke="#15803d" stroke-width="3" stroke-linecap="round" marker-end="url(#ag)"/>
+<rect x="650" y="745" width="30" height="180" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="650" y="715" width="282" height="30" fill="#e5e9ef" stroke="#64748b" stroke-width="3"/>
+<rect x="765.5" y="715" width="21" height="30" fill="#fff"/>
+<rect x="650" y="830.5" width="30" height="21" fill="#fff"/>
+<polygon points="692,745 836,745 836,775 752,775 710,817 710,901 680,901 680,757" fill="#ffe8cc" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="765.5" y="745" width="21" height="30" fill="#fff"/>
+<rect x="680" y="830.5" width="30" height="21" fill="#fff"/>
+<rect x="758.3" y="757" width="35.4" height="18" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="692" y="823.3" width="18" height="35.4" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="759.5" y="757" width="33" height="14.4" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="692" y="824.5" width="14.4" height="33" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="759.5" y="700" width="33" height="15" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="767" y="715" width="18" height="60" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="759.5" y="757" width="7.5" height="14.4" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="785" y="757" width="7.5" height="14.4" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="635" y="824.5" width="15" height="33" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="650" y="832" width="60" height="18" fill="#9ca3af" stroke="#222" stroke-width="3"/>
+<rect x="692" y="850" width="14.4" height="7.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<rect x="692" y="824.5" width="14.4" height="7.5" fill="#4b5563" stroke="#222" stroke-width="3"/>
+<line x1="776" y1="649" x2="776" y2="694" stroke="#222" stroke-width="4" stroke-linecap="round" marker-end="url(#ak)"/>
+<text x="845" y="690" font-size="28" fill="#222" font-weight="bold">상판 C</text>
+<text x="540" y="870" font-size="28" fill="#222" font-weight="bold">측판 B</text>
+<text x="810" y="840" font-size="26" fill="#15803d" font-weight="bold">붙여 둔 너트</text>
+<text x="810" y="872" font-size="24" fill="#475569">(홈이 아래)</text>
+<line x1="820" y1="818" x2="795" y2="769.4" stroke="#15803d" stroke-width="3" stroke-linecap="round" marker-end="url(#ag)"/>
+<rect x="20" y="960" width="960" height="110" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" rx="12"/>
+<text x="40" y="1000" font-size="24" fill="#222" font-weight="bold">왜? 상판 C를 얹으면 위 칸이 사방으로 막혀 너트를 손으로 잡을 수 없습니다.</text>
+<text x="40" y="1036" font-size="24" fill="#475569">빠진 너트가 릴레이 단자·레버 커넥터 위로 떨어지면 단락(+와 −가 닿음)됩니다.</text>
+</svg>

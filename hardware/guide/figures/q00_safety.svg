@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="1110" fill="#fff"/>
+<text x="500" y="52" font-size="36" font-weight="bold" fill="#1f2933" text-anchor="middle">꼭 지킬 안전 4가지</text>
+<rect x="20" y="80" width="470" height="500" rx="16" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<path d="M 20 96 Q 20 80 36 80 L 474 80 Q 490 80 490 96 L 490 144 L 20 144 Z" fill="#d62828"/>
+<text x="44" y="124" font-size="30" font-weight="bold" fill="#fff">① 배선 전엔 플러그 뽑기</text>
+<rect x="510" y="80" width="470" height="500" rx="16" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<path d="M 510 96 Q 510 80 526 80 L 964 80 Q 980 80 980 96 L 980 144 L 510 144 Z" fill="#d62828"/>
+<text x="534" y="124" font-size="30" font-weight="bold" fill="#fff">② +와 −가 닿지 않게</text>
+<rect x="20" y="595" width="470" height="500" rx="16" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<path d="M 20 611 Q 20 595 36 595 L 474 595 Q 490 595 490 611 L 490 659 L 20 659 Z" fill="#e8590c"/>
+<text x="44" y="639" font-size="30" font-weight="bold" fill="#fff">③ 드릴 · 칼 · 글루건</text>
+<rect x="510" y="595" width="470" height="500" rx="16" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M 510 611 Q 510 595 526 595 L 964 595 Q 980 595 980 611 L 980 659 L 510 659 Z" fill="#1d4ed8"/>
+<text x="534" y="639" font-size="30" font-weight="bold" fill="#fff">④ 아무도 마시지 않기</text>
+<rect x="54" y="184" width="110" height="150" rx="14" fill="#f1f3f5" stroke="#52606d" stroke-width="3"/>
+<circle cx="90" cy="259" r="11" fill="#52606d"/>
+<circle cx="128" cy="259" r="11" fill="#52606d"/>
+<text x="109" y="365" font-size="24" fill="#3e4c59" text-anchor="middle">콘센트</text>
+<rect x="234" y="214" width="96" height="90" rx="12" fill="#222"/>
+<line x1="216" y1="240" x2="234" y2="240" stroke="#c9d1d9" stroke-width="8" stroke-linecap="butt"/>
+<line x1="216" y1="278" x2="234" y2="278" stroke="#c9d1d9" stroke-width="8" stroke-linecap="butt"/>
+<text x="282" y="266" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">어댑터</text>
+<line x1="180" y1="196" x2="256" y2="196" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-start="url(#ae8590c)"/>
+<text x="270" y="202" font-size="28" font-weight="bold" fill="#e8590c">뽑기</text>
+<path d="M 330 259 C 370 259, 370 320, 400 320" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400" y="290" width="56" height="64" rx="6" fill="#222"/>
+<rect x="406" y="318" width="44" height="30" rx="4" fill="#52606d"/>
+<text x="428" y="280" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">SW1</text>
+<text x="428" y="382" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">OFF만 ✕</text>
+<text x="44" y="430" font-size="24" fill="#1f2933"><tspan x="44" dy="0">스위치(SW1)만 끄면 J1 · ② · G1에는</tspan><tspan x="44" dy="34">아직 전기가 남아 있습니다.</tspan><tspan x="44" dy="34">→ 선을 만질 때는 어댑터를</tspan><tspan x="44" dy="34">    콘센트에서 뽑습니다.</tspan></text>
+<line x1="550" y1="230" x2="715" y2="272" stroke="#d62828" stroke-width="14" stroke-linecap="round"/>
+<line x1="940" y1="230" x2="775" y2="272" stroke="#222" stroke-width="14" stroke-linecap="round"/>
+<line x1="715" y1="272" x2="746" y2="279" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<line x1="775" y1="272" x2="744" y2="279" stroke="#c87533" stroke-width="6" stroke-linecap="round"/>
+<polygon points="791,279 763.478,286.654 777.527,311.527 752.654,297.478 745,325 737.346,297.478 712.473,311.527 726.522,286.654 699,279 726.522,271.346 712.473,246.473 737.346,260.522 745,233 752.654,260.522 777.527,246.473 763.478,271.346" fill="#fde047" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="216" font-size="26" font-weight="bold" fill="#d62828">+ (5V)</text>
+<text x="920" y="216" font-size="26" font-weight="bold" fill="#222" text-anchor="end">− (GND)</text>
+<text x="745" y="370" font-size="26" font-weight="bold" fill="#d62828" text-anchor="middle">단락(쇼트) = 뜨거워지고 녹음</text>
+<text x="534" y="430" font-size="24" fill="#1f2933"><tspan x="534" dy="0">퓨즈가 멀쩡하다 ≠ 배선이 맞다.</tspan><tspan x="534" dy="34">퓨즈를 큰 값 · 철사로 바꾸지 않기.</tspan><tspan x="534" dy="34">USB와 어댑터를 동시에 ESP32에 ✕</tspan><tspan x="534" dy="34">(USB를 꽂을 땐 ⑧을 뽑고 끝을 감쌈)</tspan></text>
+<path d="M 44 765 Q 110 725 176 765" fill="none" stroke="#52606d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="46" y="741" width="56" height="48" rx="16" fill="#dbeafe" stroke="#222" stroke-width="4"/>
+<rect x="118" y="741" width="56" height="48" rx="16" fill="#dbeafe" stroke="#222" stroke-width="4"/>
+<line x1="102" y1="761" x2="118" y2="761" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<text x="110" y="880" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">보안경 ✔</text>
+<rect x="208" y="762" width="104" height="16" fill="#f1f3f5" stroke="#9aa5b1" stroke-width="2"/>
+<path d="M 290 760 L 290 714 L 242 714 L 242 826 L 290 826" fill="none" stroke="#52606d" stroke-width="10" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="290" y1="826" x2="290" y2="780" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<line x1="276" y1="840" x2="304" y2="840" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<line x1="290" y1="826" x2="290" y2="840" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<text x="260" y="880" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">클램프 ✔</text>
+<path d="M 379 820 L 379 750 Q 379 720 405 720 Q 431 720 431 750 L 431 820 Z" fill="#fde68a" stroke="#8a6d00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="371" cy="772" rx="12" ry="24" fill="#fde68a" stroke="#8a6d00" stroke-width="3"/>
+<rect x="375" y="816" width="60" height="18" rx="3" fill="#fcd34d" stroke="#8a6d00" stroke-width="3"/>
+<line x1="359" y1="720" x2="451" y2="834" stroke="#d62828" stroke-width="8" stroke-linecap="round"/>
+<line x1="451" y1="720" x2="359" y2="834" stroke="#d62828" stroke-width="8" stroke-linecap="round"/>
+<text x="405" y="880" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">장갑 ✕</text>
+<text x="44" y="933" font-size="24" fill="#1f2933"><tspan x="44" dy="0">드릴: 판은 클램프로, 보안경 쓰기.</tspan><tspan x="44" dy="33">회전 공구에 장갑은 말려 들어감.</tspan><tspan x="44" dy="33">커터칼은 쇠자를 대고 몸 바깥쪽으로.</tspan><tspan x="44" dy="33">글루건(150~200℃)은 받침대에 세움.</tspan><tspan x="44" dy="33">라이터로 데우기 ✕ (포맥스 유독가스)</tspan></text>
+<path d="M 580 708 L 680 708 L 670 836 L 590 836 Z" fill="#fff" stroke="#52606d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 584 748 L 676 748 L 670 836 L 590 836 Z" fill="#f9a8d4" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="772" r="74" fill="none" stroke="#d62828" stroke-width="9"/>
+<line x1="578" y1="720" x2="682" y2="824" stroke="#d62828" stroke-width="9" stroke-linecap="round"/>
+<text x="630" y="880" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">색 물 · 마시지 않음</text>
+<rect x="810" y="710" width="100" height="128" rx="10" fill="#f8fafc" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="830" y="804" width="52" height="24" rx="8" fill="#52606d"/>
+<line x1="882" y1="816" x2="892" y2="816" stroke="#52606d" stroke-width="7" stroke-linecap="round"/>
+<text x="860" y="695" font-size="24" font-weight="bold" fill="#3e4c59" text-anchor="middle">물 없는 용기</text>
+<line x1="804" y1="704" x2="916" y2="844" stroke="#d62828" stroke-width="8" stroke-linecap="round"/>
+<line x1="916" y1="704" x2="804" y2="844" stroke="#d62828" stroke-width="8" stroke-linecap="round"/>
+<text x="860" y="880" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">펌프 공회전 ✕</text>
+<text x="534" y="945" font-size="24" fill="#1f2933"><tspan x="534" dy="0">펌프 · 튜브가 식품용이 아니라서</tspan><tspan x="534" dy="34">기기에서 나온 액체는 마시지 않음.</tspan><tspan x="534" dy="34">시연은 색 물을 컵에 따르기까지.</tspan><tspan x="534" dy="34">펌프는 물 없이 돌리지 않기.</tspan></text>
+</svg>

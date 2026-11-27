@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1160" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<title>묶음 3 펌프 전원</title>
+<rect x="0" y="0" width="1000" height="1160" fill="#fff"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">묶음 3 — 펌프 전원 ⑰~⑳ (TB1 → 릴레이 COM)</text>
+<text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">COM 에만 꽂습니다. NO 는 펌프 빨강 자리(7·9단계), NC 는 안 씀.</text>
+<rect x="30.0" y="196.0" width="940.0" height="140.0" rx="10" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="147.0" y="186.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">K1 · 펌프 1</text>
+<text x="75.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="75.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="64.2" y1="275.2" x2="85.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="75.0" cy="286.0" r="24" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="147.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="147.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="136.2" y1="275.2" x2="157.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="147.0" cy="286.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="219.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="219.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="208.2" y1="275.2" x2="229.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<polyline points="147,304 147,374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="147.0" cy="396.0" r="24" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="147.0" y="404.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">17</text>
+<line x1="75.0" y1="304.0" x2="75.0" y2="374.0" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+<circle cx="75.0" cy="396.0" r="24" fill="#fff" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="75.0" y="404.6" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">21</text>
+<text x="219.0" y="404.0" font-size="24" fill="#6b7280" text-anchor="middle">안 씀</text>
+<text x="382.0" y="186.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">K2 · 펌프 2</text>
+<line x1="265.0" y1="210.0" x2="265.0" y2="326.0" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+<text x="310.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="310.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="299.2" y1="275.2" x2="320.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="310.0" cy="286.0" r="24" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="382.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="382.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="371.2" y1="275.2" x2="392.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="382.0" cy="286.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="454.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="454.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="443.2" y1="275.2" x2="464.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<polyline points="382,304 382,374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="382.0" cy="396.0" r="24" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="382.0" y="404.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">18</text>
+<line x1="310.0" y1="304.0" x2="310.0" y2="374.0" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+<circle cx="310.0" cy="396.0" r="24" fill="#fff" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="310.0" y="404.6" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">23</text>
+<text x="454.0" y="404.0" font-size="24" fill="#6b7280" text-anchor="middle">안 씀</text>
+<text x="617.0" y="186.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">K3 · 펌프 3</text>
+<line x1="500.0" y1="210.0" x2="500.0" y2="326.0" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+<text x="545.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="545.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="534.2" y1="275.2" x2="555.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="545.0" cy="286.0" r="24" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="617.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="617.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="606.2" y1="275.2" x2="627.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="617.0" cy="286.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="689.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="689.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="678.2" y1="275.2" x2="699.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<polyline points="617,304 617,374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="617.0" cy="396.0" r="24" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="617.0" y="404.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">19</text>
+<line x1="545.0" y1="304.0" x2="545.0" y2="374.0" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+<circle cx="545.0" cy="396.0" r="24" fill="#fff" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="545.0" y="404.6" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">25</text>
+<text x="689.0" y="404.0" font-size="24" fill="#6b7280" text-anchor="middle">안 씀</text>
+<text x="852.0" y="186.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">K4 · 펌프 4</text>
+<line x1="735.0" y1="210.0" x2="735.0" y2="326.0" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+<text x="780.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="780.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="769.2" y1="275.2" x2="790.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="780.0" cy="286.0" r="24" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="852.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">COM</text>
+<circle cx="852.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="841.2" y1="275.2" x2="862.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="852.0" cy="286.0" r="24" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="924.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NC</text>
+<circle cx="924.0" cy="286.0" r="18" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="913.2" y1="275.2" x2="934.8" y2="296.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<polyline points="852,304 852,374" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="852.0" cy="396.0" r="24" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="852.0" y="404.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<line x1="780.0" y1="304.0" x2="780.0" y2="374.0" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+<circle cx="780.0" cy="396.0" r="24" fill="#fff" stroke="#9aa5b1" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="780.0" y="404.6" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">27</text>
+<text x="924.0" y="404.0" font-size="24" fill="#6b7280" text-anchor="middle">안 씀</text>
+<text x="30.0" y="462.0" font-size="24" fill="#444" text-anchor="start">회색 점선 ㉑ ㉓ ㉕ ㉗ = 7·9단계. 단자 순서는 제품마다 다를 수 있어</text>
+<text x="30.0" y="494.0" font-size="24" fill="#444" text-anchor="start">그림보다 릴레이에 적어 둔 "NO" 표시를 따릅니다.</text>
+<rect x="46.0" y="568.0" width="208.0" height="48.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="50.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="76.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="102.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="128.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="154.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="152.0" y="570.0" width="22.0" height="44.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="180.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="206.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="232.7" y="573.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="84.8" y="530.0" width="130.4" height="36.0" rx="18.0" fill="#b91c1c"/>
+<text x="150.0" y="556.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">TB1 · 5번</text>
+<rect x="750.0" y="566.0" width="200.0" height="52.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="790.0" cy="592.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="782.2" y1="584.2" x2="797.8" y2="599.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="592.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="850.0" cy="592.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="842.2" y1="584.2" x2="857.8" y2="599.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="850.0" cy="592.0" r="19" fill="none" stroke="#e8590c" stroke-width="4"/>
+<circle cx="910.0" cy="592.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="902.2" y1="584.2" x2="917.8" y2="599.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="800.4" y="528.0" width="99.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
+<text x="850.0" y="554.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K1 COM</text>
+<text x="150.0" y="650.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">+5V 나눔</text>
+<text x="850.0" y="650.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 1 쪽</text>
+<polyline points="262,592 738,592" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="262,592 738,592" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500.0" cy="592.0" r="27" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="500.0" y="602.1" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">17</text>
+<text x="500.0" y="554.0" font-size="24" fill="#444" text-anchor="middle">AWG20 빨강 15cm</text>
+<text x="272.0" y="632.0" font-size="24" fill="#e8590c" text-anchor="start" font-weight="bold">10~11mm</text>
+<text x="728.0" y="632.0" font-size="24" fill="#e8590c" text-anchor="end" font-weight="bold">6~7mm</text>
+<line x1="30.0" y1="658.0" x2="970.0" y2="658.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<rect x="46.0" y="708.0" width="208.0" height="48.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="50.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="76.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="102.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="128.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="126.0" y="710.0" width="22.0" height="44.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="154.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="180.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="206.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="232.7" y="713.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="84.8" y="670.0" width="130.4" height="36.0" rx="18.0" fill="#b91c1c"/>
+<text x="150.0" y="696.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">TB1 · 4번</text>
+<rect x="750.0" y="706.0" width="200.0" height="52.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="790.0" cy="732.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="782.2" y1="724.2" x2="797.8" y2="739.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="732.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="850.0" cy="732.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="842.2" y1="724.2" x2="857.8" y2="739.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="850.0" cy="732.0" r="19" fill="none" stroke="#e8590c" stroke-width="4"/>
+<circle cx="910.0" cy="732.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="902.2" y1="724.2" x2="917.8" y2="739.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="800.4" y="668.0" width="99.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
+<text x="850.0" y="694.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K2 COM</text>
+<text x="150.0" y="790.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">+5V 나눔</text>
+<text x="850.0" y="790.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 2 쪽</text>
+<polyline points="262,732 738,732" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="262,732 738,732" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500.0" cy="732.0" r="27" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="500.0" y="742.1" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">18</text>
+<text x="500.0" y="694.0" font-size="24" fill="#444" text-anchor="middle">AWG20 빨강 15cm</text>
+<text x="272.0" y="772.0" font-size="24" fill="#e8590c" text-anchor="start" font-weight="bold">10~11mm</text>
+<text x="728.0" y="772.0" font-size="24" fill="#e8590c" text-anchor="end" font-weight="bold">6~7mm</text>
+<line x1="30.0" y1="798.0" x2="970.0" y2="798.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<rect x="46.0" y="848.0" width="208.0" height="48.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="50.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="76.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="102.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="100.0" y="850.0" width="22.0" height="44.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="128.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="154.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="180.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="206.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="232.7" y="853.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="84.8" y="810.0" width="130.4" height="36.0" rx="18.0" fill="#b91c1c"/>
+<text x="150.0" y="836.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">TB1 · 3번</text>
+<rect x="750.0" y="846.0" width="200.0" height="52.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="790.0" cy="872.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="782.2" y1="864.2" x2="797.8" y2="879.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="872.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="850.0" cy="872.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="842.2" y1="864.2" x2="857.8" y2="879.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="850.0" cy="872.0" r="19" fill="none" stroke="#e8590c" stroke-width="4"/>
+<circle cx="910.0" cy="872.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="902.2" y1="864.2" x2="917.8" y2="879.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="800.4" y="808.0" width="99.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
+<text x="850.0" y="834.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K3 COM</text>
+<text x="150.0" y="930.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">+5V 나눔</text>
+<text x="850.0" y="930.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 3 쪽</text>
+<polyline points="262,872 738,872" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="262,872 738,872" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500.0" cy="872.0" r="27" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="500.0" y="882.1" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">19</text>
+<text x="500.0" y="834.0" font-size="24" fill="#444" text-anchor="middle">AWG20 빨강 15cm</text>
+<text x="272.0" y="912.0" font-size="24" fill="#e8590c" text-anchor="start" font-weight="bold">10~11mm</text>
+<text x="728.0" y="912.0" font-size="24" fill="#e8590c" text-anchor="end" font-weight="bold">6~7mm</text>
+<line x1="30.0" y1="938.0" x2="970.0" y2="938.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<rect x="46.0" y="988.0" width="208.0" height="48.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="50.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="76.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="74.0" y="990.0" width="22.0" height="44.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="102.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="128.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="154.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="180.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="206.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="232.7" y="993.0" width="16.6" height="14.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="84.8" y="950.0" width="130.4" height="36.0" rx="18.0" fill="#b91c1c"/>
+<text x="150.0" y="976.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">TB1 · 2번</text>
+<rect x="750.0" y="986.0" width="200.0" height="52.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="790.0" cy="1012.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="782.2" y1="1004.2" x2="797.8" y2="1019.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="1012.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="850.0" cy="1012.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="842.2" y1="1004.2" x2="857.8" y2="1019.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="850.0" cy="1012.0" r="19" fill="none" stroke="#e8590c" stroke-width="4"/>
+<circle cx="910.0" cy="1012.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="902.2" y1="1004.2" x2="917.8" y2="1019.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="800.4" y="948.0" width="99.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
+<text x="850.0" y="974.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K4 COM</text>
+<text x="150.0" y="1070.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">+5V 나눔</text>
+<text x="850.0" y="1070.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 4 쪽</text>
+<polyline points="262,1012 738,1012" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="262,1012 738,1012" fill="none" stroke="#d62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500.0" cy="1012.0" r="27" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="500.0" y="1022.1" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<text x="500.0" y="974.0" font-size="24" fill="#444" text-anchor="middle">AWG20 빨강 15cm</text>
+<text x="272.0" y="1052.0" font-size="24" fill="#e8590c" text-anchor="start" font-weight="bold">10~11mm</text>
+<text x="728.0" y="1052.0" font-size="24" fill="#e8590c" text-anchor="end" font-weight="bold">6~7mm</text>
+<line x1="30.0" y1="1078.0" x2="970.0" y2="1078.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<text x="30.0" y="1110.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">나사 단자 잇는 법</text>
+<rect x="260.0" y="1080.0" width="36.0" height="36.0" rx="8" fill="#e8590c"/>
+<text x="278.0" y="1105.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="306.0" y="1104.0" font-size="24" fill="#222" text-anchor="start"><tspan x="306" dy="0">반시계로</tspan><tspan x="306" dy="30">2~3바퀴 풀기</tspan></text>
+<line x1="456.0" y1="1100.0" x2="492.0" y2="1100.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<rect x="505.0" y="1080.0" width="36.0" height="36.0" rx="8" fill="#e8590c"/>
+<text x="523.0" y="1105.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="551.0" y="1104.0" font-size="24" fill="#222" text-anchor="start"><tspan x="551" dy="0">6~7mm 꼰</tspan><tspan x="551" dy="30">심선 넣기</tspan></text>
+<line x1="701.0" y1="1100.0" x2="737.0" y2="1100.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<rect x="750.0" y="1080.0" width="36.0" height="36.0" rx="8" fill="#e8590c"/>
+<text x="768.0" y="1105.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="796.0" y="1104.0" font-size="24" fill="#222" text-anchor="start"><tspan x="796" dy="0">시계로 조이고</tspan><tspan x="796" dy="30">당겨 보기</tspan></text>
+</svg>

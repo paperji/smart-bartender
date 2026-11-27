@@ -9,13 +9,13 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Malgun Gothic','맑은 고딕','Noto Sans KR','NanumGothic',sans-serif;color:var(--ink);
- font-size:15px;line-height:1.65;background:#eef2f6}
+ font-size:16px;line-height:1.7;background:#eef2f6}
 main{max-width:980px;margin:0 auto;background:#fff;padding:36px 48px 80px;box-shadow:0 0 0 1px var(--line)}
 h1{font-size:28px;line-height:1.3;margin:0 0 12px;color:#102a43}
 h2{font-size:22px;margin:40px 0 14px;padding:6px 0 6px 12px;border-left:6px solid var(--acc);background:linear-gradient(90deg,#fff4e6,#fff)}
-h3{font-size:18px;margin:28px 0 10px;color:#243b53}
+h3{font-size:19px;margin:28px 0 10px;color:#243b53}
 h3.step{background:#102a43;color:#fff;padding:10px 14px;border-radius:8px;margin-top:8px}
-h4{font-size:16px;margin:22px 0 8px;color:#334e68;border-bottom:1px solid var(--line);padding-bottom:3px}
+h4{font-size:17px;margin:22px 0 8px;color:#334e68;border-bottom:1px solid var(--line);padding-bottom:3px}
 p{margin:8px 0}
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -37,13 +37,13 @@ input.ck{width:15px;height:15px;accent-color:#2b8a3e;flex:0 0 auto;vertical-alig
 li.task input:checked + span{color:#7b8794;text-decoration:line-through}
 li.task.done input:checked + span{color:inherit;text-decoration:none}
 .tw{overflow-x:auto;margin:10px 0}
-table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.5}
 th,td{border:1px solid #cbd2d9;padding:5px 7px;vertical-align:top}
 th{background:#f0f4f8;text-align:left;font-weight:bold}
 tbody tr:nth-child(even){background:#fbfcfd}
 figure{margin:16px 0;padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff}
 figure svg,figure img{display:block;width:100%;height:auto}
-figcaption{font-size:13px;font-weight:bold;color:#334e68;margin-top:6px;text-align:center}
+figcaption{font-size:14px;font-weight:bold;color:#334e68;margin-top:6px;text-align:center}
 figcaption .src{font-weight:normal;color:#9aa5b1;font-size:11px}
 hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 h2#toc + ul{columns:2;column-gap:28px}
@@ -59,6 +59,7 @@ h2#toc + ul > li{break-inside:avoid}
 #side a.l3{padding-left:16px;color:var(--sub);font-size:12.5px}
 #side a:hover{background:#f0f4f8;text-decoration:none}
 @media (min-width:1500px){#side{display:block} main{margin-left:calc(250px + (100vw - 250px - 980px)/2)}}
+@media (max-width:700px){main{padding:18px 14px 60px}}
 @media print{
  @page{size:A4;margin:12mm 11mm 13mm}
  body{background:#fff;font-size:10.2pt;line-height:1.5}
@@ -85,7 +86,8 @@ h2#toc + ul > li{break-inside:avoid}
 <div id="toolbar"><span id="cnt" style="margin-right:auto;font-size:13px;color:#52606d;align-self:center"></span>
 <button id="breset" type="button">체크 초기화</button><button id="bprint" type="button">인쇄 / PDF 저장 (A4)</button></div>
 <h1 id="h1">초보자용 제작가이드 (무납땜 기준) — 사용자의 감정 및 취향 분석 기반 AI 맞춤형 음료 및 칵테일 배합 메이커</h1>
-<blockquote class="note"><p>팀 <strong>홍당무</strong> · 안양대학교 정보전기전자공학과 캡스톤디자인Ⅱ (2026/2학기) · 작성 2026-11-10 · 2026-11-11 부품 구매 반영 · 최신화 BOM·970ml 용기·3D 프린팅 부품 반영<br>목표: 2학기 <strong>졸업작품 시제품</strong> · <strong>기말 시연(발표)</strong> · 졸업논문·특허용 실험 데이터 · 앱 화면 이름: "AI 스마트 바텐더" · 하드웨어 v2</p>
+<blockquote class="note"><p>팀 <strong>홍당무</strong> · 안양대학교 정보전기전자공학과 캡스톤디자인Ⅱ (2026/2학기) · 작성 2026-11-10 · 2026-11-11 부품 구매 반영 · 최신화 BOM·970ml 용기·3D 프린팅 부품 반영<br><strong>부품이 다 도착했고 바로 만들 거라면</strong> → 검수·브레드보드 시험을 빼고 만드는 순서대로만, 큰 글씨·큰 그림으로 정리한 <strong><a href="무납땜_바로만들기.html">무납땜 바로 만들기</a></strong> 를 보세요. 이 전체판은 자세한 이유·문제 해결이 필요할 때 봅니다.</p>
+<p>목표: 2학기 <strong>졸업작품 시제품</strong> · <strong>기말 시연(발표)</strong> · 졸업논문·특허용 실험 데이터 · 앱 화면 이름: "AI 스마트 바텐더" · 하드웨어 v2</p>
 <p><strong>이 가이드는 무납땜 기준입니다.</strong> <strong>인두기·열풍기 없이 집에서</strong> 만듭니다. 원래 납땜하던 20여 곳을 <strong>레버 커넥터</strong>(선을 꽂고 레버만 내리면 이어지는 부품)와 <strong>선이 미리 달린 부품</strong>으로 바꿨습니다. 구멍 뚫기(드릴)만 학교에서 빌리거나 손공구로 합니다(<a href="#s2-5">2.5</a>). 납땜으로 만드는 원래 방법은 <a href="제작가이드_납땜기준.md">납땜 기준 제작가이드</a>에 있습니다.</p>
 <p><strong>기준 문서</strong> (이 가이드와 숫자가 다르면 아래 문서가 우선입니다)</p>
 <ul><li>부품 목록(BOM): <a href="../BOM_무납땜기준.md"><code>../BOM_무납땜기준.md</code></a> · <code>../BOM_무납땜기준.xlsx</code> (부품 번호 <strong>P01~P80</strong>, 2026-11-11) · 두 기준 비교 통합판 <code>../BOM.xlsx</code></li><li>시스템 명세: <code>../../docs/SPEC.md</code> (v3.0 — 핀맵 · BLE 프로토콜은 v2.1 그대로 · 앱 동작)</li><li>회로도·실물 배선도: <code>../circuit/회로도.html</code> (<code>../circuit/schematic.svg</code>, <code>../circuit/wiring.svg</code>) — 전기 회로는 두 기준이 같습니다(무납땜은 선을 잇는 방법만 다름).</li><li>3D 프린팅 부품(출력 부품 01~07): <code>../3dprint/</code> (STL·모델 코드·출력 조건) — <a href="#appD">부록 D</a></li><li>펌웨어 설명서: <code>../../firmware/README.md</code>, 앱 설명서: <code>../../app/README.md</code></li><li>앱 받기(v3.1): 웹앱 <a href="https://paperji.github.io/smart-bartender/">https://paperji.github.io/smart-bartender/</a> (Chrome·Edge) · 안드로이드 APK / Windows EXE <a href="https://github.com/paperji/smart-bartender/releases/latest">https://github.com/paperji/smart-bartender/releases/latest</a></li><li>예전 판: <a href="조립가이드.md"><code>조립가이드.md</code></a> (2026-11-06 — 3D 출력 부품이 없을 때의 대안 방법까지 들어 있음)</li></ul></blockquote>

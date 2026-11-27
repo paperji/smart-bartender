@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<title>분배 커넥터 구멍 배정</title>
+<rect x="0" y="0" width="1000" height="1110" fill="#fff"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">분배 커넥터 TB1 · TB2 · TB3 — 구멍 배정</text>
+<text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">4단계에서 놓은 방향 그대로 (TB2 는 번호가 반대). 동그라미 = 전선 번호.</text>
+<text x="40.0" y="150.0" font-size="28" fill="#b91c1c" text-anchor="start" font-weight="bold">TB1  +5V 나눔</text>
+<rect x="40.0" y="170.0" width="920.0" height="74.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="60.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="97.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">1</text>
+<rect x="175.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="212.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">2</text>
+<rect x="290.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="327.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">3</text>
+<rect x="405.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="442.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">4</text>
+<rect x="520.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="557.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">5</text>
+<rect x="635.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="672.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">6</text>
+<rect x="750.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="787.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">7</text>
+<rect x="865.7" y="175.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="902.5" y="235.0" font-size="26" fill="#334155" text-anchor="middle">8</text>
+<circle cx="97.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="97.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="97.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">C1</text>
+<text x="97.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">+ 다리</text>
+<circle cx="212.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="212.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<text x="212.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K4</text>
+<text x="212.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">COM</text>
+<circle cx="327.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="327.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">19</text>
+<text x="327.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K3</text>
+<text x="327.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">COM</text>
+<circle cx="442.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="442.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">18</text>
+<text x="442.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K2</text>
+<text x="442.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">COM</text>
+<circle cx="557.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="557.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">17</text>
+<text x="557.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K1</text>
+<text x="557.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">COM</text>
+<circle cx="672.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="672.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="672.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">JD-VCC</text>
+<text x="672.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">(B안 VCC)</text>
+<circle cx="787.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="787.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="787.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="787.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">5V</text>
+<circle cx="902.5" cy="286.0" r="23" fill="#fff" stroke="#d62828" stroke-width="4"/>
+<text x="902.5" y="294.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<text x="902.5" y="340.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">F1</text>
+<text x="902.5" y="370.0" font-size="24" fill="#444" text-anchor="middle">에서</text>
+<text x="40.0" y="412.0" font-size="24" fill="#6b7280" text-anchor="start">B안이면 6번 ⑨ 는 릴레이 입력 헤더 VCC 핀으로 (6단계).</text>
+<text x="40.0" y="470.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">TB2  GND 나눔 (번호 반대)</text>
+<rect x="40.0" y="490.0" width="920.0" height="74.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="60.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="97.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">8</text>
+<rect x="175.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="212.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">7</text>
+<rect x="290.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="327.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">6</text>
+<rect x="405.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="442.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">5</text>
+<rect x="520.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="557.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">4</text>
+<rect x="635.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="672.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">3</text>
+<rect x="750.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="787.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">2</text>
+<rect x="865.7" y="495.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="902.5" y="555.0" font-size="26" fill="#334155" text-anchor="middle">1</text>
+<circle cx="97.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="97.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="97.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">C1</text>
+<text x="97.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">− 다리</text>
+<text x="212.5" y="660.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="327.5" y="660.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="327.5" y="690.0" font-size="24" fill="#9ca3af" text-anchor="middle">(시험 선)</text>
+<circle cx="442.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="442.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">28</text>
+<text x="442.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프4</text>
+<text x="442.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">−</text>
+<circle cx="557.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="557.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">26</text>
+<text x="557.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프3</text>
+<text x="557.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">−</text>
+<circle cx="672.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="672.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">24</text>
+<text x="672.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프2</text>
+<text x="672.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">−</text>
+<circle cx="787.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="787.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">22</text>
+<text x="787.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프1</text>
+<text x="787.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">−</text>
+<circle cx="902.5" cy="606.0" r="23" fill="#fff" stroke="#222" stroke-width="4"/>
+<text x="902.5" y="614.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<text x="902.5" y="660.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">J1</text>
+<text x="902.5" y="690.0" font-size="24" fill="#444" text-anchor="middle">−</text>
+<text x="40.0" y="732.0" font-size="24" fill="#6b7280" text-anchor="start">펌프 검정 ㉒~㉘ 은 7·9단계. 6번에는 4단계 시험 선을 남겨도 됩니다.</text>
+<text x="40.0" y="790.0" font-size="28" fill="#c2410c" text-anchor="start" font-weight="bold">TB3  3V3 나눔</text>
+<rect x="40.0" y="810.0" width="920.0" height="74.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="60.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="97.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">1</text>
+<rect x="175.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="212.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">2</text>
+<rect x="290.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="327.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">3</text>
+<rect x="405.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="442.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">4</text>
+<rect x="520.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="557.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">5</text>
+<rect x="635.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="672.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">6</text>
+<rect x="750.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="787.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">7</text>
+<rect x="865.7" y="815.0" width="73.6" height="20.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="902.5" y="875.0" font-size="26" fill="#334155" text-anchor="middle">8</text>
+<circle cx="97.5" cy="926.0" r="23" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="97.5" y="934.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">11</text>
+<text x="97.5" y="980.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">릴레이</text>
+<text x="97.5" y="1010.0" font-size="24" fill="#444" text-anchor="middle">VCC</text>
+<circle cx="212.5" cy="926.0" r="23" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="212.5" y="934.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">10</text>
+<text x="212.5" y="980.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="212.5" y="1010.0" font-size="24" fill="#444" text-anchor="middle">3V3</text>
+<circle cx="327.5" cy="926.0" r="23" fill="#fff" stroke="#e0a800" stroke-width="4"/>
+<text x="327.5" y="934.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">29</text>
+<text x="327.5" y="980.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">부저</text>
+<text x="327.5" y="1010.0" font-size="24" fill="#444" text-anchor="middle">VCC</text>
+<text x="442.5" y="980.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="557.5" y="980.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="672.5" y="980.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="787.5" y="980.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="902.5" y="980.0" font-size="24" fill="#9ca3af" text-anchor="middle">예비</text>
+<text x="40.0" y="1052.0" font-size="24" fill="#6b7280" text-anchor="start">B안이면 1번 ⑪ 은 비웁니다 (B안에서 3V3 연결 금지). ㉙ 는 9단계.</text>
+</svg>

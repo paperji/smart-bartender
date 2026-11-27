@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="920" fill="#ffffff"/>
+<text x="500.0" y="45.0" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="500.0" dy="0.0">같은 번호끼리 한 세트 — 펌프 · 몸통 · 뚜껑 · 연장선 양 끝</tspan></text>
+<line x1="119.0" y1="150.0" x2="119.0" y2="300.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<line x1="131.0" y1="150.0" x2="131.0" y2="300.0" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+<line x1="119.0" y1="132.0" x2="119.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="131.0" y1="125.0" x2="131.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<rect x="65.6" y="76.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="125.0" y="103.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="125.0" dy="0.0">1 박스 쪽</tspan></text>
+<rect x="65.6" y="196.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="125.0" y="223.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="125.0" dy="0.0">1 펌프 쪽</tspan></text>
+<clipPath id="q03four-clip1"><rect x="87" y="300" width="76" height="92" rx="14"/></clipPath>
+<rect x="87.0" y="300.0" width="76.0" height="92.0" rx="14" fill="#2f3640" stroke="#11161c" stroke-width="3" opacity="0.88"/>
+<g clip-path="url(#q03four-clip1)"><line x1="-5" y1="392" x2="50" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="21" y1="392" x2="76" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="47" y1="392" x2="102" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="73" y1="392" x2="128" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="99" y1="392" x2="154" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="125" y1="392" x2="180" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="151" y1="392" x2="206" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="177" y1="392" x2="232" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="203" y1="392" x2="258" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="229" y1="392" x2="284" y2="300" stroke="#5c6875" stroke-width="5"/></g>
+<rect x="79.0" y="312.0" width="92.0" height="12.0" rx="3" fill="#222222" stroke="#000000" stroke-width="2"/>
+<line x1="117.0" y1="392.0" x2="117.0" y2="440.0" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="127.0" y1="392.0" x2="127.0" y2="440.0" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+<rect x="30.0" y="450.0" width="190.0" height="190.0" rx="16" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="45.0" y="422.0" width="160.0" height="30.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="157.0" y="424.0" width="34.0" height="26.0" rx="3" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2"/>
+<text x="174.0" y="445.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="174.0" dy="0.0">1</tspan></text>
+<path d="M117,452 C85,500 55,560 65,600" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127,452 C95,500 65,560 75,600" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="59.0" y="592.0" width="120.0" height="38.0" rx="12" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<text x="119.0" y="619.0" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="119.0" dy="0.0">펌프</tspan></text>
+<rect x="124.0" y="486.0" width="38.0" height="44.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="143.0" y="518.8" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="143.0" dy="0.0">1</tspan></text>
+<text x="125.0" y="690.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="125.0" dy="0.0">빨강 → K1 NO</tspan></text>
+<text x="125.0" y="728.0" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="125.0" dy="0.0">검정 → TB2-2</tspan></text>
+<text x="125.0" y="768.0" font-size="26" font-weight="normal" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="125.0" dy="0.0">전선 ㉑ · ㉒</tspan></text>
+<text x="125.0" y="804.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="125.0" dy="0.0">박스 왼쪽 벽</tspan></text>
+<line x1="250.0" y1="70.0" x2="250.0" y2="830.0" stroke="#e4e9ee" stroke-width="3" stroke-linecap="round"/>
+<line x1="369.0" y1="150.0" x2="369.0" y2="300.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<line x1="381.0" y1="150.0" x2="381.0" y2="300.0" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+<line x1="369.0" y1="132.0" x2="369.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="381.0" y1="125.0" x2="381.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<rect x="315.6" y="76.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="375.0" y="103.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="375.0" dy="0.0">2 박스 쪽</tspan></text>
+<rect x="315.6" y="196.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="375.0" y="223.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="375.0" dy="0.0">2 펌프 쪽</tspan></text>
+<clipPath id="q03four-clip2"><rect x="337" y="300" width="76" height="92" rx="14"/></clipPath>
+<rect x="337.0" y="300.0" width="76.0" height="92.0" rx="14" fill="#2f3640" stroke="#11161c" stroke-width="3" opacity="0.88"/>
+<g clip-path="url(#q03four-clip2)"><line x1="245" y1="392" x2="300" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="271" y1="392" x2="326" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="297" y1="392" x2="352" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="323" y1="392" x2="378" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="349" y1="392" x2="404" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="375" y1="392" x2="430" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="401" y1="392" x2="456" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="427" y1="392" x2="482" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="453" y1="392" x2="508" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="479" y1="392" x2="534" y2="300" stroke="#5c6875" stroke-width="5"/></g>
+<rect x="329.0" y="312.0" width="92.0" height="12.0" rx="3" fill="#222222" stroke="#000000" stroke-width="2"/>
+<line x1="367.0" y1="392.0" x2="367.0" y2="440.0" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="377.0" y1="392.0" x2="377.0" y2="440.0" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+<rect x="280.0" y="450.0" width="190.0" height="190.0" rx="16" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="295.0" y="422.0" width="160.0" height="30.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="407.0" y="424.0" width="34.0" height="26.0" rx="3" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2"/>
+<text x="424.0" y="445.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="424.0" dy="0.0">2</tspan></text>
+<path d="M367,452 C335,500 305,560 315,600" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M377,452 C345,500 315,560 325,600" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="309.0" y="592.0" width="120.0" height="38.0" rx="12" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<text x="369.0" y="619.0" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="369.0" dy="0.0">펌프</tspan></text>
+<rect x="374.0" y="486.0" width="38.0" height="44.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="393.0" y="518.8" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="393.0" dy="0.0">2</tspan></text>
+<text x="375.0" y="690.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="375.0" dy="0.0">빨강 → K2 NO</tspan></text>
+<text x="375.0" y="728.0" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="375.0" dy="0.0">검정 → TB2-3</tspan></text>
+<text x="375.0" y="768.0" font-size="26" font-weight="normal" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="375.0" dy="0.0">전선 ㉓ · ㉔</tspan></text>
+<text x="375.0" y="804.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="375.0" dy="0.0">박스 왼쪽 벽</tspan></text>
+<line x1="500.0" y1="70.0" x2="500.0" y2="830.0" stroke="#e4e9ee" stroke-width="3" stroke-linecap="round"/>
+<line x1="619.0" y1="150.0" x2="619.0" y2="300.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<line x1="631.0" y1="150.0" x2="631.0" y2="300.0" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+<line x1="619.0" y1="132.0" x2="619.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="631.0" y1="125.0" x2="631.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<rect x="565.6" y="76.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="625.0" y="103.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="625.0" dy="0.0">3 박스 쪽</tspan></text>
+<rect x="565.6" y="196.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="625.0" y="223.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="625.0" dy="0.0">3 펌프 쪽</tspan></text>
+<clipPath id="q03four-clip3"><rect x="587" y="300" width="76" height="92" rx="14"/></clipPath>
+<rect x="587.0" y="300.0" width="76.0" height="92.0" rx="14" fill="#2f3640" stroke="#11161c" stroke-width="3" opacity="0.88"/>
+<g clip-path="url(#q03four-clip3)"><line x1="495" y1="392" x2="550" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="521" y1="392" x2="576" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="547" y1="392" x2="602" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="573" y1="392" x2="628" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="599" y1="392" x2="654" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="625" y1="392" x2="680" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="651" y1="392" x2="706" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="677" y1="392" x2="732" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="703" y1="392" x2="758" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="729" y1="392" x2="784" y2="300" stroke="#5c6875" stroke-width="5"/></g>
+<rect x="579.0" y="312.0" width="92.0" height="12.0" rx="3" fill="#222222" stroke="#000000" stroke-width="2"/>
+<line x1="617.0" y1="392.0" x2="617.0" y2="440.0" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="627.0" y1="392.0" x2="627.0" y2="440.0" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+<rect x="530.0" y="450.0" width="190.0" height="190.0" rx="16" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="545.0" y="422.0" width="160.0" height="30.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="657.0" y="424.0" width="34.0" height="26.0" rx="3" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2"/>
+<text x="674.0" y="445.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="674.0" dy="0.0">3</tspan></text>
+<path d="M617,452 C585,500 555,560 565,600" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M627,452 C595,500 565,560 575,600" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="559.0" y="592.0" width="120.0" height="38.0" rx="12" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<text x="619.0" y="619.0" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="619.0" dy="0.0">펌프</tspan></text>
+<rect x="624.0" y="486.0" width="38.0" height="44.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="643.0" y="518.8" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="643.0" dy="0.0">3</tspan></text>
+<text x="625.0" y="690.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="625.0" dy="0.0">빨강 → K3 NO</tspan></text>
+<text x="625.0" y="728.0" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="625.0" dy="0.0">검정 → TB2-4</tspan></text>
+<text x="625.0" y="768.0" font-size="26" font-weight="normal" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="625.0" dy="0.0">전선 ㉕ · ㉖</tspan></text>
+<text x="625.0" y="804.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="625.0" dy="0.0">박스 오른쪽 벽</tspan></text>
+<line x1="750.0" y1="70.0" x2="750.0" y2="830.0" stroke="#e4e9ee" stroke-width="3" stroke-linecap="round"/>
+<line x1="869.0" y1="150.0" x2="869.0" y2="300.0" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
+<line x1="881.0" y1="150.0" x2="881.0" y2="300.0" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+<line x1="869.0" y1="132.0" x2="869.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="881.0" y1="125.0" x2="881.0" y2="150.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<rect x="815.6" y="76.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="875.0" y="103.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="875.0" dy="0.0">4 박스 쪽</tspan></text>
+<rect x="815.6" y="196.0" width="118.9" height="38.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="875.0" y="223.6" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="875.0" dy="0.0">4 펌프 쪽</tspan></text>
+<clipPath id="q03four-clip4"><rect x="837" y="300" width="76" height="92" rx="14"/></clipPath>
+<rect x="837.0" y="300.0" width="76.0" height="92.0" rx="14" fill="#2f3640" stroke="#11161c" stroke-width="3" opacity="0.88"/>
+<g clip-path="url(#q03four-clip4)"><line x1="745" y1="392" x2="800" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="771" y1="392" x2="826" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="797" y1="392" x2="852" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="823" y1="392" x2="878" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="849" y1="392" x2="904" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="875" y1="392" x2="930" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="901" y1="392" x2="956" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="927" y1="392" x2="982" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="953" y1="392" x2="1008" y2="300" stroke="#5c6875" stroke-width="5"/><line x1="979" y1="392" x2="1034" y2="300" stroke="#5c6875" stroke-width="5"/></g>
+<rect x="829.0" y="312.0" width="92.0" height="12.0" rx="3" fill="#222222" stroke="#000000" stroke-width="2"/>
+<line x1="867.0" y1="392.0" x2="867.0" y2="440.0" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+<line x1="877.0" y1="392.0" x2="877.0" y2="440.0" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+<rect x="780.0" y="450.0" width="190.0" height="190.0" rx="16" fill="#f6f9fc" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="795.0" y="422.0" width="160.0" height="30.0" rx="4" fill="#cfd8e3" stroke="#52606d" stroke-width="3"/>
+<rect x="907.0" y="424.0" width="34.0" height="26.0" rx="3" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2"/>
+<text x="924.0" y="445.0" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="924.0" dy="0.0">4</tspan></text>
+<path d="M867,452 C835,500 805,560 815,600" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M877,452 C845,500 815,560 825,600" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="809.0" y="592.0" width="120.0" height="38.0" rx="12" fill="#5f6f81" stroke="#3e4c59" stroke-width="3"/>
+<text x="869.0" y="619.0" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="869.0" dy="0.0">펌프</tspan></text>
+<rect x="874.0" y="486.0" width="38.0" height="44.0" rx="5" fill="#f6e7b0" stroke="#a68a2c" stroke-width="2.5"/>
+<text x="893.0" y="518.8" font-size="30" font-weight="bold" fill="#1f2933" text-anchor="middle"><tspan x="893.0" dy="0.0">4</tspan></text>
+<text x="875.0" y="690.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="875.0" dy="0.0">빨강 → K4 NO</tspan></text>
+<text x="875.0" y="728.0" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="875.0" dy="0.0">검정 → TB2-5</tspan></text>
+<text x="875.0" y="768.0" font-size="26" font-weight="normal" fill="#1f2933" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="875.0" dy="0.0">전선 ㉗ · ㉘</tspan></text>
+<text x="875.0" y="804.0" font-size="24" font-weight="normal" fill="#3e4c59" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan x="875.0" dy="0.0">박스 오른쪽 벽</tspan></text>
+<line x1="20.0" y1="840.0" x2="980.0" y2="840.0" stroke="#d9e2ec" stroke-width="3" stroke-linecap="round"/>
+<text x="500.0" y="888.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan x="500.0" dy="0.0">박스 쪽 끝은 지금 잇지 않음 → 7단계(임시) · 9단계(최종)</tspan></text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="aK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="aO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="aS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="aY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker></defs><rect x="0" y="0" width="1000" height="1400" fill="#ffffff"/><text x="24" y="48" font-size="34" font-weight="bold" fill="#102a43" text-anchor="start"><tspan x="24" dy="0">뒤판 G에 스위치 SW1 끼우기</tspan></text>
+<text x="24" y="88" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="24" dy="0">G의 구멍 2개는 2단계에서 이미 뚫었습니다. 회색 = 이미 한 것, 주황 = 지금 할 일</tspan></text>
+<rect x="20" y="112" width="960" height="433" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="156" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">①</tspan> G 바깥면("뒤(바깥)")을 위로 놓기</text>
+<rect x="70" y="250" width="861.0" height="241.5" rx="4" fill="#fbfbf8" stroke="#6b7785" stroke-width="3" />
+<text x="901.0" y="400" font-size="40" font-weight="bold" fill="#8a96a3" text-anchor="end"><tspan x="901.0" dy="0">뒤(바깥)</tspan></text>
+<text x="901.0" y="446" font-size="24" font-weight="normal" fill="#8a96a3" text-anchor="end"><tspan x="901.0" dy="0">← 연필로 써 둔 글씨</tspan></text>
+<circle cx="154.0" cy="370.75" r="12.600000000000001" fill="#ffffff" stroke="#9aa5b1" stroke-width="4"/>
+<rect x="239.0" y="356.75" width="40" height="28" rx="0" fill="#ffffff" stroke="#e8590c" stroke-width="4" />
+<polyline points="154.0,230 154.0,354.75" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="259.0,194 259.0,352.75" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="70,236 154.0,236" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,230 70,244" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112.0" y="228" font-size="24" font-weight="bold" fill="#52606d" text-anchor="middle"><tspan x="112.0" dy="0">40</tspan></text>
+<polyline points="70,200 259.0,200" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,194 70,206" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273.0" y="208" font-size="24" font-weight="bold" fill="#52606d" text-anchor="start"><tspan x="273.0" dy="0">90 (mm, 왼쪽 끝에서 구멍 가운데까지)</tspan></text>
+<polyline points="154.0,384.75 154.0,505.5" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="533.5" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="70" dy="0">Ø12 = 어댑터 선 (9단계)</tspan></text>
+<polyline points="279.0,370.75 420,370.75" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="364.75" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start"><tspan x="430" dy="0">사각 구멍 = SW1 자리</tspan></text>
+<text x="430" y="398.75" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="430" dy="0">두 구멍 모두 높이 가운데</tspan></text>
+<text x="420" y="533.5" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="420" dy="0">퓨즈 구멍은 없음 (퓨즈는 선에 매다는 형)</tspan></text>
+<rect x="20" y="565" width="470" height="440" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="609" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">②</tspan> 리드부터 넣고 → "딸깍"</text>
+<rect x="250" y="662" width="22" height="200" rx="0" fill="#fbfbf8" stroke="#6b7785" stroke-width="3" />
+<text x="236" y="650" font-size="24" font-weight="bold" fill="#52606d" text-anchor="end"><tspan x="236" dy="0">바깥</tspan></text>
+<text x="286" y="650" font-size="24" font-weight="bold" fill="#52606d" text-anchor="start"><tspan x="286" dy="0">안쪽</tspan></text>
+<rect x="188" y="712" width="62" height="100" rx="8" fill="#2b2b2b" stroke="#222222" stroke-width="3" />
+<rect x="250" y="724" width="22" height="76" rx="0" fill="#3d3d3d" stroke="#222222" stroke-width="3" />
+<rect x="272" y="724" width="76" height="76" rx="4" fill="#2b2b2b" stroke="#222222" stroke-width="3" />
+<polyline points="272,727 284,712" fill="none" stroke="#888" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272,797 284,812" fill="none" stroke="#888" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348,747 440,747" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348,777 440,777" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="436" y="734" width="26" height="56" rx="3" fill="#ffffff" stroke="#222222" stroke-width="3" />
+<polyline points="52,762 174,762" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aO)"/>
+<text x="42" y="906" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start"><tspan x="42" dy="0">1. 리드선부터 사각 구멍에</tspan><tspan x="42" dy="31">    넣어 안쪽으로 빼냄</tspan><tspan x="42" dy="31">2. 몸통을 밀어 "딸깍"</tspan></text>
+<rect x="510" y="565" width="470" height="440" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="530" y="609" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">③</tspan> 바깥에서 보면 — "I"가 위</text>
+<rect x="560" y="640" width="370" height="230" rx="4" fill="#fbfbf8" stroke="#6b7785" stroke-width="3" />
+<rect x="637.0" y="695.0" width="86" height="120" rx="8" fill="#2b2b2b" stroke="#222222" stroke-width="3" /><rect x="646.0" y="704.0" width="68" height="102" rx="6" fill="#3d3d3d" stroke="#111" stroke-width="3" /><line x1="646.0" y1="755" x2="714.0" y2="755" stroke="#111" stroke-width="3"/><text x="680" y="735.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="680" dy="0">I</tspan></text><text x="680" y="795.0" font-size="26" font-weight="bold" fill="#cfd8e3" text-anchor="middle"><tspan x="680" dy="0">O</tspan></text>
+<polyline points="740,720 800,700" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aO)"/>
+<text x="808" y="702" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start"><tspan x="808" dy="0">I = 켜짐</tspan><tspan x="808" dy="32">(ON)</tspan></text>
+<text x="808" y="810" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="808" dy="0">O = 꺼짐</tspan><tspan x="808" dy="30">(OFF)</tspan></text>
+<text x="535" y="918" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="535" dy="0">헐거우면 마지막 시험 뒤</tspan><tspan x="535" dy="30">안쪽 둘레를 글루건으로</tspan></text>
+<rect x="20" y="1025" width="960" height="360" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3" /><text x="40" y="1069" font-size="30" font-weight="bold" fill="#102a43"><tspan fill="#e8590c">④</tspan> 안쪽에서 리드 정리</text>
+<rect x="40" y="1090" width="26" height="230" rx="0" fill="#fbfbf8" stroke="#6b7785" stroke-width="3" />
+<text x="53" y="1352" font-size="24" font-weight="bold" fill="#52606d" text-anchor="middle"><tspan x="53" dy="0">G</tspan></text>
+<rect x="66" y="1160" width="70" height="76" rx="4" fill="#2b2b2b" stroke="#222222" stroke-width="3" />
+<polyline points="136,1180 470,1180" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,1180 508,1180" fill="none" stroke="#c47f2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="136,1216 470,1216" fill="none" stroke="#d62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,1216 508,1216" fill="none" stroke="#c47f2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200" y="1148" width="86" height="36" rx="3" fill="#f7e7b4" stroke="#c9a227" stroke-width="3" /><text x="243.0" y="1174" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="243.0" dy="0">SW-a</tspan></text>
+<rect x="200" y="1218" width="86" height="36" rx="3" fill="#f7e7b4" stroke="#c9a227" stroke-width="3" /><text x="243.0" y="1244" font-size="24" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="243.0" dy="0">SW-b</tspan></text>
+<polyline points="470,1142 508,1142" fill="none" stroke="#102a43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aK)" marker-start="url(#aK)"/>
+<text x="489" y="1128" font-size="24" font-weight="bold" fill="#102a43" text-anchor="middle"><tspan x="489" dy="0">9~10mm 벗김</tspan></text>
+<polyline points="545,1166 580,1230" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,1166 545,1230" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,1180 640,1180" fill="none" stroke="#9aa5b1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="590,1216 640,1216" fill="none" stroke="#9aa5b1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<rect x="640" y="1168" width="34" height="60" rx="4" fill="#ffffff" stroke="#9aa5b1" stroke-width="3" />
+<text x="700" y="1190" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="700" dy="0">끝 커넥터는</tspan><tspan x="700" dy="30">니퍼로 잘라 버림</tspan></text>
+<polyline points="66,1272 470,1272" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aO)" marker-start="url(#aO)"/>
+<text x="268" y="1308" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle"><tspan x="268" dy="0">G 안쪽에서 약 10cm 남김</tspan></text>
+<text x="600" y="1292" font-size="24" font-weight="normal" fill="#52606d" text-anchor="start"><tspan x="600" dy="0">가는 리드(AWG 24 이상)면</tspan><tspan x="600" dy="30">약 5cm만 남김</tspan></text></svg>

@@ -94,6 +94,8 @@ def parse(lines, quote=False):
             hid = m.group(4) or f'h{len(heading_ids) + 1}'
             heading_ids.append((lvl, hid, text))
             cls = ' class="step"' if (lvl == 3 and text.startswith('STEP')) else ''
+            if lvl == 2 and re.match(r'^\d+단계', text):
+                cls = ' class="stage"'
             out.append(f'<h{lvl} id="{hid}"{cls}>{inline(text)}</h{lvl}>')
             i += 1
             continue
@@ -246,13 +248,13 @@ CSS = r'''
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Malgun Gothic','맑은 고딕','Noto Sans KR','NanumGothic',sans-serif;color:var(--ink);
- font-size:15px;line-height:1.65;background:#eef2f6}
+ font-size:16px;line-height:1.7;background:#eef2f6}
 main{max-width:980px;margin:0 auto;background:#fff;padding:36px 48px 80px;box-shadow:0 0 0 1px var(--line)}
 h1{font-size:28px;line-height:1.3;margin:0 0 12px;color:#102a43}
 h2{font-size:22px;margin:40px 0 14px;padding:6px 0 6px 12px;border-left:6px solid var(--acc);background:linear-gradient(90deg,#fff4e6,#fff)}
-h3{font-size:18px;margin:28px 0 10px;color:#243b53}
+h3{font-size:19px;margin:28px 0 10px;color:#243b53}
 h3.step{background:#102a43;color:#fff;padding:10px 14px;border-radius:8px;margin-top:8px}
-h4{font-size:16px;margin:22px 0 8px;color:#334e68;border-bottom:1px solid var(--line);padding-bottom:3px}
+h4{font-size:17px;margin:22px 0 8px;color:#334e68;border-bottom:1px solid var(--line);padding-bottom:3px}
 p{margin:8px 0}
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -274,13 +276,13 @@ input.ck{width:15px;height:15px;accent-color:#2b8a3e;flex:0 0 auto;vertical-alig
 li.task input:checked + span{color:#7b8794;text-decoration:line-through}
 li.task.done input:checked + span{color:inherit;text-decoration:none}
 .tw{overflow-x:auto;margin:10px 0}
-table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.5}
 th,td{border:1px solid #cbd2d9;padding:5px 7px;vertical-align:top}
 th{background:#f0f4f8;text-align:left;font-weight:bold}
 tbody tr:nth-child(even){background:#fbfcfd}
 figure{margin:16px 0;padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff}
 figure svg,figure img{display:block;width:100%;height:auto}
-figcaption{font-size:13px;font-weight:bold;color:#334e68;margin-top:6px;text-align:center}
+figcaption{font-size:14px;font-weight:bold;color:#334e68;margin-top:6px;text-align:center}
 figcaption .src{font-weight:normal;color:#9aa5b1;font-size:11px}
 hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 h2#toc + ul{columns:2;column-gap:28px}
@@ -296,6 +298,7 @@ h2#toc + ul > li{break-inside:avoid}
 #side a.l3{padding-left:16px;color:var(--sub);font-size:12.5px}
 #side a:hover{background:#f0f4f8;text-decoration:none}
 @media (min-width:1500px){#side{display:block} main{margin-left:calc(250px + (100vw - 250px - 980px)/2)}}
+@media (max-width:700px){main{padding:18px 14px 60px}}
 @media print{
  @page{size:A4;margin:12mm 11mm 13mm}
  body{background:#fff;font-size:10.2pt;line-height:1.5}
@@ -316,6 +319,33 @@ h2#toc + ul > li{break-inside:avoid}
 }
 '''
 
+# 크게 보기 (바로 만들기 가이드 — 글씨·그림·체크칸을 크게, 휴대폰에서도 읽기 쉽게)
+BIG_CSS = r'''
+body{font-size:19px;line-height:1.8}
+main{max-width:1120px;padding:40px 52px 90px}
+h1{font-size:34px}
+h2{font-size:28px;margin:48px 0 16px;padding:10px 0 10px 14px}
+h2.stage{background:#102a43;color:#fff;border-left:10px solid var(--acc);border-radius:10px;padding:14px 18px;margin-top:12px}
+h3{font-size:23px;margin:32px 0 12px}
+h4{font-size:20px}
+p{margin:10px 0}
+li{margin:7px 0}
+ol > li::marker{font-weight:bold;color:var(--acc)}
+table{font-size:17.5px;line-height:1.6}
+th,td{padding:8px 11px}
+blockquote{padding:14px 18px}
+figure{margin:22px 0;padding:10px}
+figcaption{font-size:16.5px;margin-top:10px}
+figcaption .src{font-size:12px}
+input.ck{width:22px;height:22px;vertical-align:-4px}
+li.task input{margin-top:6px}
+#toolbar button{font-size:15px;padding:8px 14px}
+#side{font-size:14px}
+#side a.l3{font-size:13.5px}
+@media (max-width:700px){body{font-size:18px} main{padding:18px 14px 70px} h2{font-size:24px} h2.stage{padding:12px 14px} h3{font-size:21px} table{font-size:16px}}
+@media print{body{font-size:12pt;line-height:1.55} table{font-size:10.5pt} h2.stage{-webkit-print-color-adjust:exact;print-color-adjust:exact} figure svg{max-height:240mm}}
+'''
+
 JS = r'''
 (function(){
   var KEY='__KEY__';
@@ -333,7 +363,7 @@ JS = r'''
 '''
 
 
-def render(src, dst, key='smartbartender-guide-checks-v2'):
+def render(src, dst, key='smartbartender-guide-checks-v2', big=False):
     fig_count[0] = 0
     heading_ids.clear()
     with open(src, encoding='utf-8') as f:
@@ -343,7 +373,7 @@ def render(src, dst, key='smartbartender-guide-checks-v2'):
     body = parse(lines)
     side = ['<nav id="side"><b>목차</b>']
     for lvl, hid, text in heading_ids:
-        if lvl == 2 or (lvl == 3 and text.startswith('STEP')):
+        if lvl == 2 or (lvl == 3 and text.startswith('STEP')) or (big and lvl == 3):
             t = re.sub(r'[*`]', '', text)
             side.append(f'<a class="l{lvl}" href="#{hid}">{html.escape(t)}</a>')
     side.append('</nav>')
@@ -353,7 +383,7 @@ def render(src, dst, key='smartbartender-guide-checks-v2'):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<style>{CSS}</style>
+<style>{CSS}{BIG_CSS if big else ''}</style>
 </head>
 <body>
 {''.join(side)}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="900" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">높이 지도 — 옆에서 본 모습</text>
+<text x="40" y="96" font-size="24" fill="#475569">왼쪽 측판 B를 안쪽에서 봄 · 앞이 왼쪽 · 높이는 바닥판 A 윗면에서 (mm)</text>
+<rect x="110" y="188.5" width="403" height="573.5" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<text x="389" y="545" font-size="28" fill="#1e3a8a" text-anchor="middle" font-weight="bold">용기 칸</text>
+<text x="195.2" y="545" font-size="24" fill="#64748b" text-anchor="middle">빈 공간</text>
+<text x="311.5" y="269.1" font-size="26" fill="#475569" text-anchor="middle" font-weight="bold">위 칸 (전장부)</text>
+<rect x="110" y="762" width="403" height="7.8" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="110" y="366.8" width="7.8" height="395.2" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="272.8" y="366.8" width="7.8" height="395.2" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="497.5" y="738.8" width="7.8" height="23.2" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="280.5" y="366.8" width="224.8" height="31" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="117.8" y="359" width="387.5" height="7.8" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="110" y="188.5" width="7.8" height="178.2" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="505.2" y="188.5" width="7.8" height="178.2" fill="#dbe3ec" stroke="#475569" stroke-width="3"/>
+<rect x="110" y="180.8" width="403" height="7.8" fill="#fff" stroke="#475569" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="505.2" y="369.8" width="7.8" height="392.2" fill="#fff" stroke="#475569" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="167.3" y="721.7" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="179.8" cy="737.2" r="4" fill="#7c2d12"/>
+<rect x="237.1" y="721.7" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="249.5" cy="737.2" r="4" fill="#7c2d12"/>
+<rect x="330.1" y="318.7" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="342.5" cy="338.8" r="4" fill="#7c2d12"/>
+<rect x="438.6" y="318.7" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="451" cy="338.8" r="4" fill="#7c2d12"/>
+<rect x="190.6" y="188.5" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="203" cy="208.6" r="4" fill="#7c2d12"/>
+<rect x="407.6" y="188.5" width="24.8" height="40.3" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<circle cx="420" cy="208.6" r="4" fill="#7c2d12"/>
+<circle cx="311.5" cy="184.6" r="19" fill="#475569"/>
+<text x="311.5" y="193.3" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="113.9" cy="250.5" r="19" fill="#475569"/>
+<text x="113.9" y="259.1" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="509.1" cy="250.5" r="19" fill="#475569"/>
+<text x="509.1" y="259.1" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="218.5" cy="362.9" r="19" fill="#7e22ce"/>
+<text x="218.5" y="371.5" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="392.1" cy="382.2" r="18" fill="#15803d"/>
+<text x="392.1" y="390.9" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="113.9" cy="452" r="19" fill="#475569"/>
+<text x="113.9" y="460.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="276.6" cy="452" r="19" fill="#475569"/>
+<text x="276.6" y="460.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="509.1" cy="576" r="19" fill="#475569"/>
+<text x="509.1" y="584.6" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="311.5" cy="765.9" r="18" fill="#475569"/>
+<text x="311.5" y="774.5" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<line x1="516.1" y1="184.6" x2="568" y2="181" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="190" font-size="26" fill="#334155" font-weight="bold">상판 C  370~375</text>
+<text x="578" y="222" font-size="24" fill="#475569">얹기만 함 (볼트 4개)</text>
+<line x1="516.1" y1="278.4" x2="568" y2="259" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="268" font-size="26" fill="#334155" font-weight="bold">앞판 F · 뒤판 G  255~370</text>
+<line x1="516.1" y1="362.9" x2="568" y2="329" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="338" font-size="26" fill="#7e22ce" font-weight="bold">선반 D  255~260</text>
+<line x1="516.1" y1="382.2" x2="568" y2="395" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="404" font-size="26" fill="#15803d" font-weight="bold">받침대 K  235~255</text>
+<text x="578" y="436" font-size="24" fill="#475569">K 윗면 = E·I·J 윗면</text>
+<line x1="283.6" y1="452" x2="568" y2="531" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="540" font-size="26" fill="#334155" font-weight="bold">I · E · J  0~255</text>
+<text x="578" y="572" font-size="24" fill="#475569">모두 같은 높이</text>
+<line x1="516.1" y1="669" x2="568" y2="631" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="640" font-size="26" fill="#334155" font-weight="bold">뒤 덮개 H  (점선)</text>
+<text x="578" y="672" font-size="24" fill="#475569">자석으로 붙임</text>
+<line x1="516.1" y1="750.4" x2="568" y2="713" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="722" font-size="26" fill="#1d4ed8" font-weight="bold">걸림턱 L  0~15</text>
+<line x1="516.1" y1="765.9" x2="568" y2="781" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="578" y="790" font-size="26" fill="#334155" font-weight="bold">바닥판 A</text>
+<text x="578" y="822" font-size="24" fill="#475569">높이 0 = A 윗면</text>
+<text x="110" y="807.8" font-size="26" fill="#222" font-weight="bold">◀ 앞</text>
+<text x="513" y="807.8" font-size="26" fill="#222" text-anchor="end" font-weight="bold">뒤 ▶</text>
+<rect x="40" y="828" width="36" height="26" fill="#fdba74" stroke="#e8590c" stroke-width="3"/>
+<text x="90" y="850" font-size="24" fill="#222">= 브래킷 01 · 앞에서 아래 45·90 / 가운데 150·220 / 위 60·200</text>
+<text x="90" y="884" font-size="24" fill="#475569">점선 = 붙이지 않는 판 (C · H)</text>
+</svg>

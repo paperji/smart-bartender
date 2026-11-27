@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="760" fill="#fff"/>
+<text x="30" y="50" font-size="32" font-weight="bold" fill="#222">멈춘 뒤 역류 확인 — 출구 튜브 끝을 들어 보기</text>
+<rect x="15" y="80" width="475" height="660" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="40" y="130" font-size="30" font-weight="bold" fill="#15803d">✔ 물이 남아 있음</text>
+<rect x="65" y="438" width="140" height="202" rx="10" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="69" y="540" width="132" height="96" rx="6" fill="#bfdbfe"/>
+<line x1="69" y1="540" x2="201" y2="540" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="57" y="420" width="156" height="18" rx="4" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<rect x="81" y="594" width="84" height="42" rx="8" fill="#374151"/>
+<text x="123" y="623" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">펌프</text>
+<path d="M135,584 L135,320 Q135,300 155,300 L245,300" fill="none" stroke="#1d4ed8" stroke-width="18"/>
+<path d="M135,584 L135,320 Q135,300 155,300 L245,300" fill="none" stroke="#3b82f6" stroke-width="10"/>
+<path d="M325,300 L375,300 Q405,300 405,270 L405,170" fill="none" stroke="#1d4ed8" stroke-width="14"/>
+<path d="M325,300 L375,300 Q405,300 405,270 L405,170" fill="none" stroke="#3b82f6" stroke-width="7"/>
+<rect x="245" y="280" width="80" height="40" rx="8" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="259" y1="300" x2="299" y2="300" stroke="#e8590c" stroke-width="5"/>
+<polygon points="295,290 313,300 295,310" fill="#e8590c"/>
+<polygon points="445,180 463,214 453,214 453,262 437,262 437,214 427,214" fill="#e8590c"/>
+<text x="387" y="196" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="end">끝을 들어 올림</text>
+<text x="155" y="382" font-size="24" font-weight="bold" fill="#15803d">밸브 아래 튜브에</text>
+<text x="155" y="412" font-size="24" font-weight="bold" fill="#15803d">물이 그대로</text>
+<text x="40" y="690" font-size="24" fill="#222">체크밸브가 제대로 닫힘</text>
+<text x="40" y="722" font-size="24" fill="#222">→ 정상</text>
+<rect x="510" y="80" width="475" height="660" rx="14" fill="#fef2f2" stroke="#d62828" stroke-width="3"/>
+<text x="535" y="130" font-size="30" font-weight="bold" fill="#d62828">✘ 물이 빠짐</text>
+<rect x="560" y="438" width="140" height="202" rx="10" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="564" y="520" width="132" height="116" rx="6" fill="#bfdbfe"/>
+<line x1="564" y1="520" x2="696" y2="520" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="552" y="420" width="156" height="18" rx="4" fill="#e5e7eb" stroke="#222" stroke-width="3"/>
+<rect x="576" y="594" width="84" height="42" rx="8" fill="#374151"/>
+<text x="618" y="623" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">펌프</text>
+<path d="M630,584 L630,320 Q630,300 650,300 L740,300" fill="none" stroke="#1d4ed8" stroke-width="18"/>
+<path d="M630,584 L630,320 Q630,300 650,300 L740,300" fill="none" stroke="#fff" stroke-width="10"/>
+<path d="M820,300 L870,300 Q900,300 900,270 L900,170" fill="none" stroke="#1d4ed8" stroke-width="14"/>
+<path d="M820,300 L870,300 Q900,300 900,270 L900,170" fill="none" stroke="#fff" stroke-width="7"/>
+<rect x="740" y="280" width="80" height="40" rx="8" fill="#f8fafc" stroke="#222" stroke-width="3"/>
+<line x1="754" y1="300" x2="794" y2="300" stroke="#e8590c" stroke-width="5"/>
+<polygon points="790,290 808,300 790,310" fill="#e8590c"/>
+<polygon points="940,180 958,214 948,214 948,262 932,262 932,214 922,214" fill="#e8590c"/>
+<text x="882" y="196" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="end">끝을 들어 올림</text>
+<polygon points="607,360 619,360 619,386 627,386 613,404 599,386 607,386" fill="#1d4ed8"/>
+<polygon points="607,450 619,450 619,476 627,476 613,494 599,476 607,476" fill="#1d4ed8"/>
+<polygon points="607,540 619,540 619,566 627,566 613,584 599,566 607,566" fill="#1d4ed8"/>
+<text x="650" y="382" font-size="24" font-weight="bold" fill="#d62828">물이 용기로</text>
+<text x="650" y="412" font-size="24" font-weight="bold" fill="#d62828">다시 흘러내림</text>
+<text x="535" y="690" font-size="24" fill="#222">화살표 방향 확인 →</text>
+<text x="535" y="722" font-size="24" fill="#222">그래도 빠지면 씻거나 예비로 교체</text>
+</svg>

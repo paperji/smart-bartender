@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="880" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">라) 측판 B좌 · B우 — 한 장에 Ø3.5 6개</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">두 장을 안쪽 면이 위로, 아래 끝을 내 쪽으로 놓은 모습 · 거울 모양</text>
+<text x="253" y="150" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933">B좌 — 앞이 왼쪽</text>
+<rect x="110" y="250" width="286" height="407" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
+<line x1="118" y1="651" x2="388" y2="651" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+<text x="253" y="641" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">아래</text>
+<circle cx="159.5" cy="639.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="145.5" y1="639.4" x2="173.5" y2="639.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="159.5" y1="625.4" x2="159.5" y2="653.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="209" cy="639.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="195" y1="639.4" x2="223" y2="639.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="209" y1="625.4" x2="209" y2="653.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="275" cy="353.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="261" y1="353.4" x2="289" y2="353.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="339.4" x2="275" y2="367.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="352" cy="353.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="338" y1="353.4" x2="366" y2="353.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="352" y1="339.4" x2="352" y2="367.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="176" cy="267.6" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="162" y1="267.6" x2="190" y2="267.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="176" y1="253.6" x2="176" y2="281.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="330" cy="267.6" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="316" y1="267.6" x2="344" y2="267.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="330" y1="253.6" x2="330" y2="281.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="651.4" x2="110" y2="697" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="111" y1="691" x2="158.5" y2="691" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="134.8" y="682" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">45</text>
+<line x1="209" y1="651.4" x2="209" y2="743" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="111" y1="737" x2="208" y2="737" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="159.5" y="728" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">90</text>
+<line x1="159.5" y1="651.4" x2="159.5" y2="697" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="209" y1="651.4" x2="209" y2="743" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="111" y1="224" x2="175" y2="224" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="143" y="215" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">60</text>
+<line x1="111" y1="186" x2="329" y2="186" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="220" y="177" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">200</text>
+<line x1="176" y1="255.6" x2="176" y2="218" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="330" y1="255.6" x2="330" y2="180" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="111" y1="403.4" x2="274" y2="403.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="192.5" y="394.4" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">150</text>
+<line x1="111" y1="453.4" x2="351" y2="453.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="231" y="444.4" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">220</text>
+<line x1="275" y1="365.4" x2="275" y2="409.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="352" y1="365.4" x2="352" y2="459.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="422" y1="639.4" x2="422" y2="657" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="413" y1="639.4" x2="431" y2="639.4" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="413" y1="657" x2="431" y2="657" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="436" y="656.8" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">16</text>
+<line x1="364" y1="353.4" x2="384" y2="353.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="378" y1="354.4" x2="378" y2="656" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="370" y="513.8" font-size="24" text-anchor="end" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">276</text>
+<line x1="422" y1="250" x2="422" y2="267.6" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="413" y1="250" x2="431" y2="250" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="413" y1="267.6" x2="431" y2="267.6" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="436" y="267.4" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">16</text>
+<line x1="96" y1="453.5" x2="50" y2="453.5" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="70" y="437.5" font-size="28" text-anchor="middle" font-weight="bold" fill="#e8590c">앞</text>
+<text x="743" y="150" font-size="28" text-anchor="middle" font-weight="bold" fill="#1f2933">B우 — 앞이 오른쪽</text>
+<rect x="600" y="250" width="286" height="407" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
+<line x1="608" y1="651" x2="878" y2="651" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+<text x="743" y="641" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">아래</text>
+<circle cx="836.5" cy="639.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="822.5" y1="639.4" x2="850.5" y2="639.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="836.5" y1="625.4" x2="836.5" y2="653.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="787" cy="639.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="773" y1="639.4" x2="801" y2="639.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="787" y1="625.4" x2="787" y2="653.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="721" cy="353.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="707" y1="353.4" x2="735" y2="353.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="721" y1="339.4" x2="721" y2="367.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="644" cy="353.4" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="630" y1="353.4" x2="658" y2="353.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="644" y1="339.4" x2="644" y2="367.4" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="820" cy="267.6" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="806" y1="267.6" x2="834" y2="267.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="820" y1="253.6" x2="820" y2="281.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="666" cy="267.6" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="652" y1="267.6" x2="680" y2="267.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="666" y1="253.6" x2="666" y2="281.6" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="886" y1="651.4" x2="886" y2="697" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="837.5" y1="691" x2="885" y2="691" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="861.2" y="682" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">45</text>
+<line x1="787" y1="697" x2="787" y2="743" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="788" y1="737" x2="885" y2="737" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="836.5" y="728" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">90</text>
+<line x1="836.5" y1="651.4" x2="836.5" y2="697" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="787" y1="651.4" x2="787" y2="743" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="821" y1="224" x2="885" y2="224" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="853" y="215" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">60</text>
+<line x1="667" y1="186" x2="885" y2="186" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="776" y="177" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">200</text>
+<line x1="820" y1="255.6" x2="820" y2="218" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="666" y1="255.6" x2="666" y2="180" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="722" y1="403.4" x2="885" y2="403.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="803.5" y="394.4" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">150</text>
+<line x1="645" y1="453.4" x2="885" y2="453.4" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="765" y="444.4" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">220</text>
+<line x1="721" y1="365.4" x2="721" y2="409.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="644" y1="365.4" x2="644" y2="459.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="574" y1="639.4" x2="574" y2="657" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="565" y1="639.4" x2="583" y2="639.4" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="565" y1="657" x2="583" y2="657" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="560" y="656.8" font-size="24" text-anchor="end" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">16</text>
+<line x1="632" y1="353.4" x2="612" y2="353.4" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="618" y1="354.4" x2="618" y2="656" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
+<text x="626" y="513.8" font-size="24" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">276</text>
+<line x1="574" y1="250" x2="574" y2="267.6" stroke="#52606d" stroke-width="3" stroke-linecap="butt"/>
+<line x1="565" y1="250" x2="583" y2="250" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<line x1="565" y1="267.6" x2="583" y2="267.6" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="560" y="267.4" font-size="24" text-anchor="end" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">16</text>
+<line x1="900" y1="453.5" x2="946" y2="453.5" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="926" y="437.5" font-size="28" text-anchor="middle" font-weight="bold" fill="#e8590c">앞</text>
+<rect x="20" y="800" width="960" height="66" fill="#fff4e6" stroke="#e8590c" stroke-width="3" rx="12"/>
+<text x="500" y="843" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">숫자는 모두 앞쪽 끝(가로)과 아래·위 끝(세로)에서 잰 mm</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 940" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="940" fill="#fff"/>
+<text x="500" y="50" text-anchor="middle" font-size="31" font-weight="bold" fill="#222">켜면 재부팅 · 어댑터 꺼짐 → 다이오드 방향 보기</text>
+
+<rect x="30" y="80" width="450" height="520" rx="18" fill="#f0fdf4" stroke="#15803d" stroke-width="4"/>
+<rect x="520" y="80" width="450" height="520" rx="18" fill="#fff5f5" stroke="#d62828" stroke-width="4"/>
+<text x="55" y="124" font-size="28" font-weight="bold" fill="#15803d">✔ 맞음: 띠가 + 쪽</text>
+<text x="545" y="124" font-size="28" font-weight="bold" fill="#d62828">✗ 반대: 띠가 − 쪽</text>
+
+<!-- 왼쪽 (맞음) -->
+<g>
+<text x="130" y="172" text-anchor="middle" font-size="26" font-weight="bold" fill="#d62828">+ 커넥터</text>
+<text x="350" y="172" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">− 커넥터</text>
+<g fill="#e8590c">
+<rect x="78" y="186" width="28" height="16" rx="3"/>
+<rect x="116" y="186" width="28" height="16" rx="3"/>
+<rect x="154" y="186" width="28" height="16" rx="3"/>
+<rect x="298" y="186" width="28" height="16" rx="3"/>
+<rect x="336" y="186" width="28" height="16" rx="3"/>
+<rect x="374" y="186" width="28" height="16" rx="3"/>
+</g>
+<rect x="70" y="200" width="120" height="50" rx="6" fill="#e0f2fe" fill-opacity="0.8" stroke="#475569" stroke-width="3"/>
+<rect x="290" y="200" width="120" height="50" rx="6" fill="#e0f2fe" fill-opacity="0.8" stroke="#475569" stroke-width="3"/>
+<line x1="94" y1="222" x2="94" y2="470" stroke="#d62828" stroke-width="7"/>
+<path d="M136,222 L136,370 L225,370 L225,400" fill="none" stroke="#d62828" stroke-width="4"/>
+<path d="M178,222 L178,311 L200,311" fill="none" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M302,222 L302,311 L280,311" fill="none" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M344,222 L344,370 L255,370 L255,400" fill="none" stroke="#222" stroke-width="4"/>
+<line x1="386" y1="222" x2="386" y2="470" stroke="#222" stroke-width="7"/>
+<text x="240" y="290" text-anchor="middle" font-size="24" fill="#222">다이오드</text>
+<rect x="200" y="300" width="80" height="22" rx="4" fill="#222"/>
+<rect x="195" y="400" width="90" height="50" rx="18" fill="#64748b"/>
+<rect x="285" y="418" width="15" height="14" fill="#64748b"/>
+<text x="240" y="433" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">펌프</text>
+<text x="45" y="500" font-size="24" fill="#222">박스로 (빨강)</text>
+<text x="465" y="500" text-anchor="end" font-size="24" fill="#222">박스로 (검정)</text>
+</g>
+<rect x="205" y="300" width="11" height="22" fill="#cbd2d9"/>
+<text x="240" y="355" text-anchor="middle" font-size="24" font-weight="bold" fill="#15803d">띠 = 빨강 쪽</text>
+<text x="55" y="545" font-size="24" fill="#222">펌프를 끌 때 생기는 높은 전압을</text>
+<text x="55" y="578" font-size="24" fill="#222">다이오드가 흘려보내 부품을 보호</text>
+
+<!-- 오른쪽 (반대) -->
+<g transform="translate(490,0)">
+<text x="130" y="172" text-anchor="middle" font-size="26" font-weight="bold" fill="#d62828">+ 커넥터</text>
+<text x="350" y="172" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">− 커넥터</text>
+<g fill="#e8590c">
+<rect x="78" y="186" width="28" height="16" rx="3"/>
+<rect x="116" y="186" width="28" height="16" rx="3"/>
+<rect x="154" y="186" width="28" height="16" rx="3"/>
+<rect x="298" y="186" width="28" height="16" rx="3"/>
+<rect x="336" y="186" width="28" height="16" rx="3"/>
+<rect x="374" y="186" width="28" height="16" rx="3"/>
+</g>
+<rect x="70" y="200" width="120" height="50" rx="6" fill="#e0f2fe" fill-opacity="0.8" stroke="#475569" stroke-width="3"/>
+<rect x="290" y="200" width="120" height="50" rx="6" fill="#e0f2fe" fill-opacity="0.8" stroke="#475569" stroke-width="3"/>
+<line x1="94" y1="222" x2="94" y2="470" stroke="#d62828" stroke-width="7"/>
+<path d="M136,222 L136,370 L225,370 L225,400" fill="none" stroke="#d62828" stroke-width="4"/>
+<path d="M178,222 L178,311 L200,311" fill="none" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M302,222 L302,311 L280,311" fill="none" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M344,222 L344,370 L255,370 L255,400" fill="none" stroke="#222" stroke-width="4"/>
+<line x1="386" y1="222" x2="386" y2="470" stroke="#222" stroke-width="7"/>
+<text x="240" y="290" text-anchor="middle" font-size="24" fill="#222">다이오드</text>
+<rect x="200" y="300" width="80" height="22" rx="4" fill="#222"/>
+<rect x="195" y="400" width="90" height="50" rx="18" fill="#64748b"/>
+<rect x="285" y="418" width="15" height="14" fill="#64748b"/>
+<text x="240" y="433" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">펌프</text>
+<text x="45" y="500" font-size="24" fill="#222">박스로 (빨강)</text>
+<text x="465" y="500" text-anchor="end" font-size="24" fill="#222">박스로 (검정)</text>
+<rect x="264" y="300" width="11" height="22" fill="#cbd2d9"/>
+<text x="240" y="355" text-anchor="middle" font-size="24" font-weight="bold" fill="#d62828">띠가 거꾸로</text>
+<text x="55" y="545" font-size="24" fill="#222">켜는 순간 +5V와 GND가 이어짐</text>
+<text x="55" y="578" font-size="24" fill="#222">(단락) → 재부팅 · 어댑터 꺼짐</text>
+</g>
+
+<!-- 확인하는 법 -->
+<rect x="30" y="620" width="940" height="300" rx="18" fill="#f8fafc" stroke="#9aa5b1" stroke-width="3"/>
+<text x="55" y="664" font-size="28" font-weight="bold" fill="#222">확인하는 법 (어댑터를 콘센트에서 뽑고)</text>
+<g font-size="25" fill="#222">
+<text x="55" y="704">1. 그 펌프 뚜껑 위 덩어리의 절연테이프를 풀어 띠(은색)를 봄</text>
+<text x="55" y="740">2. 띠가 '+' 커넥터(빨강 선) 쪽이면 맞음</text>
+<text x="55" y="776">3. 거꾸로면 두 레버를 올려 다이오드를 뒤집어 꽂고 레버를 내림</text>
+<text x="55" y="812">4. 당겨 보고 다시 절연테이프로 한 덩어리로 감음</text>
+</g>
+<g font-size="24" fill="#d62828">
+<text x="55" y="856">⚠ 퓨즈가 멀쩡해도 다이오드가 맞다는 뜻은 아님</text>
+<text x="55" y="892">⚠ 테이프가 녹았거나 변색·냄새가 나면 다이오드·레버 커넥터를 새것으로</text>
+</g>
+</svg>

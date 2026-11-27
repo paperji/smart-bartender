@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1395" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect width="1000" height="1395" fill="#fff"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62828"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7e22ce"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="34" fill="#222" font-weight="bold">몸체 조립 순서 ① → ⑥</text>
+<text x="40" y="96" font-size="24" fill="#475569">주황 = 지금 붙이는 판 · 회색 = 이미 붙인 판 · 작은 ㄴ자 = 브래킷 01</text>
+<rect x="10" y="120" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="46" cy="158" r="22" fill="#e8590c"/>
+<text x="46" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="78" y="168" font-size="26" fill="#222" font-weight="bold">바닥판 A + 측판 B (좌·우)</text>
+<polygon points="88,447 340,447 410.2,400.2 158.2,400.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="88,450 340,450 340,447 88,447" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="91,447 161.2,400.2 161.2,178.2 91,225" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="103.2,438.9 118.8,438.9 118.8,435.3 106.8,435.3 106.8,423.3 103.2,423.3" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="115.3,430.8 130.9,430.8 130.9,427.2 118.9,427.2 118.9,415.2 115.3,415.2" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="349.1,438.9 333.5,438.9 333.5,435.3 345.5,435.3 345.5,423.3 349.1,423.3" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="361.3,430.8 345.7,430.8 345.7,427.2 357.7,427.2 357.7,415.2 361.3,415.2" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="340,447 410.2,400.2 410.2,178.2 340,225" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<circle cx="322" cy="411" r="19" fill="#e8590c"/>
+<text x="322" y="420.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="131.5" cy="306" r="19" fill="#e8590c"/>
+<text x="131.5" y="315.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="375.1" cy="309.6" r="19" fill="#e8590c"/>
+<text x="375.1" y="319" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">B</text>
+<text x="34" y="488" font-size="24" fill="#222" font-weight="bold">브래킷 4개 — 앞에서 45·90mm</text>
+<text x="34" y="518" font-size="24" fill="#475569">직각자로 90° 확인</text>
+<rect x="510" y="120" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="546" cy="158" r="22" fill="#e8590c"/>
+<text x="546" y="168.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="578" y="168" font-size="26" fill="#222" font-weight="bold">칸막이 E · 걸림턱 L · 가이드 N</text>
+<polygon points="588,447 840,447 910.2,400.2 658.2,400.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="588,450 840,450 840,447 588,447" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="591,447 661.2,400.2 661.2,178.2 591,225" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="658.5,402 904.5,402 904.5,393 658.5,393" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="681.9,427.2 719.7,402 719.7,393 681.9,418.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="743.7,427.2 781.5,402 781.5,393 743.7,418.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="804.9,427.2 842.7,402 842.7,393 804.9,418.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="619.4,428.1 865.4,428.1 865.4,275.1 619.4,275.1" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="603.1,438.9 618.8,438.9 618.8,435.3 606.8,435.3 606.8,423.3 603.1,423.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="615.3,430.8 630.9,430.8 630.9,427.2 618.9,427.2 618.9,415.2 615.3,415.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="849.1,438.9 833.5,438.9 833.5,435.3 845.5,435.3 845.5,423.3 849.1,423.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="861.3,430.8 845.7,430.8 845.7,427.2 857.7,427.2 857.7,415.2 861.3,415.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="840,447 910.2,400.2 910.2,178.2 840,225" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<circle cx="884" cy="396.8" r="19" fill="#e8590c"/>
+<text x="884" y="406.2" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="761.2" cy="410.7" r="19" fill="#e8590c"/>
+<text x="761.2" y="420.1" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="796.4" cy="326.1" r="19" fill="#e8590c"/>
+<text x="796.4" y="335.5" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">E</text>
+<text x="534" y="488" font-size="24" fill="#222" font-weight="bold">접착만 (브래킷 없음)</text>
+<text x="534" y="518" font-size="24" fill="#475569">N 3개는 용기 사이에 세움</text>
+<rect x="10" y="545" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="46" cy="583" r="22" fill="#e8590c"/>
+<text x="46" y="593.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="78" y="593" font-size="26" fill="#222" font-weight="bold">앞판 하부 I · 옆벽 J · 받침대 K</text>
+<polygon points="88,872 340,872 410.2,825.2 158.2,825.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="88,875 340,875 340,872 88,872" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="91,872 161.2,825.2 161.2,603.2 91,650" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="158.5,827 404.5,827 404.5,818 158.5,818" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="181.9,852.2 219.7,827 219.7,818 181.9,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="243.7,852.2 281.5,827 281.5,818 243.7,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="304.9,852.2 342.7,827 342.7,818 304.9,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="119.3,853.1 365.4,853.1 365.4,700.1 119.3,700.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="123.7,711.2 162.9,685.1 162.9,673.1 123.7,699.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="363.7,711.2 402.9,685.1 402.9,673.1 363.7,699.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="169,872 197.3,853.1 197.3,700.1 169,719" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="260.2,872 288.6,853.1 288.6,700.1 260.2,719" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="103.2,863.9 118.8,863.9 118.8,860.3 106.8,860.3 106.8,848.3 103.2,848.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="115.3,855.8 130.9,855.8 130.9,852.2 118.9,852.2 118.9,840.2 115.3,840.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="349.1,863.9 333.5,863.9 333.5,860.3 345.5,860.3 345.5,848.3 349.1,848.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="361.3,855.8 345.7,855.8 345.7,852.2 357.7,852.2 357.7,840.2 361.3,840.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="91,872 166,872 166,719 91,719" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="262,872 337,872 337,719 262,719" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="340,872 410.2,825.2 410.2,603.2 340,650" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<circle cx="385.3" cy="690.8" r="19" fill="#e8590c"/>
+<text x="385.3" y="700.2" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="183.8" cy="748.1" r="19" fill="#e8590c"/>
+<text x="183.8" y="757.5" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">J</text>
+<circle cx="128.2" cy="795.2" r="19" fill="#e8590c"/>
+<text x="128.2" y="804.6" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="299.2" cy="795.2" r="19" fill="#e8590c"/>
+<text x="299.2" y="804.6" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">I</text>
+<text x="34" y="913" font-size="24" fill="#222" font-weight="bold">접착만 · 두 J 사이 폭 150mm</text>
+<text x="34" y="943" font-size="24" fill="#475569">K는 높이 235~255mm</text>
+<rect x="510" y="545" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="546" cy="583" r="22" fill="#e8590c"/>
+<text x="546" y="593.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="578" y="593" font-size="26" fill="#222" font-weight="bold">선반 D</text>
+<polygon points="588,872 840,872 910.2,825.2 658.2,825.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="588,875 840,875 840,872 588,872" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="591,872 661.2,825.2 661.2,603.2 591,650" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="658.5,827 904.5,827 904.5,818 658.5,818" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="681.9,852.2 719.7,827 719.7,818 681.9,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="743.7,852.2 781.5,827 781.5,818 743.7,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="804.9,852.2 842.7,827 842.7,818 804.9,843.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="619.4,853.1 865.4,853.1 865.4,700.1 619.4,700.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="623.7,711.2 662.9,685.1 662.9,673.1 623.7,699.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="863.7,711.2 902.9,685.1 902.9,673.1 863.7,699.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="669,872 697.4,853.1 697.4,700.1 669,719" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="760.2,872 788.6,853.1 788.6,700.1 760.2,719" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="603.1,863.9 618.8,863.9 618.8,860.3 606.8,860.3 606.8,848.3 603.1,848.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="615.3,855.8 630.9,855.8 630.9,852.2 618.9,852.2 618.9,840.2 615.3,840.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="849.1,863.9 833.5,863.9 833.5,860.3 845.5,860.3 845.5,848.3 849.1,848.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="861.3,855.8 845.7,855.8 845.7,852.2 857.7,852.2 857.7,840.2 861.3,840.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="591,872 666,872 666,719 591,719" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="762,872 837,872 837,719 762,719" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="592.4,715.1 838.4,715.1 905.9,670.1 659.9,670.1" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<ellipse cx="683.4" cy="676.4" rx="10" ry="4" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<ellipse cx="863.4" cy="676.4" rx="10" ry="4" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<polygon points="631.5,689 647.1,689 647.1,685.4 635.1,685.4 635.1,673.4 631.5,673.4" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="650.4,676.4 666,676.4 666,672.8 654,672.8 654,660.8 650.4,660.8" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="877.5,689 861.9,689 861.9,685.4 873.9,685.4 873.9,673.4 877.5,673.4" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="896.4,676.4 880.8,676.4 880.8,672.8 892.8,672.8 892.8,660.8 896.4,660.8" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="840,872 910.2,825.2 910.2,603.2 840,650" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<circle cx="754.5" cy="689" r="19" fill="#e8590c"/>
+<text x="754.5" y="698.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">D</text>
+<text x="534" y="913" font-size="24" fill="#222" font-weight="bold">그로밋 04 2개를 먼저 끼움</text>
+<text x="534" y="943" font-size="24" fill="#475569">브래킷 4개 — 앞에서 150·220mm</text>
+<rect x="10" y="970" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="46" cy="1008" r="22" fill="#e8590c"/>
+<text x="46" y="1018.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="78" y="1018" font-size="26" fill="#222" font-weight="bold">앞판 상부 F · 뒤판 상부 G</text>
+<polygon points="88,1297 340,1297 410.2,1250.2 158.2,1250.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="88,1300 340,1300 340,1297 88,1297" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="91,1297 161.2,1250.2 161.2,1028.2 91,1075" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="161.2,1097.2 407.2,1097.2 407.2,1028.2 161.2,1028.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.85"/>
+<polygon points="158.5,1252 404.5,1252 404.5,1243 158.5,1243" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="181.9,1277.2 219.7,1252 219.7,1243 181.9,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="243.7,1277.2 281.5,1252 281.5,1243 243.7,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="304.9,1277.2 342.7,1252 342.7,1243 304.9,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="119.3,1278.1 365.4,1278.1 365.4,1125.1 119.3,1125.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="123.7,1136.2 162.9,1110.1 162.9,1098.1 123.7,1124.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="363.7,1136.2 402.9,1110.1 402.9,1098.1 363.7,1124.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="169,1297 197.3,1278.1 197.3,1125.1 169,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="260.2,1297 288.6,1278.1 288.6,1125.1 260.2,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="103.2,1288.9 118.8,1288.9 118.8,1285.3 106.8,1285.3 106.8,1273.3 103.2,1273.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="115.3,1280.8 130.9,1280.8 130.9,1277.2 118.9,1277.2 118.9,1265.2 115.3,1265.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="349.1,1288.9 333.5,1288.9 333.5,1285.3 345.5,1285.3 345.5,1273.3 349.1,1273.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="361.3,1280.8 345.7,1280.8 345.7,1277.2 357.7,1277.2 357.7,1265.2 361.3,1265.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="91,1297 166,1297 166,1144 91,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="262,1297 337,1297 337,1144 262,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="92.3,1140.1 338.4,1140.1 405.9,1095.1 159.9,1095.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="131.5,1114 147.1,1114 147.1,1110.4 135.1,1110.4 135.1,1098.4 131.5,1098.4" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="150.4,1101.4 166,1101.4 166,1097.8 154,1097.8 154,1085.8 150.4,1085.8" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="377.5,1114 361.9,1114 361.9,1110.4 373.9,1110.4 373.9,1098.4 377.5,1098.4" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="396.4,1101.4 380.8,1101.4 380.8,1097.8 392.8,1097.8 392.8,1085.8 396.4,1085.8" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="91,1144 337,1144 337,1075 91,1075" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<circle cx="295" cy="1109.8" r="6" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<circle cx="271" cy="1109.8" r="3.5" fill="#fca5a5" stroke="#d62828" stroke-width="3"/>
+<polygon points="340,1297 410.2,1250.2 410.2,1028.2 340,1075" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<circle cx="338.2" cy="1063" r="19" fill="#e8590c"/>
+<text x="338.2" y="1072.4" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="178" cy="1109.8" r="19" fill="#e8590c"/>
+<text x="178" y="1119.2" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">F</text>
+<text x="34" y="1338" font-size="24" fill="#222" font-weight="bold">F: 부품·배선을 끝낸 뒤 붙임</text>
+<text x="34" y="1368" font-size="24" fill="#475569">G: 전원선 ②·④를 뺀 뒤 붙임</text>
+<rect x="510" y="970" width="480" height="410" fill="#fff" stroke="#cbd2d9" stroke-width="3" rx="14"/>
+<circle cx="546" cy="1008" r="22" fill="#e8590c"/>
+<text x="546" y="1018.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="578" y="1018" font-size="26" fill="#222" font-weight="bold">상판 C · 덮개 H · 고무발</text>
+<polygon points="588,1297 840,1297 910.2,1250.2 658.2,1250.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="588,1300 840,1300 840,1297 588,1297" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="591,1297 661.2,1250.2 661.2,1028.2 591,1075" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="661.2,1250.2 907.2,1250.2 907.2,1097.2 661.2,1097.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.85"/>
+<polygon points="661.2,1097.2 907.2,1097.2 907.2,1028.2 661.2,1028.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.85"/>
+<polygon points="658.5,1252 904.5,1252 904.5,1243 658.5,1243" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="681.9,1277.2 719.7,1252 719.7,1243 681.9,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="743.7,1277.2 781.5,1252 781.5,1243 743.7,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="804.9,1277.2 842.7,1252 842.7,1243 804.9,1268.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="619.4,1278.1 865.4,1278.1 865.4,1125.1 619.4,1125.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="623.7,1136.2 662.9,1110.1 662.9,1098.1 623.7,1124.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="863.7,1136.2 902.9,1110.1 902.9,1098.1 863.7,1124.2" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="669,1297 697.4,1278.1 697.4,1125.1 669,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="760.2,1297 788.6,1278.1 788.6,1125.1 760.2,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="603.1,1288.9 618.8,1288.9 618.8,1285.3 606.8,1285.3 606.8,1273.3 603.1,1273.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="615.3,1280.8 630.9,1280.8 630.9,1277.2 618.9,1277.2 618.9,1265.2 615.3,1265.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="849.1,1288.9 833.5,1288.9 833.5,1285.3 845.5,1285.3 845.5,1273.3 849.1,1273.3" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="861.3,1280.8 845.7,1280.8 845.7,1277.2 857.7,1277.2 857.7,1265.2 861.3,1265.2" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="591,1297 666,1297 666,1144 591,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="762,1297 837,1297 837,1144 762,1144" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="592.4,1140.1 838.4,1140.1 905.9,1095.1 659.9,1095.1" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="631.5,1114 647.1,1114 647.1,1110.4 635.1,1110.4 635.1,1098.4 631.5,1098.4" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="650.4,1101.4 666,1101.4 666,1097.8 654,1097.8 654,1085.8 650.4,1085.8" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="877.5,1114 861.9,1114 861.9,1110.4 873.9,1110.4 873.9,1098.4 877.5,1098.4" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="896.4,1101.4 880.8,1101.4 880.8,1097.8 892.8,1097.8 892.8,1085.8 896.4,1085.8" fill="#9aa5b1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="607.2,1064.2 622.8,1064.2 622.8,1067.8 610.8,1067.8 610.8,1079.8 607.2,1079.8" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="645,1039 660.6,1039 660.6,1042.6 648.6,1042.6 648.6,1054.6 645,1054.6" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="853.2,1064.2 837.6,1064.2 837.6,1067.8 849.6,1067.8 849.6,1079.8 853.2,1079.8" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="891,1039 875.4,1039 875.4,1042.6 887.4,1042.6 887.4,1054.6 891,1054.6" fill="#c2410c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="591,1144 837,1144 837,1075 591,1075" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.92"/>
+<polygon points="840,1297 910.2,1250.2 910.2,1028.2 840,1075" fill="#e5e9ef" stroke="#9aa5b1" stroke-width="3" stroke-linejoin="round" fill-opacity="0.4"/>
+<polygon points="588,1072 840,1072 910.2,1025.2 658.2,1025.2" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.55"/>
+<polygon points="588,1075 840,1075 840,1072 588,1072" fill="#fed7aa" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" fill-opacity="0.55"/>
+<rect x="593" y="1300" width="14" height="7" fill="#e8590c" rx="1"/>
+<rect x="821" y="1300" width="14" height="7" fill="#e8590c" rx="1"/>
+<polygon points="588,1072 601.2,1072 607.1,1068 593.9,1068" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="826.8,1072 840,1072 845.9,1068 832.7,1068" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="652.3,1029.2 665.5,1029.2 671.4,1025.2 658.2,1025.2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="891.1,1029.2 904.3,1029.2 910.2,1025.2 897,1025.2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="856.2" cy="1166.2" r="19" fill="#e8590c"/>
+<text x="856.2" y="1175.6" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="743.1" cy="1048.6" r="19" fill="#e8590c"/>
+<text x="743.1" y="1058" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">C</text>
+<text x="534" y="1338" font-size="24" fill="#222" font-weight="bold">C는 붙이지 않음 — 볼트 4개</text>
+<text x="534" y="1368" font-size="24" fill="#475569">H는 자석 · 고무발 4개</text>
+</svg>

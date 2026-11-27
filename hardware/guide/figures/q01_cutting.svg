@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1130" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1130" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">커터칼로 포맥스 자르기 — 한 선마다 가 → 라</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">한 번에 세게 자르지 않습니다. 여러 번 얕게 그어 홈을 낸 뒤 꺾습니다</text>
+<rect x="20" y="120" width="470" height="440" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="54" cy="156" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="54" y="165.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">가</text>
+<text x="86" y="166" font-size="28" font-weight="bold" fill="#1f2933">연필로 선 긋기</text>
+<rect x="510" y="120" width="470" height="440" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="544" cy="156" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="544" y="165.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">나</text>
+<text x="576" y="166" font-size="28" font-weight="bold" fill="#1f2933">쇠자 대고 5~6번 긋기</text>
+<rect x="20" y="580" width="470" height="440" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="54" cy="616" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="54" y="625.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">다</text>
+<text x="86" y="626" font-size="28" font-weight="bold" fill="#1f2933">책상 모서리에서 꺾기</text>
+<rect x="510" y="580" width="470" height="440" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="544" cy="616" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="544" y="625.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">라</text>
+<text x="576" y="626" font-size="28" font-weight="bold" fill="#1f2933">뒷면 마저 자르기</text>
+<rect x="60" y="230" width="390" height="200" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<line x1="60" y1="330" x2="450" y2="330" stroke="#555" stroke-width="3" stroke-dasharray="12 6" stroke-linecap="round"/>
+<rect x="60" y="342" width="390" height="34" fill="#c9d1d9" stroke="#222" stroke-width="3"/>
+<line x1="78" y1="342" x2="78" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="108" y1="342" x2="108" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="138" y1="342" x2="138" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="168" y1="342" x2="168" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="198" y1="342" x2="198" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="228" y1="342" x2="228" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="258" y1="342" x2="258" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="288" y1="342" x2="288" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="318" y1="342" x2="318" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="348" y1="342" x2="348" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="378" y1="342" x2="378" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="408" y1="342" x2="408" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="438" y1="342" x2="438" y2="356" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<polygon points="320,270 400,240 412,254 332,284" fill="#e0a800" stroke="#8a6d00" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="320,270 332,284 308,290" fill="#f0d9b5" stroke="#8a6d00" stroke-width="3" stroke-linejoin="round"/>
+<line x1="308" y1="290" x2="302" y2="325" stroke="#555" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<text x="50" y="420" font-size="24" fill="#222"></text>
+<text x="255" y="465" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">모든 선과 기호를 먼저 그림</text>
+<text x="255" y="503" font-size="24" text-anchor="middle" fill="#52606d">직각자로 모서리가 90°인지 맞춤</text>
+<text x="255" y="537" font-size="24" text-anchor="middle" fill="#52606d">(다 그린 뒤에 자르기 시작)</text>
+<rect x="540" y="210" width="410" height="150" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="540" y="270" width="410" height="40" fill="#c9d1d9" stroke="#222" stroke-width="3"/>
+<text x="710" y="298" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">쇠자 (꾹 누름)</text>
+<line x1="540" y1="270" x2="950" y2="270" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<polygon points="630,244 750,244 750,266 630,266" fill="#e8590c" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="750,246 794,270 750,270" fill="#d0d4d9" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<line x1="810" y1="248" x2="930" y2="248" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="870" y="236" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">몸 바깥쪽</text>
+<rect x="540" y="420" width="125" height="40" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<polygon points="592,419 613,419 602.5,428" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="602" y="496" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">1번</text>
+<rect x="685" y="420" width="125" height="40" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<polygon points="737,419 758,419 747.5,438" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="747" y="496" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">3번</text>
+<rect x="830" y="420" width="125" height="40" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<polygon points="882,419 903,419 892.5,450" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="892" y="496" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">5~6번</text>
+<text x="745" y="404" font-size="24" text-anchor="middle" fill="#52606d">옆에서 본 칼집 (두께 5mm)</text>
+<text x="745" y="545" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">한 번에 세게 X → 칼이 휘어 비뚤어짐</text>
+<rect x="50" y="830" width="250" height="120" fill="#d9b88f" stroke="#222" stroke-width="3"/>
+<text x="175" y="900" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">책상</text>
+<rect x="50" y="808" width="250" height="22" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<polygon points="300,808 300,830 450,900 460,880" fill="#dfeaf7" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="294,807 306,807 300,818" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<line x1="420" y1="760" x2="430" y2="850" stroke="#e8590c" stroke-width="5" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="360" y="746" font-size="26" text-anchor="middle" font-weight="bold" fill="#e8590c">꾹 눌러 꺾음</text>
+<line x1="300" y1="770" x2="300" y2="800" stroke="#52606d" stroke-width="3" marker-end="url(#ms)" stroke-linecap="round"/>
+<text x="210" y="710" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d">칼집 = 책상 모서리</text>
+<line x1="210" y1="718" x2="296" y2="768" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<text x="255" y="990" font-size="24" text-anchor="middle" fill="#52606d">칼집 낸 면이 위로 오게 놓음</text>
+<polygon points="545,790 739,790 739,812 545,812" fill="#dfeaf7" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="751,790 895,930 879,946 751,816" fill="#dfeaf7" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M739,812 Q745,822 751,816" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="655" y="870" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">남은 뒷면 껍질</text>
+<line x1="715" y1="854" x2="743" y2="820" stroke="#d62828" stroke-width="3" stroke-linecap="round"/>
+<polygon points="785,680 805,690 757,770 739,760" fill="#e8590c" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="757,770 739,760 743,800" fill="#d0d4d9" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="745" y="970" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">접힌 곳을 칼로 그어 떼어 냄</text>
+<text x="745" y="1005" font-size="24" text-anchor="middle" fill="#52606d">단면은 사포 #240으로 살짝</text>
+<rect x="20" y="1036" width="960" height="84" fill="#fff5f5" stroke="#d62828" stroke-width="3" rx="12"/>
+<text x="500" y="1070" font-size="24" text-anchor="middle" font-weight="bold" fill="#d62828">⚠ 커팅매트 위에서 · 쇠자는 60cm 이상(50cm 자는 짧음) · 칼은 몸 바깥쪽으로</text>
+<text x="500" y="1104" font-size="24" text-anchor="middle" fill="#222">좁은 5mm 띠는 꺾기 어려우니 끝까지 여러 번 그어 잘라 냅니다</text>
+</svg>

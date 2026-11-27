@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1392" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="a52606d" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="1392" fill="#fff"/>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">전체 순서 — 1단계부터 11단계까지, 위에서 아래로</text>
+<rect x="193.1" y="76" width="30" height="30" rx="6" fill="#7e22ce"/>
+<text x="233.1" y="100" font-size="26" fill="#1f2933">판 준비</text>
+<rect x="354.9" y="76" width="30" height="30" rx="6" fill="#1d4ed8"/>
+<text x="394.9" y="100" font-size="26" fill="#1f2933">전기</text>
+<rect x="482.9" y="76" width="30" height="30" rx="6" fill="#15803d"/>
+<text x="522.9" y="100" font-size="26" fill="#1f2933">물길 · 몸체</text>
+<rect x="688.9" y="76" width="30" height="30" rx="6" fill="#e8590c"/>
+<text x="728.9" y="100" font-size="26" fill="#1f2933">마무리</text>
+<line x1="52" y1="167" x2="52" y2="1227" stroke="#e4e7eb" stroke-width="12" stroke-linecap="round"/>
+<rect x="100" y="122" width="880" height="90" rx="14" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="110" y="153" width="84" height="40" rx="3" fill="#f1f3f5" stroke="#9aa5b1" stroke-width="3"/>
+<line x1="110" y1="173" x2="194" y2="173" stroke="#222" stroke-width="3" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<g transform="rotate(-35 156 171)">
+<rect x="149" y="115" width="14" height="40" rx="3" fill="#f5c400" stroke="#8a6d00" stroke-width="2.5"/>
+<polygon points="149,154 163,154 156,173" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<text x="212" y="162" font-size="30" font-weight="bold" fill="#1f2933">포맥스 판 자르기</text>
+<text x="212" y="198" font-size="24" fill="#3e4c59">판 3장에 선 긋기 → 커터칼로 판 A~L · N</text>
+<rect x="752" y="132" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="161" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">약 3~4시간</text>
+<text x="860" y="191" font-size="24" fill="#3e4c59" text-anchor="middle">집 · 커팅매트</text>
+<circle cx="52" cy="167" r="34" fill="#7e22ce" stroke="#fff" stroke-width="4"/>
+<text x="52" y="178" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<line x1="52" y1="205" x2="52" y2="231" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="228" width="880" height="90" rx="14" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<rect x="110" y="289" width="84" height="18" rx="3" fill="#f1f3f5" stroke="#9aa5b1" stroke-width="3"/>
+<ellipse cx="130" cy="298" rx="7" ry="4" fill="#fff" stroke="#52606d" stroke-width="2"/>
+<ellipse cx="174" cy="298" rx="7" ry="4" fill="#fff" stroke="#52606d" stroke-width="2"/>
+<rect x="147" y="227" width="10" height="14" fill="#52606d"/>
+<polygon points="134,241 170,241 152,285" fill="#c9d1d9" stroke="#52606d" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="138.091" y1="251" x2="165.909" y2="251" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="142.182" y1="261" x2="161.818" y2="261" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="146.273" y1="271" x2="157.727" y2="271" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<path d="M 178 239 A 16 16 0 0 1 182 265" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ae8590c)"/>
+<text x="212" y="268" font-size="30" font-weight="bold" fill="#1f2933">구멍 뚫기 — 하루에 몰아서</text>
+<text x="212" y="304" font-size="24" fill="#3e4c59">뚜껑 4개 · 뒤판 G · 전장 박스 · 외형 판</text>
+<rect x="752" y="238" width="216" height="70" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="860" y="267" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">약 2~4시간</text>
+<text x="860" y="297" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">드릴 쓰는 곳</text>
+<circle cx="52" cy="273" r="34" fill="#7e22ce" stroke="#fff" stroke-width="4"/>
+<text x="52" y="284" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<line x1="52" y1="311" x2="52" y2="337" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="334" width="880" height="90" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="124" y="355" width="56" height="66" rx="8" fill="#e7f5ff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="120" y="345" width="64" height="12" rx="3" fill="#9aa5b1" stroke="#52606d" stroke-width="2"/>
+<rect x="132" y="397" width="34" height="18" rx="6" fill="#52606d"/>
+<line x1="166" y1="406" x2="172" y2="406" stroke="#52606d" stroke-width="5" stroke-linecap="round"/>
+<path d="M 142 397 L 142 333" fill="none" stroke="#d62828" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149 397 L 149 333" fill="none" stroke="#222" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="374" font-size="30" font-weight="bold" fill="#1f2933">펌프 모듈 4개</text>
+<text x="212" y="410" font-size="24" fill="#3e4c59">뚜껑 + 펌프 + 70cm 연장선 + 다이오드</text>
+<rect x="752" y="344" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="373" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">약 2시간</text>
+<text x="860" y="403" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="379" r="34" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>
+<text x="52" y="390" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<line x1="52" y1="417" x2="52" y2="443" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="440" width="880" height="90" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="112" y="455" width="34" height="56" rx="5" fill="#222"/>
+<rect x="117" y="460" width="24" height="22" rx="3" fill="#52606d"/>
+<text x="129" y="478" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">I</text>
+<rect x="154" y="483" width="40" height="18" rx="4" fill="#e3eefa" stroke="#52606d" stroke-width="2"/>
+<rect x="154" y="483" width="8" height="18" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<rect x="186" y="483" width="8" height="18" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>
+<line x1="162" y1="492" x2="186" y2="492" stroke="#52606d" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 146 475 C 158 455, 172 461, 174 481" fill="none" stroke="#d62828" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="174" y1="501" x2="174" y2="525" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<text x="212" y="480" font-size="30" font-weight="bold" fill="#1f2933">전원부</text>
+<text x="212" y="516" font-size="24" fill="#3e4c59">J1 → 스위치 → 퓨즈 → 분배 커넥터</text>
+<rect x="752" y="450" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="479" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">1.5~2시간</text>
+<text x="860" y="509" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="485" r="34" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>
+<text x="52" y="496" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<line x1="52" y1="523" x2="52" y2="549" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="546" width="880" height="90" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="110" y="557" width="84" height="68" rx="6" fill="#f1f3f5" stroke="#52606d" stroke-width="3"/>
+<rect x="116" y="564" width="26" height="54" rx="3" fill="#1e3a8a"/>
+<rect x="123" y="610" width="12" height="7" fill="#c9d1d9"/>
+<rect x="150" y="565" width="16" height="20" rx="2" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/>
+<rect x="170" y="565" width="16" height="20" rx="2" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/>
+<rect x="150" y="591" width="16" height="20" rx="2" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/>
+<rect x="170" y="591" width="16" height="20" rx="2" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/>
+<text x="212" y="586" font-size="30" font-weight="bold" fill="#1f2933">전장 박스 안 배선</text>
+<text x="212" y="622" font-size="24" fill="#3e4c59">ESP32 · 릴레이 · 분배 커넥터 (⑦~⑳)</text>
+<rect x="752" y="556" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="585" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">3~4시간</text>
+<text x="860" y="615" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="591" r="34" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>
+<text x="52" y="602" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<line x1="52" y1="629" x2="52" y2="655" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="652" width="880" height="90" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="3"/>
+<polygon points="130,657 112,701 128,701 118,737 148,687 132,687 144,657" fill="#f5c400" stroke="#8a6d00" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="158" y="661" width="34" height="64" rx="6" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="163" y="669" width="24" height="42" fill="#e7f5ff"/>
+<circle cx="175" cy="718" r="3" fill="#222"/>
+<path d="M 167 691 A 8 8 0 0 1 183 691" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 161 691 A 14 14 0 0 1 189 691" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="692" font-size="30" font-weight="bold" fill="#1f2933">처음 전원 켜기 · 앱 연결</text>
+<text x="212" y="728" font-size="24" fill="#3e4c59">단락 확인 → 첫 전원 → 릴레이 딸깍</text>
+<rect x="752" y="662" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="691" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">약 1.5시간</text>
+<text x="860" y="721" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="697" r="34" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>
+<text x="52" y="708" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<line x1="52" y1="735" x2="52" y2="761" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="758" width="880" height="90" rx="14" fill="#e6f6ec" stroke="#15803d" stroke-width="3"/>
+<path d="M 112 833 C 112 773, 162 769, 176 791" fill="none" stroke="#93c5fd" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="122" y="785" width="22" height="14" rx="3" fill="#fff" stroke="#52606d" stroke-width="2.5"/>
+<path d="M 176 791 L 176 805" fill="none" stroke="#93c5fd" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 176 815 C 166 829, 170 841, 176 841 C 182 841, 186 829, 176 815 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="798" font-size="30" font-weight="bold" fill="#1f2933">배관 · 물 새는지 확인</text>
+<text x="212" y="834" font-size="24" fill="#3e4c59">튜브 · 체크밸브 → 대야 위에서 10초씩</text>
+<rect x="752" y="768" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="797" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">2~3시간</text>
+<text x="860" y="827" font-size="24" fill="#3e4c59" text-anchor="middle">집 · 대야 위</text>
+<circle cx="52" cy="803" r="34" fill="#15803d" stroke="#fff" stroke-width="4"/>
+<text x="52" y="814" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<line x1="52" y1="841" x2="52" y2="867" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="864" width="880" height="90" rx="14" fill="#e6f6ec" stroke="#15803d" stroke-width="3"/>
+<polygon points="118,887 174,887 190,873 134,873" fill="#e4e7eb" stroke="#52606d" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="174,887 190,873 190,935 174,949" fill="#cbd2d9" stroke="#52606d" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="118" y="887" width="56" height="62" fill="#fff" stroke="#52606d" stroke-width="2.5"/>
+<line x1="118" y1="907" x2="174" y2="907" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<rect x="136" y="915" width="20" height="34" fill="#f1f3f5" stroke="#9aa5b1" stroke-width="2"/>
+<text x="212" y="904" font-size="30" font-weight="bold" fill="#1f2933">몸체 조립 · 앞판 · 방수</text>
+<text x="212" y="940" font-size="24" fill="#3e4c59">판 붙이기 → 앞판 버튼 · LED → 바닥 틈 막기</text>
+<rect x="752" y="874" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="903" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">3~4시간</text>
+<text x="860" y="933" font-size="24" fill="#3e4c59" text-anchor="middle">+ 굳는 시간</text>
+<circle cx="52" cy="909" r="34" fill="#15803d" stroke="#fff" stroke-width="4"/>
+<text x="52" y="920" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<line x1="52" y1="947" x2="52" y2="973" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="970" width="880" height="90" rx="14" fill="#e6f6ec" stroke="#15803d" stroke-width="3"/>
+<rect x="112" y="975" width="80" height="82" rx="4" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<line x1="112" y1="1007" x2="192" y2="1007" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<rect x="130" y="981" width="44" height="20" rx="3" fill="#1e3a8a"/>
+<rect x="145" y="1007" width="14" height="8" fill="#9aa5b1"/>
+<line x1="152" y1="1015" x2="152" y2="1025" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M 140 1029 L 164 1029 L 161 1053 L 143 1053 Z" fill="#fca5a5" stroke="#52606d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="116" y="1019" width="14" height="34" fill="#e7f5ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="174" y="1019" width="14" height="34" fill="#e7f5ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="212" y="1010" font-size="30" font-weight="bold" fill="#1f2933">최종 조립 · 선 정리</text>
+<text x="212" y="1046" font-size="24" fill="#3e4c59">박스 · 용기 · 노즐을 몸체에 넣고 연결</text>
+<rect x="752" y="980" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="1009" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">3~4시간</text>
+<text x="860" y="1039" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="1015" r="34" fill="#15803d" stroke="#fff" stroke-width="4"/>
+<text x="52" y="1026" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">9</text>
+<line x1="52" y1="1053" x2="52" y2="1079" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="1076" width="880" height="90" rx="14" fill="#fff1e6" stroke="#e8590c" stroke-width="3"/>
+<path d="M 122 1089 L 174 1089 L 170 1159 L 126 1159 Z" fill="#fff" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 124 1119 L 172 1119 L 170 1159 L 126 1159 Z" fill="#93c5fd" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="156" y1="1099" x2="170" y2="1099" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="156" y1="1111" x2="170" y2="1111" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="156" y1="1123" x2="170" y2="1123" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="156" y1="1135" x2="170" y2="1135" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="156" y1="1147" x2="170" y2="1147" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<path d="M 174 1097 q 12 2 14 16" fill="none" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="142" y="1151" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="middle">ml</text>
+<text x="212" y="1116" font-size="30" font-weight="bold" fill="#1f2933">캘리브레이션</text>
+<text x="212" y="1152" font-size="24" fill="#3e4c59">펌프마다 1초에 몇 ml인지 재서 저장</text>
+<rect x="752" y="1086" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="1115" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">1~1.5시간</text>
+<text x="860" y="1145" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="1121" r="34" fill="#e8590c" stroke="#fff" stroke-width="4"/>
+<text x="52" y="1132" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">10</text>
+<line x1="52" y1="1159" x2="52" y2="1185" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="100" y="1182" width="880" height="90" rx="14" fill="#fff1e6" stroke="#e8590c" stroke-width="3"/>
+<path d="M 118 1191 L 186 1191 L 152 1231 Z" fill="#fff" stroke="#52606d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 126 1200 L 178 1200 L 152 1229 Z" fill="#f472b6" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="152" y1="1231" x2="152" y2="1259" stroke="#52606d" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="132" y1="1261" x2="172" y2="1261" stroke="#52606d" stroke-width="4" stroke-linecap="round"/>
+<circle cx="174" cy="1187" r="7" fill="#fde047" stroke="#8a6d00" stroke-width="2"/>
+<text x="212" y="1222" font-size="30" font-weight="bold" fill="#1f2933">첫 잔 · 세척 · 보관</text>
+<text x="212" y="1258" font-size="24" fill="#3e4c59">색 물로 시운전 → 미지근한 물로 세척</text>
+<rect x="752" y="1192" width="216" height="70" rx="10" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<text x="860" y="1221" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">약 2시간</text>
+<text x="860" y="1251" font-size="24" fill="#3e4c59" text-anchor="middle">집</text>
+<circle cx="52" cy="1227" r="34" fill="#e8590c" stroke="#fff" stroke-width="4"/>
+<text x="52" y="1238" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">11</text>
+<line x1="52" y1="1265" x2="52" y2="1278" stroke="#52606d" stroke-width="4" stroke-linecap="round" marker-end="url(#a52606d)"/>
+<rect x="20" y="1282" width="960" height="72" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="500" y="1328" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">완성! 앱 → AI 레시피 → 기기가 잔에 따름 (시연은 색 물, 마시지 않음)</text>
+</svg>

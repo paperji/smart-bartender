@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1140" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="24" markerHeight="24" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+</defs>
+<rect width="1000" height="1140" fill="#fff"/>
+<text x="500" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#222">앱에서 첫 잔 만들기 — 화면 순서</text>
+
+<!-- 휴대폰 틀 -->
+<g fill="#fff" stroke="#222" stroke-width="4">
+<rect x="25" y="95" width="280" height="410" rx="30"/>
+<rect x="360" y="95" width="280" height="410" rx="30"/>
+<rect x="695" y="95" width="280" height="410" rx="30"/>
+<rect x="25" y="620" width="280" height="410" rx="30"/>
+<rect x="360" y="620" width="280" height="410" rx="30"/>
+</g>
+<g fill="#9aa5b1">
+<rect x="135" y="107" width="60" height="9" rx="4"/>
+<rect x="470" y="107" width="60" height="9" rx="4"/>
+<rect x="805" y="107" width="60" height="9" rx="4"/>
+<rect x="135" y="632" width="60" height="9" rx="4"/>
+<rect x="470" y="632" width="60" height="9" rx="4"/>
+</g>
+<g stroke="#e8590c" stroke-width="7">
+<line x1="310" y1="300" x2="354" y2="300" marker-end="url(#ao)"/>
+<line x1="645" y1="300" x2="689" y2="300" marker-end="url(#ao)"/>
+<line x1="310" y1="825" x2="354" y2="825" marker-end="url(#ao)"/>
+</g>
+<path d="M960,560 L960,602 L190,602 L190,616" fill="none" stroke="#e8590c" stroke-width="5" stroke-dasharray="14 9" marker-end="url(#ao)"/>
+<g fill="#e8590c">
+<circle cx="32" cy="100" r="24"/>
+<circle cx="367" cy="100" r="24"/>
+<circle cx="702" cy="100" r="24"/>
+<circle cx="32" cy="625" r="24"/>
+<circle cx="367" cy="625" r="24"/>
+</g>
+<g fill="#fff" font-size="28" font-weight="bold" text-anchor="middle">
+<text x="32" y="110">1</text>
+<text x="367" y="110">2</text>
+<text x="702" y="110">3</text>
+<text x="32" y="635">4</text>
+<text x="367" y="635">5</text>
+</g>
+
+<!-- ① 바텐더 탭 -->
+<text x="50" y="160" font-size="27" font-weight="bold" fill="#222">바텐더</text>
+<text x="50" y="202" font-size="24" fill="#52606d">기분</text>
+<rect x="45" y="214" width="76" height="42" rx="21" fill="#e8590c"/>
+<rect x="128" y="214" width="76" height="42" rx="21" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="211" y="214" width="76" height="42" rx="21" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<g font-size="24" text-anchor="middle">
+<text x="83" y="243" fill="#fff" font-weight="bold">행복</text>
+<text x="166" y="243" fill="#52606d">차분</text>
+<text x="249" y="243" fill="#52606d">설렘</text>
+</g>
+<text x="50" y="300" font-size="24" fill="#52606d">맛 · 도수 · 날씨 …</text>
+<g stroke="#d9e2ec" stroke-width="10" stroke-linecap="round">
+<line x1="55" y1="325" x2="275" y2="325"/>
+<line x1="55" y1="352" x2="275" y2="352"/>
+</g>
+<g stroke="#1d4ed8" stroke-width="10" stroke-linecap="round">
+<line x1="55" y1="325" x2="160" y2="325"/>
+<line x1="55" y1="352" x2="110" y2="352"/>
+</g>
+<text x="50" y="400" font-size="24" fill="#222">잔 용량 <tspan font-weight="bold">200 ml</tspan></text>
+<rect x="40" y="425" width="250" height="60" rx="12" fill="#e8590c"/>
+<text x="165" y="464" text-anchor="middle" font-size="25" font-weight="bold" fill="#fff">AI 레시피 만들기</text>
+
+<!-- ② 추천 레시피 -->
+<text x="385" y="160" font-size="27" font-weight="bold" fill="#222">추천 레시피</text>
+<rect x="380" y="176" width="120" height="36" rx="18" fill="#e0e7ff"/>
+<text x="440" y="202" text-anchor="middle" font-size="24" font-weight="bold" fill="#1d4ed8">AI 추천</text>
+<g font-size="24" fill="#52606d">
+<text x="385" y="248">1</text>
+<text x="385" y="283">2</text>
+<text x="385" y="318">3</text>
+<text x="385" y="353">4</text>
+</g>
+<rect x="410" y="230" width="190" height="22" rx="5" fill="#e8590c"/>
+<rect x="410" y="265" width="110" height="22" rx="5" fill="#1d4ed8"/>
+<rect x="410" y="300" width="70" height="22" rx="5" fill="#15803d"/>
+<rect x="410" y="335" width="40" height="22" rx="5" fill="#7e22ce"/>
+<rect x="380" y="372" width="130" height="42" rx="10" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<text x="445" y="401" text-anchor="middle" font-size="24" fill="#222">다른 추천</text>
+<rect x="375" y="425" width="250" height="60" rx="12" fill="#e8590c"/>
+<text x="500" y="464" text-anchor="middle" font-size="25" font-weight="bold" fill="#fff">기기로 제조 시작</text>
+
+<!-- ③ 제조 진행 -->
+<text x="720" y="160" font-size="27" font-weight="bold" fill="#222">제조 중</text>
+<circle cx="835" cy="245" r="58" fill="none" stroke="#e5e7eb" stroke-width="14"/>
+<circle cx="835" cy="245" r="58" fill="none" stroke="#e8590c" stroke-width="14" stroke-dasharray="219 365" transform="rotate(-90 835 245)"/>
+<text x="835" y="256" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">60%</text>
+<g font-size="24" fill="#52606d">
+<text x="720" y="345">펌프 1</text>
+<text x="720" y="385">펌프 2</text>
+</g>
+<rect x="800" y="328" width="150" height="20" rx="5" fill="#15803d"/>
+<rect x="800" y="368" width="150" height="20" rx="5" fill="#e5e7eb"/>
+<rect x="800" y="368" width="70" height="20" rx="5" fill="#e8590c"/>
+<rect x="707" y="418" width="256" height="70" rx="14" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="715" y="425" width="240" height="56" rx="12" fill="#d62828"/>
+<text x="835" y="463" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">비상 정지</text>
+
+<!-- 1줄 설명 -->
+<g font-size="25" fill="#222" text-anchor="middle">
+<text x="165" y="545">기분·맛·잔 용량 고르기</text>
+<text x="165" y="578">→ [AI 레시피 만들기]</text>
+<text x="500" y="545">레시피 확인</text>
+<text x="500" y="578">→ [기기로 제조 시작]</text>
+<text x="835" y="545">진행 막대를 봄</text>
+<text x="835" y="578">이상하면 [비상 정지]</text>
+</g>
+
+<!-- ④ 완료 -->
+<text x="50" y="685" font-size="27" font-weight="bold" fill="#15803d">완료!</text>
+<circle cx="165" cy="770" r="52" fill="#15803d"/>
+<text x="165" y="790" text-anchor="middle" font-size="52" font-weight="bold" fill="#fff">✔</text>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="165" y="868">알림 · 진동</text>
+<text x="165" y="900">기기 부저 '삐-삐'</text>
+</g>
+<rect x="42" y="935" width="116" height="56" rx="12" fill="#fff" stroke="#15803d" stroke-width="3"/>
+<rect x="172" y="935" width="116" height="56" rx="12" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<g font-size="24" font-weight="bold" text-anchor="middle">
+<text x="100" y="971" fill="#15803d">좋아요</text>
+<text x="230" y="971" fill="#52606d">별로예요</text>
+</g>
+
+<!-- ⑤ 한 잔 더 -->
+<text x="500" y="720" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">한 잔 더 만들까요?</text>
+<rect x="378" y="760" width="244" height="92" rx="12" fill="#e8590c"/>
+<g font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">
+<text x="500" y="800">예, 같은 취향으로</text>
+<text x="500" y="832">한 잔 더</text>
+</g>
+<rect x="378" y="878" width="244" height="92" rx="12" fill="#fff" stroke="#52606d" stroke-width="3"/>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="500" y="918">아니요,</text>
+<text x="500" y="950">다른 걸 원해요</text>
+</g>
+
+<!-- 2줄 설명 -->
+<g font-size="25" fill="#222" text-anchor="middle">
+<text x="165" y="1070">마시지 않고</text>
+<text x="165" y="1103">평가 버튼만 누름</text>
+<text x="500" y="1070">[예] → 다시 추천</text>
+<text x="500" y="1103">[아니요] → 새 재료 탐색</text>
+</g>
+
+<!-- 알아 두기 -->
+<rect x="680" y="620" width="295" height="490" rx="18" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="700" y="665" font-size="27" font-weight="bold" fill="#1d4ed8">알아 두기</text>
+<g font-size="24" fill="#222">
+<text x="700" y="712">• AI 키가 없으면</text>
+<text x="722" y="744">'오프라인 추천'으로</text>
+<text x="722" y="776">나와요. 제조는 같음</text>
+<text x="700" y="830">• 처음 제조할 때</text>
+<text x="722" y="862">알림 권한 → 허용</text>
+<text x="700" y="916">• [다른 추천]을</text>
+<text x="722" y="948">2번 연속 누르면</text>
+<text x="722" y="980">새 재료 장착 안내</text>
+<text x="700" y="1034">• 이상하면 언제든</text>
+<text x="722" y="1066"><tspan font-weight="bold" fill="#d62828">비상 정지</tspan></text>
+</g>
+</svg>
