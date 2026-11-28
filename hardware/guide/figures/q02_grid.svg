@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1218" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><clipPath id="gm1"><rect x="44" y="662" width="120" height="120" rx="8"/></clipPath><clipPath id="gm2"><rect x="514" y="662" width="120" height="120" rx="8"/></clipPath><clipPath id="gbite"><rect x="123.15" y="662" width="21.7" height="120"/></clipPath><marker id="mc2410c16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="mc2410c18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><clipPath id="gv1"><rect x="45" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv2"><rect x="375" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv3"><rect x="705" y="186" width="250" height="250" rx="10"/></clipPath></defs>
 <rect x="0" y="0" width="1000" height="1218" fill="#fff"/>
-<text x="500" y="50" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">속판(격자판) 구멍 — 표시가 네모 구멍에 걸릴 때</text>
-<text x="500" y="90" font-size="24" text-anchor="middle" fill="#52606d">8곳 (릴레이 4 · 확장보드 4) · 네모 구멍 약 3mm · 간격 약 4.7mm (사진 추정)</text>
+<text x="500" y="50" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">속판(격자판) 구멍 8곳 — 모두 Ø3.5 로 뚫음</text>
+<text x="500" y="90" font-size="24" text-anchor="middle" fill="#52606d">릴레이 4 · 확장보드 4 · 네모 구멍 약 3mm (M3 안 들어감) · 간격 약 4.7mm(추정)</text>
 <g transform="translate(330,0)">
 <rect x="20" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
 <circle cx="54" cy="152" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="54" y="160.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">2</text>
-<text x="82" y="161" font-size="24" font-weight="bold" fill="#102a43">볼트부터 넣어 봄</text>
+<text x="82" y="161" font-size="24" font-weight="bold" fill="#102a43">네모 한가운데 맞춤</text>
 <g clip-path="url(#gv1)">
 <rect x="45" y="186" width="250" height="250" fill="#d9dee4"/>
 <rect x="-89.23" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
@@ -60,20 +60,27 @@
 <rect x="270.88" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
 </g>
 <rect x="45" y="186" width="250" height="250" fill="none" stroke="#52606d" stroke-width="2.5" rx="10"/>
+<!-- 네모 구멍에는 M3 가 안 들어감 (왼쪽 위 네모) -->
+<circle cx="110" cy="251" r="19.16" fill="#adb5bd" stroke="#343a40" stroke-width="2.5" fill-opacity="0.9"/>
+<circle cx="110" cy="251" r="13.16" fill="none" stroke="#495057" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="110" y="222" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">M3</text>
+<circle cx="84" cy="278" r="16" fill="#d62828" stroke="#fff" stroke-width="3"/>
+<line x1="78" y1="272" x2="90" y2="284" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="78" y1="284" x2="90" y2="272" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<!-- 표시가 네모 한가운데 → Ø3.5 날이 저절로 맞음 -->
+<circle cx="170" cy="311" r="22.35" fill="#e8590c" fill-opacity="0.3" stroke="#e8590c" stroke-width="3" stroke-dasharray="7 5"/>
 <line x1="159" y1="300" x2="181" y2="322" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
 <line x1="159" y1="322" x2="181" y2="300" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-<circle cx="170" cy="311" r="19.16" fill="#adb5bd" stroke="#343a40" stroke-width="2.5" fill-opacity="0.9"/>
-<circle cx="170" cy="311" r="13.16" fill="none" stroke="#495057" stroke-width="1.5" stroke-dasharray="3 3"/>
-<text x="170" y="277" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">M3</text>
-<circle cx="269" cy="410" r="18" fill="#2b8a3e" stroke="#fff" stroke-width="3"/>
-<text x="269" y="418.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">✓</text>
-<text x="170" y="478" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">표시가 한가운데일 때만</text>
-<text x="170" y="510" font-size="24" text-anchor="middle" fill="#102a43">M3 볼트를 넣어 봄</text>
-<text x="170" y="548" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">→ 들어가면 뚫지 않음 ✓</text>
+<text x="170" y="277" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Ø3.5</text>
+<circle cx="203" cy="342" r="18" fill="#2b8a3e" stroke="#fff" stroke-width="3"/>
+<text x="203" y="350.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">✓</text>
+<text x="170" y="478" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">네모엔 M3 안 들어감</text>
+<text x="170" y="510" font-size="24" text-anchor="middle" fill="#102a43">→ 8곳 모두 Ø3.5 로 뚫음</text>
+<text x="170" y="542" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">한가운데면 날이 딱 맞음</text>
 <rect x="350" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
 <circle cx="384" cy="152" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="384" y="160.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">3</text>
-<text x="412" y="161" font-size="24" font-weight="bold" fill="#102a43">안 들어가면 Ø3.5</text>
+<text x="412" y="161" font-size="24" font-weight="bold" fill="#102a43">Ø3.5 뚫기</text>
 <g clip-path="url(#gv2)">
 <rect x="375" y="186" width="250" height="250" fill="#d9dee4"/>
 <rect x="270.78" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
@@ -135,9 +142,9 @@
 <circle cx="500" cy="311" r="35.12" fill="none" stroke="#1c7ed6" stroke-width="3.5" stroke-dasharray="9 6"/>
 <text x="500" y="265.88" font-size="24" text-anchor="middle" font-weight="bold" fill="#1c7ed6" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">머리 Ø5.5</text>
 <text x="500" y="376.12" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Ø3.5</text>
-<text x="500" y="478" font-size="24" text-anchor="middle" fill="#102a43">Ø3.5 날로 아주 천천히</text>
-<text x="500" y="510" font-size="24" text-anchor="middle" fill="#102a43">머리 Ø5.5 라 안 빠짐</text>
-<text x="500" y="548" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">옆 네모와 이어져도 OK</text>
+<text x="500" y="478" font-size="24" text-anchor="middle" fill="#102a43">받침 나무판 + 클램프</text>
+<text x="500" y="510" font-size="24" text-anchor="middle" fill="#102a43">아주 천천히 뚫음</text>
+<text x="500" y="542" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">살 위면 송곳→Ø3→Ø3.5</text>
 </g>
 <g transform="translate(-660,0)">
 <rect x="680" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
@@ -215,7 +222,7 @@
 <path d="M658,297 L672,311 L658,325" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <!-- 표시가 한가운데가 아닐 때 2가지 -->
 <rect x="20" y="602" width="960" height="204" fill="#fff4e6" stroke="#e8590c" stroke-width="3" rx="14"/>
-<text x="44" y="644" font-size="28" font-weight="bold" fill="#c2410c">볼트는 표시가 네모 한가운데일 때만 — 아니면</text>
+<text x="44" y="644" font-size="28" font-weight="bold" fill="#c2410c">표시가 네모 한가운데가 아니면</text>
 <g clip-path="url(#gm1)">
 <rect x="44" y="662" width="120" height="120" fill="#d9dee4"/>
 <rect x="24.85" y="642.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>

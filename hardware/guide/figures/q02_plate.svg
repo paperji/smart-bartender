@@ -109,6 +109,8 @@
 <circle cx="775.6" cy="681.9" r="10" fill="#fff" stroke="#e8590c" stroke-width="3.5"/>
 <line x1="759.6" y1="681.9" x2="791.6" y2="681.9" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
 <line x1="775.6" y1="665.9" x2="775.6" y2="697.9" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<text x="232" y="436" font-size="24" fill="#c2410c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">글루건</text>
+<text x="521" y="690" font-size="24" fill="#c2410c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">글루건</text>
 <text x="125" y="150" font-size="24" fill="#102a43" text-anchor="start" font-weight="bold">뒤 벽 (경첩 쪽)</text>
 <text x="687.5" y="150" font-size="24" fill="#c2410c" text-anchor="middle" font-weight="bold">Ø18 · 오른쪽에서 50 (J1 뒤)</text>
 <line x1="687.5" y1="157" x2="687.5" y2="164" stroke="#e8590c" stroke-width="2.5" stroke-linecap="round"/>
@@ -137,7 +139,7 @@
 <rect x="320" y="886" width="46" height="30" rx="0" fill="url(#hatch)" stroke="#d62828" stroke-width="1.5"/>
 <text x="376" y="912" font-size="24" fill="#102a43" text-anchor="start" font-weight="bold">= 비워 둘 곳</text>
 <text x="560" y="912" font-size="24" fill="#102a43" text-anchor="start" font-weight="bold">· ±5mm 어긋나도 됨</text>
-<text x="30" y="950" font-size="24" fill="#102a43" text-anchor="start">M3 볼트가 그 자리 네모 구멍에 들어가면 뚫지 않음 · 안 들어가면 Ø3.5 로 뚫음</text>
+<text x="30" y="950" font-size="24" fill="#102a43" text-anchor="start">8곳 모두 Ø3.5 로 뚫음 (네모 구멍에는 M3 가 안 들어감) · 글루건 자리도 뚫음</text>
 <text x="30" y="986" font-size="24" fill="#52606d" text-anchor="start">숫자 = 속판 왼쪽 끝(x) · 뒤 끝(y)에서 잰 mm · 점선 네모 = 부품 자리</text>
 <text x="30" y="1022" font-size="24" fill="#52606d" text-anchor="start">그림은 비율만 맞춤 — 인쇄해 대지 말고 자로 재어 표시 · 회색 띠 = 박스 벽</text>
 </svg>
