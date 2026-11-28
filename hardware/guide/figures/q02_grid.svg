@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mc2410c16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="mc2410c18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><clipPath id="gv1"><rect x="45" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv2"><rect x="375" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv3"><rect x="705" y="186" width="250" height="250" rx="10"/></clipPath></defs>
-<rect x="0" y="0" width="1000" height="990" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1218" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><clipPath id="gm1"><rect x="44" y="662" width="120" height="120" rx="8"/></clipPath><clipPath id="gm2"><rect x="514" y="662" width="120" height="120" rx="8"/></clipPath><clipPath id="gbite"><rect x="123.15" y="662" width="21.7" height="120"/></clipPath><marker id="mc2410c16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="mc2410c18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><clipPath id="gv1"><rect x="45" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv2"><rect x="375" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv3"><rect x="705" y="186" width="250" height="250" rx="10"/></clipPath></defs>
+<rect x="0" y="0" width="1000" height="1218" fill="#fff"/>
 <text x="500" y="50" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">속판(격자판) 구멍 — 표시가 네모 구멍에 걸릴 때</text>
 <text x="500" y="90" font-size="24" text-anchor="middle" fill="#52606d">8곳 (릴레이 4 · 확장보드 4) · 네모 구멍 약 3mm · 간격 약 4.7mm (사진 추정)</text>
 <g transform="translate(330,0)">
@@ -67,7 +67,7 @@
 <text x="170" y="277" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">M3</text>
 <circle cx="269" cy="410" r="18" fill="#2b8a3e" stroke="#fff" stroke-width="3"/>
 <text x="269" y="418.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">✓</text>
-<text x="170" y="478" font-size="24" text-anchor="middle" fill="#102a43">표시가 네모 구멍 안이면</text>
+<text x="170" y="478" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">표시가 한가운데일 때만</text>
 <text x="170" y="510" font-size="24" text-anchor="middle" fill="#102a43">M3 볼트를 넣어 봄</text>
 <text x="170" y="548" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">→ 들어가면 뚫지 않음 ✓</text>
 <rect x="350" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
@@ -213,6 +213,46 @@
 </g>
 <path d="M328,297 L342,311 L328,325" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M658,297 L672,311 L658,325" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- 표시가 한가운데가 아닐 때 2가지 -->
+<rect x="20" y="602" width="960" height="204" fill="#fff4e6" stroke="#e8590c" stroke-width="3" rx="14"/>
+<text x="44" y="644" font-size="28" font-weight="bold" fill="#c2410c">볼트는 표시가 네모 한가운데일 때만 — 아니면</text>
+<g clip-path="url(#gm1)">
+<rect x="44" y="662" width="120" height="120" fill="#d9dee4"/>
+<rect x="24.85" y="642.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="84.85" y="642.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="144.85" y="642.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="24.85" y="702.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="84.85" y="702.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="144.85" y="702.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="24.85" y="762.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="84.85" y="762.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="144.85" y="762.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+</g>
+<circle cx="114" cy="722" r="19.15" fill="#e8590c" fill-opacity="0.9" clip-path="url(#gbite)"/>
+<circle cx="114" cy="722" r="19.15" fill="none" stroke="#1c7ed6" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="108" y1="716" x2="120" y2="728" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="108" y1="728" x2="120" y2="716" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<rect x="44" y="662" width="120" height="120" fill="none" stroke="#52606d" stroke-width="2.5" rx="8"/>
+<text x="184" y="696" font-size="24" font-weight="bold" fill="#102a43">치우치면 둥근 줄로</text>
+<text x="184" y="732" font-size="24" fill="#102a43">표시 쪽 살을 깎음</text>
+<text x="184" y="768" font-size="24" fill="#52606d">(드릴은 빈 네모로 끌려감)</text>
+<line x1="490" y1="664" x2="490" y2="782" stroke="#f0b48a" stroke-width="2" stroke-dasharray="6 6"/>
+<g clip-path="url(#gm2)">
+<rect x="514" y="662" width="120" height="120" fill="#d9dee4"/>
+<rect x="524.85" y="672.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="584.85" y="672.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="524.85" y="732.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+<rect x="584.85" y="732.85" width="38.3" height="38.3" fill="#3b4652" rx="1.5"/>
+</g>
+<line x1="567" y1="715" x2="581" y2="729" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="567" y1="729" x2="581" y2="715" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="593" y1="715" x2="607" y2="729" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="593" y1="729" x2="607" y2="715" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="514" y="662" width="120" height="120" fill="none" stroke="#52606d" stroke-width="2.5" rx="8"/>
+<text x="654" y="696" font-size="24" font-weight="bold" fill="#102a43">십자점(살이 만나는 점)이면</text>
+<text x="654" y="732" font-size="24" fill="#102a43">뚫지 말고 부품을 2mm 옮김</text>
+<text x="654" y="768" font-size="24" fill="#52606d">→ 4곳 다시 표시</text>
+<g transform="translate(0,224)">
 <rect x="20" y="602" width="960" height="372" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
 <text x="44" y="644" font-size="28" font-weight="bold" fill="#1f2933">받침 나무판 + 클램프 — 얇은 격자판이 깨지지 않게</text>
 <rect x="96" y="905" width="408" height="34" fill="#d9b77e" stroke="#8a6a3b" stroke-width="2.5"/>
@@ -264,4 +304,5 @@
 <circle cx="598" cy="864" r="6" fill="#e8590c"/>
 <text x="614" y="872" font-size="24" fill="#102a43">뚫은 뒤 부품을 대 보고</text>
 <text x="614" y="904" font-size="24" fill="#102a43">볼트가 맞는지 확인</text>
+</g>
 </svg>

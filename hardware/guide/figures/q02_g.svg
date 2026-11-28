@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1010" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
-<rect x="0" y="0" width="1000" height="1010" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1210" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1210" fill="#fff"/>
 <text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">나) 뒤판 G — 구멍 2개 (Ø12 · 사각)</text>
 <text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">&#x27;뒤(바깥)&#x27; 글자가 바로 읽히게 놓고, 왼쪽 끝에서 잽니다</text>
 <rect x="120" y="210" width="820" height="230" fill="#dfeaf7" stroke="#222" stroke-width="4"/>
@@ -8,15 +8,16 @@
 <circle cx="200" cy="325" r="12" fill="#fff" stroke="#e8590c" stroke-width="4"/>
 <line x1="182" y1="325" x2="218" y2="325" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
 <line x1="200" y1="307" x2="200" y2="343" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-<rect x="281" y="312" width="38" height="26" fill="#fff" stroke="#e8590c" stroke-width="4"/>
-<line x1="274" y1="325" x2="326" y2="325" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-<line x1="300" y1="305" x2="300" y2="345" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<!-- 사각 구멍: 가로 13 × 세로 18 (세로로 김), 중심 (90, 57.5) -->
+<rect x="287" y="307" width="26" height="36" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<line x1="280" y1="325" x2="320" y2="325" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="300" y1="299" x2="300" y2="351" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
 <line x1="120" y1="206" x2="120" y2="170" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
 <line x1="200" y1="307" x2="200" y2="170" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
 <line x1="121" y1="176" x2="199" y2="176" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
 <text x="160" y="167" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">40</text>
 <line x1="120" y1="170" x2="120" y2="124" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="300" y1="305" x2="300" y2="124" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="300" y1="299" x2="300" y2="124" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
 <line x1="121" y1="130" x2="299" y2="130" stroke="#52606d" stroke-width="3" marker-start="url(#ms)" marker-end="url(#ms)" stroke-linecap="butt"/>
 <text x="210" y="121" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">90</text>
 <line x1="184" y1="325" x2="84" y2="325" stroke="#52606d" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
@@ -28,65 +29,73 @@
 <circle cx="200" cy="341" r="5" fill="#52606d"/>
 <text x="180" y="532" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Ø12 — 어댑터 선</text>
 <text x="180" y="562" font-size="24" text-anchor="middle" fill="#52606d">(그로밋 05)</text>
-<line x1="310" y1="341" x2="430" y2="500" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
-<circle cx="310" cy="341" r="5" fill="#52606d"/>
+<line x1="313" y1="337" x2="430" y2="500" stroke="#52606d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="313" cy="337" r="5" fill="#52606d"/>
 <text x="450" y="532" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">사각 — 스위치 SW1</text>
-<text x="450" y="562" font-size="24" text-anchor="middle" fill="#52606d">(몸통 −0.5 · 테 아님)</text>
+<text x="450" y="562" font-size="24" text-anchor="middle" fill="#52606d">(가로 13 × 세로 18 에서 시작)</text>
 <text x="930" y="532" font-size="26" text-anchor="end" font-weight="bold" fill="#d62828">퓨즈 구멍 없음</text>
 <text x="930" y="562" font-size="24" text-anchor="end" fill="#52606d">(퓨즈는 선 중간에 매닮)</text>
 <text x="120" y="616" font-size="24" fill="#52606d">410 × 115 · 높이 가운데 = 아래에서 57.5</text>
-<rect x="20" y="650" width="225" height="340" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<!-- ① 작게 그리기 -->
+<rect x="20" y="650" width="470" height="260" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
 <circle cx="54" cy="686" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="54" y="695.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">①</text>
 <text x="84" y="696" font-size="24" font-weight="bold" fill="#1f2933">작게 그리기</text>
-<rect x="265" y="650" width="225" height="340" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
-<circle cx="299" cy="686" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="299" y="695.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
-<text x="329" y="696" font-size="24" font-weight="bold" fill="#1f2933">칼로 이어 자름</text>
-<rect x="510" y="650" width="225" height="340" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<rect x="44" y="722" width="160" height="168" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="85" y="752" width="78" height="108" fill="#dfeaf7" stroke="#444" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="94" cy="761" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="154" cy="761" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="94" cy="851" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="154" cy="851" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<text x="224" y="800" font-size="24" fill="#52606d">13 × 18 세로 사각형,</text>
+<text x="224" y="836" font-size="24" fill="#52606d">모서리 안쪽 Ø3 ×4</text>
+<!-- ② 칼로 잇기 -->
+<rect x="510" y="650" width="470" height="260" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
 <circle cx="544" cy="686" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="544" y="695.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">③</text>
-<text x="574" y="696" font-size="24" font-weight="bold" fill="#1f2933">줄로 조금씩</text>
-<rect x="755" y="650" width="225" height="340" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
-<circle cx="789" cy="686" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="789" y="695.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">④</text>
-<text x="819" y="696" font-size="24" font-weight="bold" fill="#1f2933">바깥에서 딸깍</text>
-<rect x="40" y="740" width="185" height="154" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
-<rect x="67" y="770" width="130" height="94" fill="#dfeaf7" stroke="#444" stroke-width="3" stroke-dasharray="8 5"/>
-<circle cx="76" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="188" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="76" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="188" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<text x="132" y="930" font-size="24" text-anchor="middle" fill="#52606d">−0.5mm 사각형,</text>
-<text x="132" y="960" font-size="24" text-anchor="middle" fill="#52606d">네 모서리 안쪽에 Ø3</text>
-<rect x="285" y="740" width="185" height="154" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
-<rect x="312" y="770" width="130" height="94" fill="#dfeaf7" stroke="#444" stroke-width="3" stroke-dasharray="8 5"/>
-<circle cx="321" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="433" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="321" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="433" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<line x1="328" y1="770" x2="426" y2="770" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
-<line x1="328" y1="864" x2="426" y2="864" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
-<line x1="312" y1="786" x2="312" y2="848" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
-<line x1="442" y1="786" x2="442" y2="848" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
-<text x="377" y="930" font-size="24" text-anchor="middle" fill="#52606d">쇠자 대고 커터칼로</text>
-<text x="377" y="960" font-size="24" text-anchor="middle" fill="#52606d">구멍 사이를 이음</text>
-<rect x="530" y="740" width="185" height="154" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
-<rect x="557" y="770" width="130" height="94" fill="#fff" stroke="#222" stroke-width="3"/>
-<circle cx="566" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="678" cy="779" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="566" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="678" cy="855" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<polygon points="587,830 707,760 717,774 597,844" fill="#adb5bd" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<line x1="553" y1="817" x2="531" y2="817" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
-<line x1="691" y1="817" x2="713" y2="817" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
-<text x="622" y="930" font-size="24" text-anchor="middle" fill="#52606d">대 보며 줄·사포로</text>
-<text x="622" y="960" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c">테 닿기 전 멈춤</text>
-<rect x="775" y="740" width="185" height="154" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
-<rect x="805" y="766" width="124" height="102" fill="#555" stroke="#222" stroke-width="3" rx="6"/>
-<rect x="817" y="776" width="100" height="82" fill="#222" stroke="#222" stroke-width="3" rx="4"/>
-<text x="867" y="808" font-size="30" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
-<text x="867" y="850" font-size="26" text-anchor="middle" font-weight="bold" fill="#bbb">O</text>
-<text x="867" y="930" font-size="24" text-anchor="middle" fill="#52606d">리드선부터 넣고</text>
-<text x="867" y="960" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c">&#x27;I&#x27;가 위 → 딸깍</text>
+<text x="544" y="695.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">②</text>
+<text x="574" y="696" font-size="24" font-weight="bold" fill="#1f2933">칼로 잇기</text>
+<rect x="534" y="722" width="160" height="168" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="575" y="752" width="78" height="108" fill="#dfeaf7" stroke="#444" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="584" cy="761" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="644" cy="761" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="584" cy="851" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="644" cy="851" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<line x1="592" y1="752" x2="636" y2="752" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<line x1="592" y1="860" x2="636" y2="860" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<line x1="575" y1="769" x2="575" y2="843" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<line x1="653" y1="769" x2="653" y2="843" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+<text x="714" y="800" font-size="24" fill="#52606d">쇠자 대고 커터칼로</text>
+<text x="714" y="836" font-size="24" fill="#52606d">구멍 사이를 이음</text>
+<!-- ③ 줄로 조금씩 -->
+<rect x="20" y="930" width="470" height="260" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="54" cy="966" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="54" y="975.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">③</text>
+<text x="84" y="976" font-size="24" font-weight="bold" fill="#1f2933">줄로 조금씩</text>
+<rect x="44" y="1002" width="160" height="168" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="85" y="1032" width="78" height="108" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="94" cy="1041" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="154" cy="1041" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="94" cy="1131" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="154" cy="1131" r="7" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<polygon points="95,1115 187,1019 197,1029 105,1125" fill="#adb5bd" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<line x1="81" y1="1086" x2="62" y2="1086" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
+<line x1="167" y1="1086" x2="186" y2="1086" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
+<line x1="124" y1="1028" x2="124" y2="1012" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
+<line x1="124" y1="1144" x2="124" y2="1160" stroke="#e8590c" stroke-width="4" marker-end="url(#mo)" stroke-linecap="round"/>
+<text x="224" y="1080" font-size="24" fill="#52606d">대 보며 줄·사포로</text>
+<text x="224" y="1116" font-size="24" font-weight="bold" fill="#e8590c">14 × 19 넘기지 않음</text>
+<!-- ④ 바깥에서 넣기 (스위치 앞면: 세로로 김, ON 위 · OFF 아래) -->
+<rect x="510" y="930" width="470" height="260" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
+<circle cx="544" cy="966" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="544" y="975.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">④</text>
+<text x="574" y="976" font-size="24" font-weight="bold" fill="#1f2933">바깥에서 넣기</text>
+<rect x="534" y="1002" width="160" height="168" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="566" y="1022" width="96" height="128" fill="#555" stroke="#222" stroke-width="3" rx="6"/>
+<rect x="576" y="1032" width="76" height="108" fill="#222" stroke="#222" stroke-width="3" rx="4"/>
+<line x1="580" y1="1086" x2="648" y2="1086" stroke="#4b5159" stroke-width="2"/>
+<text x="614" y="1070" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">ON</text>
+<text x="614" y="1122" font-size="24" text-anchor="middle" font-weight="bold" fill="#bbb">OFF</text>
+<text x="714" y="1062" font-size="24" fill="#52606d">리드선부터 넣고</text>
+<text x="714" y="1098" font-size="24" font-weight="bold" fill="#e8590c">ON 이 위 · 테가 닿게</text>
+<text x="714" y="1134" font-size="24" fill="#52606d">딸깍 소리 없어도 정상</text>
 </svg>

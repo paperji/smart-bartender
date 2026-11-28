@@ -6,14 +6,14 @@
 <circle cx="88" cy="184" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="88" y="196.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
 <text x="330" y="164" font-size="30" fill="#102a43" font-weight="bold">SW1이 OFF인지 봅니다</text>
-<text x="330" y="200" font-size="24" fill="#3e4c59">ON 표시 'I' 쪽이 눌려 있으면</text>
+<text x="330" y="200" font-size="24" fill="#3e4c59">ON 쪽이 눌려 있으면</text>
 <text x="330" y="230" font-size="24" fill="#3e4c59">반대쪽을 눌러 OFF로</text>
 <rect x="185" y="139" width="70" height="90" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
 <rect x="190" y="144" width="60" height="39" rx="4" fill="#4a4a4a"/>
 <rect x="190" y="185" width="60" height="39" rx="4" fill="#111"/>
-<text x="220" y="171.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
-<text x="220" y="216.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
-<text x="275" y="228" font-size="24" fill="#e8590c" font-weight="bold">OFF</text>
+<text x="220" y="172.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">ON</text>
+<text x="220" y="213.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">OFF</text>
+<text x="264" y="228" font-size="24" fill="#e8590c" font-weight="bold">OFF</text>
 <rect x="40" y="262" width="920" height="128" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
 <circle cx="88" cy="326" r="30" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="88" y="338.24" font-size="34" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
@@ -36,8 +36,8 @@
 <rect x="185" y="423" width="70" height="90" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
 <rect x="190" y="428" width="60" height="39" rx="4" fill="#111"/>
 <rect x="190" y="469" width="60" height="39" rx="4" fill="#4a4a4a"/>
-<text x="220" y="455.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
-<text x="220" y="500.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
+<text x="220" y="456.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">ON</text>
+<text x="220" y="497.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">OFF</text>
 <line x1="296" y1="416" x2="271.881" y2="435.863" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
 <polygon points="262,444 268.248,426.418 280.454,441.239" fill="#e8590c"/>
 <text x="268" y="516" font-size="24" fill="#e8590c" font-weight="bold">ON</text>

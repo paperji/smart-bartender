@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1580" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <title>부품 고정 5칸</title>
-<rect x="0" y="0" width="1000" height="1500" fill="#fff"/>
+<rect x="0" y="0" width="1000" height="1580" fill="#fff"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ad" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#102a43"/></marker><pattern id="mgrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="14" height="14" rx="2" fill="#c3cbd5"/></pattern></defs>
 <text x="30" y="50" font-size="32" fill="#102a43" text-anchor="start" font-weight="bold">부품 고정 — 칸 1 → 칸 5 순서</text>
 <text x="30" y="90" font-size="24" fill="#52606d" text-anchor="start">모두 전원 없이 합니다 · 속판 구멍 8개는 2단계에서 뚫어 둠</text>
-<rect x="20" y="110" width="470" height="430" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="20" y="110" width="470" height="510" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="33" y="123" width="42" height="42" rx="8" fill="#e8590c" stroke="none" stroke-width="2"/>
 <text x="54" y="154.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
 <text x="86" y="154" font-size="28" fill="#102a43" text-anchor="start" font-weight="bold">릴레이 — 띄워 고정</text>
@@ -20,6 +20,11 @@
 <rect x="260" y="379" width="16" height="18" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
 <line x1="44" y1="380" x2="300" y2="380" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <line x1="44" y1="396" x2="300" y2="396" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<rect x="44" y="396" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="120" y="396" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="198" y="396" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="292" y="396" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<line x1="36" y1="436" x2="306" y2="436" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="78" y="372" width="10" height="24" rx="0" fill="#94a3b8" stroke="none" stroke-width="2"/>
 <rect x="67" y="396" width="32" height="12" rx="3" fill="#475569" stroke="none" stroke-width="2"/>
 <rect x="70" y="308" width="26" height="72" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
@@ -35,18 +40,21 @@
 <rect x="178" y="230" width="56" height="64" rx="4" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
 <text x="173" y="218" font-size="24" fill="#1e3a8a" text-anchor="middle" font-weight="bold">릴레이</text>
 <line x1="261" y1="214" x2="261" y2="276" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
-<line x1="83" y1="450" x2="83" y2="414" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<line x1="83" y1="476" x2="83" y2="414" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
 <line x1="310" y1="252" x2="276" y2="286" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
-<text x="316" y="260" font-size="24" fill="#102a43" text-anchor="start">M3×6 (위)</text>
+<text x="316" y="260" font-size="24" fill="#102a43" text-anchor="start">① M3×6 (위)</text>
 <line x1="310" y1="330" x2="276" y2="338" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <text x="316" y="338" font-size="24" fill="#102a43" text-anchor="start">서포트 10mm</text>
 <line x1="310" y1="386" x2="302" y2="388" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
-<text x="316" y="394" font-size="24" fill="#102a43" text-anchor="start">속판 격자판</text>
-<line x1="310" y1="434" x2="100" y2="404" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
-<text x="316" y="442" font-size="24" fill="#102a43" text-anchor="start">M3×6 (아래)</text>
-<text x="44" y="490" font-size="24" fill="#52606d" text-anchor="start">아래에서 볼트 4개 → 서포트 4개 세움</text>
-<text x="44" y="522" font-size="24" fill="#52606d" text-anchor="start">→ 릴레이 얹고 → 위에서 볼트 4개</text>
-<rect x="510" y="110" width="470" height="430" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="316" y="394" font-size="24" fill="#102a43" text-anchor="start">② 속판 격자판</text>
+<line x1="310" y1="424" x2="300" y2="418" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="316" y="436" font-size="24" fill="#102a43" text-anchor="start">리브 (뒷면 살)</text>
+<text x="98" y="470" font-size="24" fill="#102a43" text-anchor="start">③ M3×6 (아래)</text>
+<text x="44" y="512" font-size="24" fill="#52606d" text-anchor="start">① 릴레이에 서포트 4개 먼저 (위 M3×6)</text>
+<text x="44" y="544" font-size="24" fill="#52606d" text-anchor="start">② 한 덩어리째 속판 구멍 4곳에 올림</text>
+<text x="44" y="576" font-size="24" fill="#52606d" text-anchor="start">③ 속판 아래에서 M3×6 4개 조임</text>
+<text x="44" y="608" font-size="24" fill="#c2410c" text-anchor="start" font-weight="bold">볼트 머리는 리브보다 안 튀어나오게</text>
+<rect x="510" y="110" width="470" height="510" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="523" y="123" width="42" height="42" rx="8" fill="#e8590c" stroke="none" stroke-width="2"/>
 <text x="544" y="154.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
 <text x="576" y="154" font-size="28" fill="#102a43" text-anchor="start" font-weight="bold">확장보드 — 스탠드오프</text>
@@ -61,6 +69,11 @@
 <rect x="724" y="359" width="16" height="18" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
 <line x1="534" y1="360" x2="772" y2="360" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <line x1="534" y1="376" x2="772" y2="376" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<rect x="534" y="376" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="610" y="376" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="688" y="376" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<rect x="766" y="376" width="6" height="40" rx="0" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<line x1="526" y1="416" x2="778" y2="416" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="555" y="352" width="10" height="24" rx="0" fill="#94a3b8" stroke="none" stroke-width="2"/>
 <rect x="544" y="376" width="32" height="12" rx="3" fill="#475569" stroke="none" stroke-width="2"/>
 <rect x="548" y="298" width="24" height="62" rx="2" fill="#e0b341" stroke="#8a6d00" stroke-width="2"/>
@@ -75,18 +88,21 @@
 <rect x="652" y="238" width="88" height="20" rx="3" fill="#0b0f14" stroke="#6b7280" stroke-width="1.5"/>
 <text x="613" y="238" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">단자</text>
 <text x="696" y="228" font-size="24" fill="#102a43" text-anchor="middle" font-weight="bold">ESP32</text>
-<line x1="560" y1="430" x2="560" y2="394" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<line x1="560" y1="456" x2="560" y2="394" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
 <line x1="782" y1="268" x2="760" y2="288" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <text x="788" y="276" font-size="24" fill="#102a43" text-anchor="start">확장보드</text>
 <line x1="782" y1="322" x2="760" y2="330" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <text x="788" y="330" font-size="24" fill="#102a43" text-anchor="start">동봉 스탠드오프</text>
 <line x1="782" y1="366" x2="774" y2="368" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
 <text x="788" y="374" font-size="24" fill="#102a43" text-anchor="start">속판</text>
-<line x1="782" y1="414" x2="578" y2="384" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
-<text x="788" y="422" font-size="24" fill="#102a43" text-anchor="start">동봉 나사 (아래)</text>
-<text x="534" y="460" font-size="24" fill="#52606d" text-anchor="start">스탠드오프를 먼저 보드에 달고 → 속판</text>
-<text x="534" y="492" font-size="24" fill="#52606d" text-anchor="start">구멍에 맞춰 아래에서 동봉 나사로 조임</text>
-<text x="534" y="524" font-size="24" fill="#c2410c" text-anchor="start" font-weight="bold">안 맞으면: 바닥을 폼 양면테이프로</text>
+<line x1="782" y1="412" x2="772" y2="404" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="788" y="420" font-size="24" fill="#102a43" text-anchor="start">리브</text>
+<text x="574" y="450" font-size="24" fill="#102a43" text-anchor="start">동봉 나사 (아래)</text>
+<text x="534" y="512" font-size="24" fill="#52606d" text-anchor="start">스탠드오프를 먼저 보드에 달고 → 속판</text>
+<text x="534" y="544" font-size="24" fill="#52606d" text-anchor="start">구멍에 맞춰 아래에서 동봉 나사로 조임</text>
+<text x="534" y="576" font-size="24" fill="#52606d" text-anchor="start">나사 머리도 리브보다 안 튀어나오게</text>
+<text x="534" y="608" font-size="24" fill="#c2410c" text-anchor="start" font-weight="bold">안 맞으면: 바닥을 폼 양면테이프로</text>
+<g transform="translate(0,80)">
 <rect x="20" y="560" width="470" height="450" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="33" y="573" width="42" height="42" rx="8" fill="#e8590c" stroke="none" stroke-width="2"/>
 <text x="54" y="604.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
@@ -235,4 +251,5 @@
 <text x="50" y="1396" font-size="25" fill="#102a43" text-anchor="start" font-weight="bold">1  G1·G3 레버만 올려 ②·④ 를 뺌 (J1·TB1 쪽은 그대로)</text>
 <text x="50" y="1430" font-size="25" fill="#102a43" text-anchor="start" font-weight="bold">2  뺀 끝을 박스 안에서 뒤 벽 Ø18 로 내보냄</text>
 <text x="50" y="1464" font-size="25" fill="#102a43" text-anchor="start" font-weight="bold">3  ② → G1, ④ → G3 에 다시 끝까지 꽂고 레버 내림 · 살짝 당겨 봄</text>
+</g>
 </svg>

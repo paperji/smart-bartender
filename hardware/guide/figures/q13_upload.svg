@@ -11,8 +11,8 @@
 <rect x="100" y="212" width="66" height="86" rx="8" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
 <rect x="105" y="217" width="56" height="37" rx="4" fill="#4a4a4a"/>
 <rect x="105" y="256" width="56" height="37" rx="4" fill="#111"/>
-<text x="133" y="242.96" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">I</text>
-<text x="133" y="285.96" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">O</text>
+<text x="133" y="244.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">ON</text>
+<text x="133" y="283.1" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">OFF</text>
 <text x="133" y="330" font-size="24" fill="#e8590c" font-weight="bold" text-anchor="middle">OFF</text>
 <rect x="240" y="220" width="80" height="80" rx="12" fill="#eef1f4" stroke="#6b7785" stroke-width="3"/>
 <circle cx="266" cy="260" r="7" fill="#222"/>

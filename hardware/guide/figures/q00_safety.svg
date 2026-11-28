@@ -27,10 +27,12 @@
 <line x1="180" y1="196" x2="256" y2="196" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-start="url(#ae8590c)"/>
 <text x="270" y="202" font-size="28" font-weight="bold" fill="#e8590c">뽑기</text>
 <path d="M 330 259 C 370 259, 370 320, 400 320" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="400" y="290" width="56" height="64" rx="6" fill="#222"/>
-<rect x="406" y="318" width="44" height="30" rx="4" fill="#52606d"/>
-<text x="428" y="280" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">SW1</text>
-<text x="428" y="382" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">OFF만 ✕</text>
+<rect x="398" y="284" width="60" height="80" rx="6" fill="#222"/>
+<rect x="403" y="326" width="50" height="33" rx="4" fill="#52606d"/>
+<text x="428" y="314" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">ON</text>
+<text x="428" y="351" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">OFF</text>
+<text x="428" y="272" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">SW1</text>
+<text x="428" y="392" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">OFF만 ✕</text>
 <text x="44" y="430" font-size="24" fill="#1f2933"><tspan x="44" dy="0">스위치(SW1)만 끄면 J1 · ② · G1에는</tspan><tspan x="44" dy="34">아직 전기가 남아 있습니다.</tspan><tspan x="44" dy="34">→ 선을 만질 때는 어댑터를</tspan><tspan x="44" dy="34">    콘센트에서 뽑습니다.</tspan></text>
 <line x1="550" y1="230" x2="715" y2="272" stroke="#d62828" stroke-width="14" stroke-linecap="round"/>
 <line x1="940" y1="230" x2="775" y2="272" stroke="#222" stroke-width="14" stroke-linecap="round"/>
