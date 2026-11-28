@@ -1,103 +1,342 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 마지막 점검 리드 대는 곳</title><defs></defs><rect x="0" y="0" width="1000" height="1060" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1290" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<title>9단계 마지막 점검 리드 대는 곳</title>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e9ecef"/><rect x="2.5" y="2.5" width="7" height="7" fill="#ced4da"/></pattern><marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect x="0.0" y="0.0" width="1000.0" height="1290.0" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
 <text x="30.0" y="50.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">마지막 점검 — 리드 대는 곳 3곳 (어댑터 뽑은 채)</text>
 <text x="30.0" y="90.0" font-size="24" fill="#52606d" text-anchor="start">분배 커넥터 구멍이 다 차 있어서, 같은 줄에 이어진 나사 · 단자에 댑니다.</text>
-<rect x="20.0" y="110.0" width="960.0" height="490.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
-<circle cx="54.0" cy="144.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<rect x="20.0" y="110.0" width="960.0" height="720.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<circle cx="54.0" cy="144.0" r="22" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
 <text x="54.0" y="153.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
 <text x="86.0" y="154.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">리드 대는 곳 — 박스 안을 위에서 본 모습</text>
-<rect x="45.0" y="205.0" width="330.0" height="170.0" rx="8" fill="#dbe4ff" stroke="#0b2a7a" stroke-width="3"/>
-<rect x="61.0" y="218.0" width="58.0" height="74.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
-<text x="90.0" y="264.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K1</text>
-<rect x="55.0" y="318.0" width="70.0" height="38.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
-<circle cx="67.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="90.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="113.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<rect x="139.0" y="218.0" width="58.0" height="74.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
-<text x="168.0" y="264.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K2</text>
-<rect x="133.0" y="318.0" width="70.0" height="38.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
-<circle cx="145.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="168.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="191.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<rect x="217.0" y="218.0" width="58.0" height="74.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
-<text x="246.0" y="264.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K3</text>
-<rect x="211.0" y="318.0" width="70.0" height="38.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
-<circle cx="223.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="246.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="269.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<rect x="295.0" y="218.0" width="58.0" height="74.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
-<text x="324.0" y="264.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K4</text>
-<rect x="289.0" y="318.0" width="70.0" height="38.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
-<circle cx="301.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="324.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="347.0" cy="337.0" r="8.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="90.0" cy="337.0" r="15.0" fill="none" stroke="#e8590c" stroke-width="5"/>
-<line x1="90.0" y1="352.0" x2="90.0" y2="410.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-<text x="45.0" y="445.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">K1 COM 나사</text>
-<text x="45.0" y="479.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">= TB1 (+5V)</text>
-<text x="45.0" y="511.0" font-size="24" fill="#52606d" text-anchor="start">⑰ 이 꽂힌 나사</text>
-<rect x="430.0" y="235.0" width="150.0" height="140.0" rx="6" fill="#15803d" stroke="#0c4a25" stroke-width="3"/>
-<text x="505.0" y="280.0" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">J1</text>
-<rect x="445.0" y="318.0" width="120.0" height="40.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
-<circle cx="475.0" cy="338.0" r="9.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="535.0" cy="338.0" r="9.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<text x="475.0" y="310.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">+</text>
-<text x="535.0" y="310.0" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">−</text>
-<circle cx="535.0" cy="338.0" r="15.0" fill="none" stroke="#e8590c" stroke-width="5"/>
-<line x1="535.0" y1="353.0" x2="535.0" y2="410.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-<text x="505.0" y="445.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">J1 − 나사</text>
-<text x="505.0" y="479.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">= TB2 (GND)</text>
-<text x="505.0" y="511.0" font-size="24" fill="#52606d" text-anchor="middle">⑤ · ⑦ 이 꽂힌 나사</text>
-<text x="800.0" y="186.0" font-size="24" fill="#52606d" text-anchor="middle">▲ 안테나 쪽 (뒤)</text>
-<rect x="655.0" y="200.0" width="290.0" height="200.0" rx="8" fill="#e6f4ea" stroke="#15803d" stroke-width="3"/>
-<rect x="745.0" y="212.0" width="110.0" height="160.0" rx="4" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
-<rect x="760.0" y="216.0" width="80.0" height="26.0" rx="2" fill="#adb5bd" stroke="#495057" stroke-width="2"/>
-<text x="800.0" y="312.0" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">ESP32</text>
-<rect x="785.0" y="368.0" width="30.0" height="22.0" rx="3" fill="#868e96" stroke="#222" stroke-width="2"/>
-<rect x="665.0" y="214.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="214.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="665.0" y="242.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="242.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="665.0" y="270.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="270.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="665.0" y="298.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="298.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="665.0" y="326.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="326.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="665.0" y="354.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<rect x="901.0" y="354.0" width="34.0" height="22.0" rx="3" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="712.0" y="233.0" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="start">1</text>
-<circle cx="682.0" cy="225.0" r="17.0" fill="none" stroke="#e8590c" stroke-width="5"/>
-<path d="M665,225 L630,225 L630,418 L680,418" fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="800.0" y="445.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">확장보드 3V3 단자</text>
-<text x="800.0" y="479.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">= TB3 (3V3) · 왼쪽 줄 J2-1</text>
-<text x="800.0" y="511.0" font-size="24" fill="#52606d" text-anchor="middle">⑩ 이 꽂힌 단자</text>
-<text x="800.0" y="570.0" font-size="24" fill="#52606d" text-anchor="middle">USB 는 앞쪽 · 케이블은 뽑아 둠</text>
+<text x="283.2" y="203.0" font-size="24" fill="#52606d" text-anchor="middle">▲ 뒤 벽 (뒤판 G 쪽)</text>
+<rect x="44.0" y="215.0" width="478.4" height="348.4" rx="6" fill="url(#grid)" stroke="#868e96" stroke-width="3"/>
+<circle cx="64.8" cy="389.2" r="6" fill="#495057" stroke="#222" stroke-width="1.5"/>
+<circle cx="501.6" cy="389.2" r="6" fill="#495057" stroke="#222" stroke-width="1.5"/>
+<rect x="85.6" y="261.8" width="197.6" height="145.6" rx="6" fill="#dbe4ff" stroke="#0b2a7a" stroke-width="3"/>
+<rect x="89.6" y="265.8" width="189.6" height="26.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
+<circle cx="98.6" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="113.6" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="128.6" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<rect x="92.6" y="299.8" width="41.4" height="66.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
+<text x="113.3" y="341.8" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K1</text>
+<circle cx="146.0" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="161.0" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="176.0" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<rect x="140.0" y="299.8" width="41.4" height="66.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
+<text x="160.7" y="341.8" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K2</text>
+<circle cx="193.4" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="208.4" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="223.4" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<rect x="187.4" y="299.8" width="41.4" height="66.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
+<text x="208.1" y="341.8" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K3</text>
+<circle cx="240.8" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="255.8" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="270.8" cy="278.8" r="6.5" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<rect x="234.8" y="299.8" width="41.4" height="66.0" rx="4" fill="#1d4ed8" stroke="#0b2a7a" stroke-width="2"/>
+<text x="255.5" y="341.8" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">K4</text>
+<rect x="179.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="192.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="205.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="218.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="231.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="244.2" y="391.0" width="8.0" height="8.0" rx="0" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="280.2" y="308.6" width="10.0" height="16.0" rx="2" fill="#fcc419" stroke="#8a6d00" stroke-width="1.5"/>
+<circle cx="113.6" cy="278.8" r="11" fill="none" stroke="#e8590c" stroke-width="4"/>
+<line x1="113.6" y1="266.8" x2="113.6" y2="255.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="113.6" cy="240.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="113.6" y="248.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">가</text>
+<rect x="369.0" y="287.8" width="78.0" height="39.0" rx="4" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
+<rect x="396.0" y="279.8" width="24.0" height="12.0" rx="2" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="388.5" cy="316.4" r="7" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<circle cx="427.5" cy="316.4" r="7" fill="#ced4da" stroke="#222" stroke-width="1.5"/>
+<text x="363.0" y="324.4" font-size="24" font-weight="bold" fill="#102a43" text-anchor="end">J1</text>
+<circle cx="388.5" cy="316.4" r="12" fill="none" stroke="#e8590c" stroke-width="4"/>
+<line x1="381.0" y1="306.0" x2="347.0" y2="261.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="337.0" cy="246.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="337.0" y="254.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">나</text>
+<rect x="85.6" y="423.0" width="104.0" height="54.6" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="137.6" y="458.3" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB1</text>
+<rect x="85.6" y="506.2" width="104.0" height="54.6" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="137.6" y="541.5" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB2</text>
+<rect x="194.8" y="423.0" width="104.0" height="54.6" rx="4" fill="#e3f2fd" stroke="#5c7c99" stroke-width="2"/>
+<text x="246.8" y="458.3" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">TB3</text>
+<rect x="304.0" y="334.6" width="179.4" height="223.6" rx="4" fill="#343a40" stroke="#212529" stroke-width="2"/>
+<rect x="314.0" y="342.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="355.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="368.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="381.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="393.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="406.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="419.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="432.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="445.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="314.0" y="457.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="342.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="355.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="368.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="381.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="393.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="406.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="419.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="432.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="445.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="356.0" y="457.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="342.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="355.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="368.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="381.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="393.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="406.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="419.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="432.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="445.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="398.0" y="457.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="342.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="355.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="368.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="381.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="393.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="406.6" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="419.4" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="432.2" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="445.0" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<rect x="440.0" y="457.8" width="16.0" height="11.0" rx="0" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<circle cx="406.0" cy="360.9" r="11" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="296.2" y="488.0" width="156.0" height="67.6" rx="3" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
+<rect x="300.2" y="494.0" width="50.0" height="55.6" rx="2" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="446.2" y="509.8" width="16.0" height="24.0" rx="2" fill="#868e96" stroke="#222" stroke-width="1.5"/>
+<rect x="301.0" y="331.6" width="185.4" height="229.6" rx="4" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="505.0" cy="362.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="505.0" y="370.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">다</text>
+<text x="283.2" y="593.4" font-size="24" fill="#52606d" text-anchor="middle">▼ 앞 벽 (앞판 F 쪽)</text>
+<line x1="486.4" y1="331.6" x2="575.0" y2="222.0" stroke="#e8590c" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="486.4" y1="561.2" x2="575.0" y2="669.2" stroke="#e8590c" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="590.0" cy="196.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="590.0" y="204.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">다</text>
+<text x="615.0" y="205.0" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start">확장보드 확대 (위에서)</text>
+<rect x="575.0" y="222.0" width="358.8" height="447.2" rx="10" fill="#343a40" stroke="#212529" stroke-width="3"/>
+<circle cx="593.2" cy="240.2" r="8" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="915.6" cy="240.2" r="8" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="593.2" cy="651.0" r="8" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="915.6" cy="651.0" r="8" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<text x="628.0" y="272.0" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'27'</text>
+<rect x="588.0" y="282.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="285.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="292.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="301.0" font-size="24" fill="#f1f3f5" text-anchor="start">RX</text>
+<rect x="588.0" y="307.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="310.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="317.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="326.0" font-size="24" fill="#f1f3f5" text-anchor="start">TX</text>
+<rect x="588.0" y="332.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="335.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="342.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="351.0" font-size="24" fill="#f1f3f5" text-anchor="start">EN</text>
+<rect x="588.0" y="357.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="360.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="367.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="376.0" font-size="24" fill="#f1f3f5" text-anchor="start">VP</text>
+<rect x="588.0" y="382.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="385.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="392.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="401.0" font-size="24" fill="#f1f3f5" text-anchor="start">VN</text>
+<rect x="588.0" y="407.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="410.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="417.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="426.0" font-size="24" fill="#f1f3f5" text-anchor="start">35</text>
+<rect x="588.0" y="432.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="435.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="442.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="451.0" font-size="24" fill="#f1f3f5" text-anchor="start">34</text>
+<rect x="588.0" y="457.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="460.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="467.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="476.0" font-size="24" fill="#f1f3f5" text-anchor="start">33</text>
+<rect x="588.0" y="482.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="485.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="492.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="501.0" font-size="24" fill="#f1f3f5" text-anchor="start">32</text>
+<rect x="588.0" y="507.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="590.0" y="510.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="610.0" cy="517.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="623.0" y="526.0" font-size="24" fill="#f1f3f5" text-anchor="start">27</text>
+<text x="710.0" y="272.0" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'15'</text>
+<rect x="670.0" y="282.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="285.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="292.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="301.0" font-size="24" fill="#f1f3f5" text-anchor="start">26</text>
+<rect x="670.0" y="307.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="310.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="317.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="326.0" font-size="24" fill="#f1f3f5" text-anchor="start">25</text>
+<rect x="670.0" y="332.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="335.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="342.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="351.0" font-size="24" fill="#f1f3f5" text-anchor="start">23</text>
+<rect x="670.0" y="357.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="360.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="367.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="376.0" font-size="24" fill="#f1f3f5" text-anchor="start">22</text>
+<rect x="670.0" y="382.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="385.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="392.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="401.0" font-size="24" fill="#f1f3f5" text-anchor="start">21</text>
+<rect x="670.0" y="407.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="410.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="417.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="426.0" font-size="24" fill="#f1f3f5" text-anchor="start">19</text>
+<rect x="670.0" y="432.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="435.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="442.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="451.0" font-size="24" fill="#f1f3f5" text-anchor="start">18</text>
+<rect x="670.0" y="457.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="460.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="467.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="476.0" font-size="24" fill="#f1f3f5" text-anchor="start">17</text>
+<rect x="670.0" y="482.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="485.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="492.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="501.0" font-size="24" fill="#f1f3f5" text-anchor="start">16</text>
+<rect x="670.0" y="507.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="672.0" y="510.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="692.0" cy="517.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="705.0" y="526.0" font-size="24" fill="#f1f3f5" text-anchor="start">15</text>
+<text x="792.0" y="272.0" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'0'</text>
+<rect x="752.0" y="282.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="285.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="292.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="301.0" font-size="24" fill="#f1f3f5" text-anchor="start">5V</text>
+<rect x="752.0" y="307.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="310.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="317.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="326.0" font-size="24" font-weight="bold" fill="#ffa94d" text-anchor="start">3V3</text>
+<rect x="752.0" y="332.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="335.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="342.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="351.0" font-size="24" fill="#f1f3f5" text-anchor="start">3V3</text>
+<rect x="752.0" y="357.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="360.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="367.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="376.0" font-size="24" fill="#f1f3f5" text-anchor="start">14</text>
+<rect x="752.0" y="382.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="385.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="392.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="401.0" font-size="24" fill="#f1f3f5" text-anchor="start">13</text>
+<rect x="752.0" y="407.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="410.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="417.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="426.0" font-size="24" fill="#f1f3f5" text-anchor="start">12</text>
+<rect x="752.0" y="432.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="435.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="442.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="451.0" font-size="24" fill="#f1f3f5" text-anchor="start">5</text>
+<rect x="752.0" y="457.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="460.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="467.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="476.0" font-size="24" fill="#f1f3f5" text-anchor="start">4</text>
+<rect x="752.0" y="482.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="485.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="492.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="501.0" font-size="24" fill="#f1f3f5" text-anchor="start">2</text>
+<rect x="752.0" y="507.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="754.0" y="510.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="774.0" cy="517.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="787.0" y="526.0" font-size="24" fill="#f1f3f5" text-anchor="start">0</text>
+<text x="874.0" y="272.0" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'D0'</text>
+<rect x="834.0" y="282.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="285.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="292.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="301.0" font-size="24" fill="#f1f3f5" text-anchor="start">GND</text>
+<rect x="834.0" y="307.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="310.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="317.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="326.0" font-size="24" fill="#f1f3f5" text-anchor="start">GND</text>
+<rect x="834.0" y="332.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="335.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="342.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="351.0" font-size="24" fill="#f1f3f5" text-anchor="start">GND</text>
+<rect x="834.0" y="357.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="360.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="367.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="376.0" font-size="24" fill="#f1f3f5" text-anchor="start">GND</text>
+<rect x="834.0" y="382.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="385.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="392.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="401.0" font-size="24" fill="#f1f3f5" text-anchor="start">CLK</text>
+<rect x="834.0" y="407.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="410.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="417.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="426.0" font-size="24" fill="#f1f3f5" text-anchor="start">CMD</text>
+<rect x="834.0" y="432.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="435.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="442.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="451.0" font-size="24" fill="#f1f3f5" text-anchor="start">D3</text>
+<rect x="834.0" y="457.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="460.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="467.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="476.0" font-size="24" fill="#f1f3f5" text-anchor="start">D2</text>
+<rect x="834.0" y="482.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="485.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="492.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="501.0" font-size="24" fill="#f1f3f5" text-anchor="start">D1</text>
+<rect x="834.0" y="507.0" width="30.0" height="21.0" rx="2" fill="#ced4da" stroke="#495057" stroke-width="1.5"/>
+<rect x="836.0" y="510.0" width="9.0" height="15.0" rx="0" fill="#868e96" stroke="none" stroke-width="0"/>
+<circle cx="856.0" cy="517.5" r="4.5" fill="#495057" stroke="none" stroke-width="0"/>
+<text x="869.0" y="526.0" font-size="24" fill="#f1f3f5" text-anchor="start">D0</text>
+<rect x="747.0" y="303.0" width="88.0" height="29.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="559.4" y="544.0" width="312.0" height="116.0" rx="4" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
+<rect x="565.4" y="558.0" width="26.0" height="88.0" rx="2" fill="#212529" stroke="#495057" stroke-width="1.5"/>
+<path d="M570.4,568.0 l8,0 l0,12 l8,0 l0,12 l-8,0 l0,12 l8,0 l0,12 l-8,0 l0,12 l8,0" fill="none" stroke="#fcc419" stroke-width="2.5"/>
+<rect x="593.4" y="558.0" width="100.0" height="88.0" rx="2" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<text x="772.4" y="611.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">ESP32</text>
+<rect x="847.4" y="552.0" width="14.0" height="14.0" rx="2" fill="#f1f3f5" stroke="#222" stroke-width="1.5"/>
+<rect x="847.4" y="638.0" width="14.0" height="14.0" rx="2" fill="#f1f3f5" stroke="#222" stroke-width="1.5"/>
+<rect x="865.4" y="588.0" width="28.0" height="28.0" rx="3" fill="#868e96" stroke="#222" stroke-width="2"/>
+<line x1="897.4" y1="602.0" x2="972.0" y2="602.0" stroke="#52606d" stroke-width="3" marker-end="url(#ahg)"/>
+<text x="575.0" y="702.0" font-size="24" font-weight="bold" fill="#c2410c" text-anchor="start">3V3 = '0' 줄 뒤에서 2번째</text>
+<text x="575.0" y="736.0" font-size="24" fill="#52606d" text-anchor="start">⑩ 이 꽂힌 단자</text>
+<text x="575.0" y="770.0" font-size="24" fill="#52606d" text-anchor="start">USB 단자 → 오른쪽 벽 쪽</text>
+<text x="575.0" y="804.0" font-size="24" fill="#52606d" text-anchor="start">USB 케이블은 뽑아 둠</text>
+<circle cx="60.0" cy="632.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="60.0" y="640.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">가</text>
+<text x="86.0" y="640.0" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start">K1 COM 나사 = TB1 (+5V)</text>
+<text x="86.0" y="668.0" font-size="24" fill="#52606d" text-anchor="start">⑰ 이 꽂힌 나사 (보통 가운데)</text>
+<circle cx="60.0" cy="696.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="60.0" y="704.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">나</text>
+<text x="86.0" y="704.0" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start">J1 − 나사 = TB2 (GND)</text>
+<text x="86.0" y="732.0" font-size="24" fill="#52606d" text-anchor="start">⑤ · ⑦ 이 꽂힌 나사 (J1 인쇄 표시를 따름)</text>
+<circle cx="60.0" cy="760.0" r="17" fill="#e8590c" stroke="#c2410c" stroke-width="2"/>
+<text x="60.0" y="768.5" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">다</text>
+<text x="86.0" y="768.0" font-size="24" font-weight="bold" fill="#102a43" text-anchor="start">3V3 단자 = TB3 (3V3)</text>
+<text x="86.0" y="796.0" font-size="24" fill="#52606d" text-anchor="start">확장보드 — 오른쪽 확대 그림</text>
+<g transform="translate(0,230)">
 <rect x="20.0" y="620.0" width="960.0" height="420.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
-<circle cx="54.0" cy="654.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
+<circle cx="54.0" cy="654.0" r="22" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
 <text x="54.0" y="663.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
 <text x="86.0" y="664.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">단락 검사 3쌍 — 다이얼 Ω (저항)</text>
-<rect x="40.0" y="690.0" width="920.0" height="48.0" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="2"/>
+<rect x="40.0" y="690.0" width="920.0" height="48.0" rx="0" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="2"/>
 <text x="50.0" y="723.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">리드 두 곳</text>
 <text x="480.0" y="723.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">다이얼</text>
 <text x="610.0" y="723.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">정상</text>
-<rect x="40.0" y="738.0" width="920.0" height="82.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<rect x="40.0" y="738.0" width="920.0" height="82.0" rx="0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="50.0" y="772.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">TB1 ↔ TB2</text>
-<text x="50.0" y="804.0" font-size="24" fill="#52606d" text-anchor="start">K1 COM ↔ J1 −</text>
+<text x="50.0" y="804.0" font-size="24" fill="#52606d" text-anchor="start">가 K1 COM ↔ 나 J1 −</text>
 <text x="480.0" y="788.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Ω</text>
 <text x="610.0" y="772.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">숫자가 커지다 OL</text>
 <text x="610.0" y="804.0" font-size="24" fill="#52606d" text-anchor="start">(C1 이 충전되는 중)</text>
-<rect x="40.0" y="820.0" width="920.0" height="82.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<rect x="40.0" y="820.0" width="920.0" height="82.0" rx="0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="50.0" y="854.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">TB3 ↔ TB2</text>
-<text x="50.0" y="886.0" font-size="24" fill="#52606d" text-anchor="start">3V3 단자 ↔ J1 −</text>
+<text x="50.0" y="886.0" font-size="24" fill="#52606d" text-anchor="start">다 3V3 단자 ↔ 나 J1 −</text>
 <text x="480.0" y="870.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Ω</text>
 <text x="610.0" y="854.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">0Ω 근처가 아님</text>
 <text x="610.0" y="886.0" font-size="24" fill="#52606d" text-anchor="start">(보통 수백 Ω 이상)</text>
-<rect x="40.0" y="902.0" width="920.0" height="82.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
+<rect x="40.0" y="902.0" width="920.0" height="82.0" rx="0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="50.0" y="936.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">TB1 ↔ TB3</text>
-<text x="50.0" y="968.0" font-size="24" fill="#52606d" text-anchor="start">K1 COM ↔ 3V3 단자</text>
+<text x="50.0" y="968.0" font-size="24" fill="#52606d" text-anchor="start">가 K1 COM ↔ 다 3V3 단자</text>
 <text x="480.0" y="952.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Ω</text>
 <text x="610.0" y="936.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">0Ω 근처가 아님</text>
 <text x="610.0" y="968.0" font-size="24" fill="#52606d" text-anchor="start">(보통 수백 Ω 이상)</text>
 <text x="40.0" y="1020.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ 0Ω 근처에서 그대로 = 단락 (+와 −가 바로 닿음) → 멈추고 배선을 찾음</text>
+</g>
 </svg>

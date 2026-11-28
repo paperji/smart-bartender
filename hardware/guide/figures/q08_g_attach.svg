@@ -43,13 +43,14 @@
 <rect x="670" y="140" width="300" height="300" fill="#fff" stroke="#334155" stroke-width="3" rx="10"/>
 <text x="820" y="178" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">전장 박스</text>
 <circle cx="670" cy="330" r="16" fill="#fff" stroke="#334155" stroke-width="3"/>
-<text x="690" y="225" font-size="24" fill="#475569">뒤 벽 Ø16</text>
-<rect x="740" y="360" width="110" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="3" rx="6"/>
-<text x="795" y="398" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">J1</text>
-<text x="752" y="352" font-size="28" fill="#d62828" font-weight="bold">+</text>
+<text x="690" y="225" font-size="24" fill="#475569">뒤 벽 Ø18</text>
+<rect x="810" y="360" width="110" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="3" rx="6"/>
+<circle cx="810" cy="390" r="9" fill="#334155"/>
+<text x="870" y="400" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">J1</text>
+<text x="842" y="355" font-size="28" fill="#d62828" font-weight="bold">+</text>
 <rect x="790" y="250" width="160" height="46" fill="#e8f1fb" stroke="#334155" stroke-width="3" rx="8"/>
 <text x="870" y="282" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">TB1 +5V</text>
-<polyline points="760,370 760,340 700,340 640,340 640,410 80,410 80,365" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830,370 830,340 700,340 640,340 640,410 80,410 80,365" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="70" y="352" width="20" height="20" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3" rx="3"/>
 <line x1="80" y1="348" x2="80" y2="319.3" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6" marker-start="url(#ar)"/>
 <rect x="111" y="362.7" width="38" height="31.2" fill="#fff3bf" stroke="#8a6d00" stroke-width="3" rx="4"/>
@@ -60,10 +61,10 @@
 <rect x="581" y="350.7" width="38" height="31.2" fill="#fff3bf" stroke="#8a6d00" stroke-width="3" rx="4"/>
 <text x="600" y="376.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">④</text>
 <text x="330" y="400" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">빼낸 끝 = 테이프로 감쌈</text>
-<rect x="870" y="372" width="70" height="30" fill="#475569" rx="8"/>
-<line x1="905" y1="412" x2="905" y2="440" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
-<text x="930" y="470" font-size="24" fill="#d62828" text-anchor="middle" font-weight="bold">플러그 뽑기</text>
-<text x="40" y="500" font-size="26" fill="#222" font-weight="bold">G1 = ② + SW-a · G2 = SW-b + F-a · G3 = F-b + ④</text>
+<rect x="722" y="375" width="62" height="30" fill="#475569" rx="8"/>
+<path d="M722,390 C700,392 690,410 688,432" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+<line x1="760" y1="420" x2="722" y2="420" stroke="#d62828" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="820" y="470" font-size="24" fill="#d62828" text-anchor="middle" font-weight="bold">플러그 뽑기</text><text x="40" y="500" font-size="26" fill="#222" font-weight="bold">G1 = ② + SW-a · G2 = SW-b + F-a · G3 = F-b + ④</text>
 <rect x="20" y="530" width="470" height="150" fill="#fff7ed" stroke="#e8590c" stroke-width="3" rx="12"/>
 <circle cx="54" cy="568" r="22" fill="#e8590c"/>
 <text x="54" y="578.1" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>

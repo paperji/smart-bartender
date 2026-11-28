@@ -8,36 +8,136 @@
 <rect x="34.0" y="124.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
 <text x="55.0" y="154.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
 <text x="88.0" y="156.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">JD-VCC 빨간 점 확인</text>
-<rect x="50.0" y="180.0" width="410.0" height="240.0" rx="8" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
-<rect x="175.0" y="265.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
-<rect x="182.5" y="272.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
-<rect x="275.0" y="265.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
-<rect x="282.5" y="272.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
-<rect x="165.0" y="252.0" width="150.0" height="56.0" rx="6" fill="#111827" stroke="#000" stroke-width="2"/>
-<text x="240.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">점퍼 캡</text>
-<text x="190.0" y="350.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">JD-VCC</text>
-<text x="290.0" y="350.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
-<circle cx="190.0" cy="390.0" r="12" fill="#d62828" stroke="#fff" stroke-width="2"/>
-<text x="214.0" y="398.0" font-size="24" fill="#fecaca" text-anchor="start" font-weight="bold">← 빨간 점</text>
-<text x="40.0" y="462.0" font-size="24" fill="#444" text-anchor="start"><tspan x="40" dy="0">VCC 와 바로 붙어 있어 헷갈립니다.</tspan><tspan x="40" dy="28">찍어 두면 A안·B안 모두 편합니다.</tspan></text>
+<rect x="40.0" y="182.0" width="285.0" height="210.0" rx="7.5" fill="#1e3a8a" stroke="#0b1f4d" stroke-width="2.5"/>
+<rect x="62.5" y="184.3" width="238.0" height="27.7" rx="3" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<line x1="122.0" y1="185.0" x2="122.0" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="181.4" y1="185.0" x2="181.4" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="240.8" y1="185.0" x2="240.8" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="72.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="67.6" y1="192.1" x2="77.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="92.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="87.4" y1="192.1" x2="97.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="112.1" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="107.2" y1="192.1" x2="117.0" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="131.9" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="127.0" y1="192.1" x2="136.8" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="151.7" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="146.8" y1="192.1" x2="156.6" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="171.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="166.6" y1="192.1" x2="176.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="191.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="186.4" y1="192.1" x2="196.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="211.1" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="206.2" y1="192.1" x2="216.0" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="230.9" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="226.0" y1="192.1" x2="235.8" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="250.7" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="245.8" y1="192.1" x2="255.6" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="270.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="265.6" y1="192.1" x2="275.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="290.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="285.4" y1="192.1" x2="295.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="56.9" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="86.5" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K1</text>
+<rect x="121.4" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="151.0" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K2</text>
+<rect x="185.9" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="215.5" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K3</text>
+<rect x="250.4" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="280.0" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K4</text>
+<circle cx="52.0" cy="194.4" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="313.0" cy="194.4" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="52.0" cy="379.6" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="313.0" cy="379.6" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<rect x="81.2" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="109.4" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="137.5" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="165.6" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="210.0" y="362.0" width="90.0" height="18.0" rx="1" fill="#111827"/>
+<rect x="215.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="229.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="243.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="257.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="271.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="285.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="311.0" y="314.0" width="14.0" height="48.0" rx="1" fill="#111827"/>
+<rect x="313.0" y="319.0" width="10.0" height="10.0" fill="#d4a017"/>
+<rect x="313.0" y="347.0" width="10.0" height="10.0" fill="#d4a017"/>
+<rect x="307.0" y="310.0" width="30.0" height="56.0" rx="4" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<circle cx="296.0" cy="324.0" r="7" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<text x="284.0" y="332.0" font-size="24" fill="#fecaca" text-anchor="end" font-weight="bold">빨간 점 →</text>
+<text x="346.0" y="333.0" font-size="26" fill="#d62828" text-anchor="start" font-weight="bold">JD-VCC</text>
+<text x="346.0" y="361.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">VCC</text>
+<text x="255.0" y="424.0" font-size="24" fill="#444" text-anchor="middle">↑ 입력 헤더 6핀 (GND~VCC)</text>
+<text x="40.0" y="462.0" font-size="24" fill="#444" text-anchor="start">위(릴레이 쪽) 핀 = JD-VCC, 아래 = VCC.</text>
+<text x="40.0" y="492.0" font-size="24" fill="#444" text-anchor="start">붙어 있어 헷갈리니 빨간 점으로 표시.</text>
 <rect x="510.0" y="110.0" width="470.0" height="410.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="524.0" y="124.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
 <text x="545.0" y="154.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
 <text x="578.0" y="156.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">캡 뽑아 옆에 붙이기</text>
-<rect x="540.0" y="180.0" width="410.0" height="240.0" rx="8" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
-<rect x="625.0" y="305.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
-<rect x="632.5" y="312.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
-<rect x="725.0" y="305.0" width="30.0" height="30.0" rx="2" fill="#1f2937"/>
-<rect x="732.5" y="312.5" width="15.0" height="15.0" rx="1" fill="#d4a017"/>
-<text x="640.0" y="380.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">JD-VCC</text>
-<text x="740.0" y="380.0" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
-<circle cx="640.0" cy="404.0" r="9" fill="#d62828" stroke="#fff" stroke-width="2"/>
-<rect x="615.0" y="200.0" width="150.0" height="50.0" rx="6" fill="#111827" stroke="#000" stroke-width="2"/>
-<line x1="690.0" y1="292.0" x2="690.0" y2="262.0" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)"/>
-<text x="785.0" y="236.0" font-size="26" fill="#e8590c" text-anchor="start" font-weight="bold">뽑기</text>
-<rect x="820.0" y="300.0" width="120.0" height="88.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
-<rect x="846.0" y="330.0" width="68.0" height="28.0" rx="4" fill="#111827"/>
-<text x="880.0" y="324.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">A안</text>
+<rect x="530.0" y="182.0" width="285.0" height="210.0" rx="7.5" fill="#1e3a8a" stroke="#0b1f4d" stroke-width="2.5"/>
+<rect x="552.5" y="184.3" width="238.0" height="27.7" rx="3" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<line x1="612.0" y1="185.0" x2="612.0" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="671.4" y1="185.0" x2="671.4" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="730.8" y1="185.0" x2="730.8" y2="211.3" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="562.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="557.6" y1="192.1" x2="567.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="582.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="577.4" y1="192.1" x2="587.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="602.1" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="597.2" y1="192.1" x2="607.0" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="621.9" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="617.0" y1="192.1" x2="626.8" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="641.7" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="636.8" y1="192.1" x2="646.6" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="661.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="656.6" y1="192.1" x2="666.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="681.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="676.4" y1="192.1" x2="686.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="701.1" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="696.2" y1="192.1" x2="706.0" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="720.9" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="716.0" y1="192.1" x2="725.8" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="740.7" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="735.8" y1="192.1" x2="745.6" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="760.5" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="755.6" y1="192.1" x2="765.4" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="780.3" cy="197.0" r="7.5" fill="#e5e7eb" stroke="#475569" stroke-width="1.8"/>
+<line x1="775.4" y1="192.1" x2="785.2" y2="201.9" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="546.9" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="576.5" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K1</text>
+<rect x="611.4" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="641.0" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K2</text>
+<rect x="675.9" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="705.5" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K3</text>
+<rect x="740.4" y="219.5" width="59.2" height="90.0" rx="3" fill="#60a5fa" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="770.0" y="273.5" font-size="26" fill="#0b1f4d" text-anchor="middle" font-weight="bold">K4</text>
+<circle cx="542.0" cy="194.4" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="803.0" cy="194.4" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="542.0" cy="379.6" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<circle cx="803.0" cy="379.6" r="7.1" fill="#d1d5db" stroke="#334155" stroke-width="1.5"/>
+<rect x="571.2" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="599.4" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="627.5" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="655.6" y="368.0" width="11.2" height="7.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<rect x="700.0" y="362.0" width="90.0" height="18.0" rx="1" fill="#111827"/>
+<rect x="705.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="719.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="733.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="747.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="761.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="775.0" y="367.0" width="8.0" height="8.0" fill="#d4a017"/>
+<rect x="801.0" y="314.0" width="14.0" height="48.0" rx="1" fill="#111827"/>
+<rect x="803.0" y="319.0" width="10.0" height="10.0" fill="#d4a017"/>
+<rect x="803.0" y="347.0" width="10.0" height="10.0" fill="#d4a017"/>
+<rect x="797.0" y="310.0" width="30.0" height="56.0" rx="4" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="786.0" cy="324.0" r="7" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<text x="836.0" y="333.0" font-size="26" fill="#d62828" text-anchor="start" font-weight="bold">JD-VCC</text>
+<text x="836.0" y="361.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">VCC</text>
+<path d="M 812 304 Q 814 246 834 242" fill="none" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)"/>
+<rect x="842.0" y="190.0" width="126.0" height="100.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="905.0" y="228.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">A안</text>
+<rect x="877.0" y="244.0" width="56.0" height="30.0" rx="4" fill="#facc15" stroke="#a16207" stroke-width="2"/>
 <text x="530.0" y="462.0" font-size="24" fill="#444" text-anchor="start"><tspan x="530" dy="0">테이프로 모듈 옆에 보관하고</tspan><tspan x="530" dy="28">"A안" 이라고 적습니다 (B안 때 다시 씀).</tspan></text>
 <rect x="20.0" y="540.0" width="960.0" height="460.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="34.0" y="554.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>

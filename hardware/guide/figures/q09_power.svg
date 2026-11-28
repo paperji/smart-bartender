@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1390" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 전원선 다시 잇기</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1390" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1794" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 전원선 다시 잇기</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1794" fill="#fff"/>
 <text x="30.0" y="50.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">전원선 다시 잇기 — ②·④ 꽂기, 어댑터 선 ①, 전압 확인</text>
 <rect x="20.0" y="75.0" width="960.0" height="495.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
 <circle cx="54.0" cy="109.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
@@ -39,7 +39,7 @@
 <rect x="700.0" y="185.0" width="22.0" height="130.0" fill="#adb5bd" stroke="#222" stroke-width="3"/>
 <rect x="700.0" y="355.0" width="22.0" height="165.0" fill="#adb5bd" stroke="#222" stroke-width="3"/>
 <text x="711.0" y="548.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">박스 뒤 벽</text>
-<text x="740.0" y="345.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø16</text>
+<text x="740.0" y="345.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø18</text>
 <path d="M900,250 C800,250 760,322 700,322 C640,322 620,230 570,225" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M900,430 C800,430 760,345 700,345 C650,345 630,384 590,384" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="570.0" y1="225.0" x2="556.0" y2="225.0" stroke="#b87333" stroke-width="5" stroke-linecap="butt"/>
@@ -55,21 +55,26 @@
 <text x="440.0" y="168.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">② → G1 빈 구멍</text>
 <text x="560.0" y="512.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">④ → G3 빈 구멍</text>
 <text x="40.0" y="556.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">레버 올림 → 끝까지 넣기 → 레버 내림 → 당겨 보기</text>
-<rect x="20.0" y="590.0" width="960.0" height="360.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="20.0" y="590.0" width="960.0" height="722.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
 <circle cx="54.0" cy="624.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
 <text x="54.0" y="633.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
 <text x="86.0" y="634.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">어댑터 선 ① 넣기 (어댑터는 콘센트에 꽂지 않음)</text>
-<text x="40.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓐ</text>
-<text x="82.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+<g transform="translate(45,0)">
+<text x="20.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓐ</text>
+<text x="60.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+<text x="148.0" y="675.0" font-size="24" font-weight="bold" fill="#8a6d00" text-anchor="middle">뒤판 G</text>
 <text x="236.0" y="675.0" font-size="24" fill="#52606d" text-anchor="end">밖</text>
 <rect x="140.0" y="690.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
 <rect x="140.0" y="762.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
 <line x1="246.0" y1="745.0" x2="138.0" y2="745.0" stroke="#222" stroke-width="7" stroke-linecap="round"/>
 <rect x="102.0" y="736.0" width="40.0" height="18.0" rx="4" fill="#495057" stroke="#222" stroke-width="2"/>
 <line x1="96.0" y1="745.0" x2="78.0" y2="745.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ahe8590c)"/>
-<text x="148.0" y="836.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="148.0" dy="0.0">플러그를 Ø12</tspan><tspan x="148.0" dy="30.0">구멍에 밖→안</tspan></text>
-<text x="277.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓑ</text>
-<text x="319.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+<text x="148.0" y="836.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="148.0" dy="0.0">플러그를 뒤판 G</tspan><tspan x="148.0" dy="30.0">Ø12 구멍에</tspan><tspan x="148.0" dy="30.0">밖 → 안</tspan></text>
+</g>
+<g transform="translate(115,0)">
+<text x="257.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓑ</text>
+<text x="297.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+<text x="385.0" y="675.0" font-size="24" font-weight="bold" fill="#8a6d00" text-anchor="middle">뒤판 G</text>
 <text x="473.0" y="675.0" font-size="24" fill="#52606d" text-anchor="end">밖</text>
 <rect x="377.0" y="690.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
 <rect x="377.0" y="762.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
@@ -78,8 +83,11 @@
 <rect x="441.0" y="712.0" width="8.0" height="8.0" fill="#fff" stroke="#fff" stroke-width="0"/>
 <line x1="445.0" y1="722.0" x2="445.0" y2="736.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ahe8590c)"/>
 <text x="385.0" y="836.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="385.0" dy="0.0">그로밋 05 를</tspan><tspan x="385.0" dy="30.0">옆 트임으로</tspan><tspan x="385.0" dy="30.0">케이블에 끼움</tspan></text>
-<text x="514.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓒ</text>
-<text x="556.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+</g>
+<g transform="translate(185,0)">
+<text x="494.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓒ</text>
+<text x="534.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
+<text x="622.0" y="675.0" font-size="24" font-weight="bold" fill="#8a6d00" text-anchor="middle">뒤판 G</text>
 <text x="710.0" y="675.0" font-size="24" fill="#52606d" text-anchor="end">밖</text>
 <rect x="614.0" y="690.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
 <rect x="614.0" y="762.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
@@ -92,21 +100,39 @@
 <circle cx="610.0" cy="715.0" r="7.0" fill="#e8590c" stroke="#8a3b00" stroke-width="1.5"/>
 <circle cx="610.0" cy="775.0" r="7.0" fill="#e8590c" stroke="#8a3b00" stroke-width="1.5"/>
 <text x="622.0" y="836.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="622.0" dy="0.0">구멍에 눌러</tspan><tspan x="622.0" dy="30.0">끼우고 둘레</tspan><tspan x="622.0" dy="30.0">글루건</tspan></text>
-<text x="751.0" y="675.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓓ</text>
-<text x="793.0" y="675.0" font-size="24" fill="#52606d" text-anchor="start">안</text>
-<text x="947.0" y="675.0" font-size="24" fill="#52606d" text-anchor="end">밖</text>
-<rect x="851.0" y="690.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
-<rect x="851.0" y="762.0" width="16.0" height="38.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
-<line x1="957.0" y1="745.0" x2="755.0" y2="745.0" stroke="#222" stroke-width="7" stroke-linecap="round"/>
-<rect x="844.0" y="724.0" width="7.0" height="42.0" fill="#fff" stroke="#222" stroke-width="2"/>
-<rect x="867.0" y="724.0" width="7.0" height="42.0" fill="#fff" stroke="#222" stroke-width="2"/>
-<rect x="851.0" y="728.0" width="16.0" height="34.0" fill="#fff" stroke="#222" stroke-width="2"/>
-<rect x="827.0" y="734.0" width="10.0" height="22.0" fill="#222" stroke="#222" stroke-width="1"/>
-<rect x="747.0" y="732.0" width="30.0" height="26.0" rx="3" fill="#15803d" stroke="#0c4a25" stroke-width="2"/>
-<text x="762.0" y="724.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">J1</text>
-<text x="859.0" y="836.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="859.0" dy="0.0">안쪽에서</tspan><tspan x="859.0" dy="30.0">케이블타이,</tspan><tspan x="859.0" dy="30.0">플러그 → J1</tspan></text>
-<text x="500.0" y="938.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">밖에서 살짝 당겨도 J1 에서 플러그가 빠지지 않으면 ✔</text>
-<rect x="20.0" y="970.0" width="960.0" height="410.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+</g>
+<rect x="36.0" y="918.0" width="928.0" height="340.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="52.0" y="962.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="start">ⓓ</text>
+<text x="92.0" y="962.0" font-size="26" font-weight="bold" fill="#222" text-anchor="start">플러그 길: <tspan fill="#e8590c">G Ø12 → 박스 뒤 벽 Ø18 → J1</tspan><tspan font-size="24" font-weight="normal" fill="#52606d"> (구멍 2개를 차례로)</tspan></text>
+<text x="190.0" y="1004.0" font-size="24" font-weight="bold" fill="#1d4ed8" text-anchor="middle">박스 안</text>
+<text x="535.0" y="1004.0" font-size="24" font-weight="bold" fill="#8a6d00" text-anchor="middle">G 안쪽 (박스 밖)</text>
+<text x="852.0" y="1004.0" font-size="24" font-weight="bold" fill="#52606d" text-anchor="middle">밖 (기계 뒤)</text>
+<rect x="330.0" y="1020.0" width="18.0" height="33.0" fill="#adb5bd" stroke="#222" stroke-width="2"/>
+<rect x="330.0" y="1107.0" width="18.0" height="33.0" fill="#adb5bd" stroke="#222" stroke-width="2"/>
+<rect x="722.0" y="1020.0" width="16.0" height="43.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
+<rect x="722.0" y="1097.0" width="16.0" height="43.0" fill="#dee2e6" stroke="#222" stroke-width="2"/>
+<line x1="958.0" y1="1080.0" x2="236.0" y2="1080.0" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<rect x="715.0" y="1059.0" width="7.0" height="42.0" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="738.0" y="1059.0" width="7.0" height="42.0" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="722.0" y="1063.0" width="16.0" height="34.0" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="700.0" y="1068.0" width="10.0" height="24.0" fill="#222" stroke="#222" stroke-width="1"/>
+<rect x="96.0" y="1045.0" width="104.0" height="70.0" rx="6" fill="#15803d" stroke="#0c4a25" stroke-width="3"/>
+<rect x="192.0" y="1068.0" width="8.0" height="24.0" fill="#222" stroke="none" stroke-width="0"/>
+<text x="146.0" y="1090.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">J1</text>
+<rect x="200.0" y="1071.0" width="40.0" height="18.0" rx="4" fill="#495057" stroke="#222" stroke-width="2"/>
+<line x1="950.0" y1="1046.0" x2="768.0" y2="1046.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#ahe8590c)"/>
+<line x1="700.0" y1="1046.0" x2="372.0" y2="1046.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#ahe8590c)"/>
+<line x1="318.0" y1="1046.0" x2="226.0" y2="1046.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#ahe8590c)"/>
+<text x="692.0" y="1124.0" font-size="24" fill="#222" text-anchor="end">케이블타이</text>
+<line x1="696.0" y1="1110.0" x2="703.0" y2="1096.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<text x="148.0" y="1146.0" font-size="24" fill="#52606d" text-anchor="middle">잭이 뒤 벽을 봄</text>
+<text x="339.0" y="1172.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">박스 뒤 벽 <tspan fill="#c2410c">Ø18</tspan></text>
+<text x="730.0" y="1172.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">뒤판 G <tspan fill="#c2410c">Ø12</tspan></text>
+<text x="52.0" y="1210.0" font-size="24" fill="#222" text-anchor="start">케이블타이: G 안쪽, 그로밋 바로 옆에서 한 번 꽉 — 당기는 힘을 받음</text>
+<text x="52.0" y="1242.0" font-size="24" fill="#52606d" text-anchor="start">Ø18 에는 ② · ④ 가 먼저 지나가 있음 → 한쪽으로 모으면 플러그가 잘 들어감</text>
+<text x="500.0" y="1292.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">밖에서 살짝 당겨도 J1 에서 플러그가 빠지지 않으면 ✔</text>
+<g transform="translate(0,362)">
+<rect x="20.0" y="970.0" width="960.0" height="450.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
 <circle cx="54.0" cy="1004.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
 <text x="54.0" y="1013.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
 <text x="86.0" y="1014.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">전압 다시 재기 — K1 COM 나사 ↔ J1 − 나사</text>
@@ -126,16 +152,16 @@
 <circle cx="348.0" cy="1078.0" r="10.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
 <rect x="382.0" y="1063.0" width="52.0" height="30.0" rx="3" fill="#2f9e44" stroke="#0c4a25" stroke-width="2"/>
 <circle cx="408.0" cy="1078.0" r="10.0" fill="#ced4da" stroke="#222" stroke-width="2"/>
-<circle cx="408.0" cy="1078.0" r="12.0" fill="none" stroke="#e8590c" stroke-width="4"/>
-<text x="348.0" y="1052.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">+</text>
-<text x="408.0" y="1054.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">−</text>
+<circle cx="348.0" cy="1078.0" r="12.0" fill="none" stroke="#e8590c" stroke-width="4"/>
+<text x="348.0" y="1054.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">−</text>
+<text x="408.0" y="1052.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">+</text>
 <rect x="150.0" y="1215.0" width="190.0" height="155.0" rx="14" fill="#ffd43b" stroke="#222" stroke-width="3"/>
 <rect x="170.0" y="1233.0" width="150.0" height="56.0" rx="4" fill="#e9fac8" stroke="#222" stroke-width="2"/>
 <text x="245.0" y="1274.0" font-size="34" font-weight="bold" fill="#222" text-anchor="middle">5.02</text>
 <circle cx="245.0" cy="1330.0" r="26.0" fill="#495057" stroke="#222" stroke-width="2"/>
 <line x1="245.0" y1="1330.0" x2="262.0" y2="1313.0" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
 <path d="M150,1250 C40,1250 26,1070 70,1062 C100,1058 128,1060 136,1070" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M340,1250 C468,1250 470,1070 440,1062 C428,1059 422,1062 416,1070" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M325,1215 C325,1185 288,1185 288,1140 C288,1090 305,1070 337,1075" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="60.0" y="1320.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="60.0" dy="0.0">빨강</tspan><tspan x="60.0" dy="30.0">리드</tspan></text>
 <text x="366.0" y="1320.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start"><tspan x="366.0" dy="0.0">검정</tspan><tspan x="366.0" dy="30.0">리드</tspan></text>
 <rect x="480.0" y="1030.0" width="485.0" height="48.0" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="2"/>
@@ -157,4 +183,6 @@
 <text x="490.0" y="1290.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">끝나면 SW1 OFF → 어댑터를</text>
 <text x="490.0" y="1324.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">콘센트에서 뽑기</text>
 <text x="490.0" y="1362.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ 0Ω 근처 그대로 = 단락 → 멈춤</text>
+<text x="40.0" y="1404.0" font-size="24" fill="#52606d" text-anchor="start">J1 의 + · − 자리는 예시 — J1 인쇄 표시(4단계에서 적어 둔 실제 극성)를 따름</text>
+</g>
 </svg>

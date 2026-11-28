@@ -11,20 +11,19 @@
 <rect x="300.5" y="283.0" width="380.0" height="285.0" rx="6" fill="#f8f9fa" stroke="#222" stroke-width="4"/>
 <text x="490.5" y="406.5" font-size="32" font-weight="bold" fill="#222" text-anchor="middle">전장 박스</text>
 <text x="490.5" y="444.5" font-size="24" fill="#222" text-anchor="middle">ESP32 · 릴레이 · TB1~3</text>
-<circle cx="300.5" cy="359.0" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<text x="314.5" y="393.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø12</text>
-<circle cx="680.5" cy="359.0" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<text x="618.5" y="393.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø12</text>
-<circle cx="614.0" cy="283.0" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<text x="548.0" y="317.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø16</text>
-<circle cx="623.5" cy="568.0" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<text x="635.5" y="552.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø10</text>
-<circle cx="215.0" cy="226.0" r="27.0" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="300.5" cy="349.5" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<text x="314.5" y="383.5" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø12</text>
+<circle cx="680.5" cy="349.5" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<text x="618.5" y="383.5" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø12</text>
+<circle cx="585.5" cy="283.0" r="9.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<text x="520.0" y="317.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø18</text>
+<circle cx="585.5" cy="568.0" r="8.0" fill="#495057" stroke="#222" stroke-width="2"/>
+<text x="597.5" y="552.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">Ø10</text><circle cx="215.0" cy="226.0" r="27.0" fill="#fff" stroke="#222" stroke-width="3"/>
 <circle cx="215.0" cy="226.0" r="12.0" fill="#495057" stroke="#222" stroke-width="2"/>
 <circle cx="785.0" cy="226.0" r="27.0" fill="#fff" stroke="#222" stroke-width="3"/>
 <circle cx="785.0" cy="226.0" r="12.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<path d="M215.0,226.0 C215.0,302.0 253.0,359.0 300.5,359.0" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M785.0,226.0 C785.0,302.0 747.0,359.0 680.5,359.0" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215.0,226.0 C215.0,296.0 253.0,349.5 300.5,349.5" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M785.0,226.0 C785.0,296.0 747.0,349.5 680.5,349.5" fill="none" stroke="#d62828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="116.2" y="374.2" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="116.2" dy="0.0">펌프 1·2 선</tspan><tspan x="116.2" dy="30.0">(그로밋 →</tspan><tspan x="116.2" dy="30.0">박스 왼쪽 벽)</tspan></text>
 <text x="883.8" y="374.2" font-size="24" font-weight="bold" fill="#d62828" text-anchor="end"><tspan x="883.8" dy="0.0">펌프 3·4 선</tspan><tspan x="883.8" dy="30.0">(그로밋 →</tspan><tspan x="883.8" dy="30.0">오른쪽 벽)</tspan></text>
 <rect x="702.5" y="144.0" width="32.0" height="20.0" fill="#222" stroke="#222" stroke-width="2"/>
@@ -34,16 +33,16 @@
 <rect x="568.0" y="162.0" width="18.0" height="9.0" rx="2" fill="#f08c00" stroke="#a85d00" stroke-width="1.5"/>
 <rect x="592.0" y="162.0" width="18.0" height="9.0" rx="2" fill="#f08c00" stroke="#a85d00" stroke-width="1.5"/>
 <rect x="616.0" y="162.0" width="18.0" height="9.0" rx="2" fill="#f08c00" stroke="#a85d00" stroke-width="1.5"/>
-<path d="M813.5,159.5 C807.8,178.5 766.0,178.5 671.0,178.5 C636.8,178.5 621.6,210.8 621.6,279.2" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M591.2,195.6 C591.2,235.5 606.4,241.2 606.4,279.2" fill="none" stroke="#d62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M813.5,159.5 C807.8,178.5 766.0,178.5 671.0,178.5 C620.8,178.5 592.5,210.8 592.5,279.2" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M591.2,195.6 C591.2,235.5 579.0,241.2 579.0,279.2" fill="none" stroke="#d62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="253.0" y="203.2" font-size="24" font-weight="bold" fill="#222" text-anchor="start">SW1 · 퓨즈 · G1~G3</text>
 <text x="253.0" y="233.2" font-size="24" fill="#222" text-anchor="start">어댑터 선 ① · ②④</text>
 <circle cx="756.5" cy="639.2" r="15.0" fill="#495057" stroke="#222" stroke-width="2"/>
 <circle cx="680.5" cy="639.2" r="6.0" fill="#d62828" stroke="#7a0d0d" stroke-width="2"/>
-<path d="M756.5,632.5999999999999 C756.5,596.5 642.5,602.2 627.3,568.0" fill="none" stroke="#8a6d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M756.5,632.5999999999999 C756.5,596.5 642.5,602.2 627.3,568.0" fill="none" stroke="#e0a800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M680.5,632.5999999999999 C680.5,596.5 642.5,602.2 627.3,568.0" fill="none" stroke="#8a6d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M680.5,632.5999999999999 C680.5,596.5 642.5,602.2 627.3,568.0" fill="none" stroke="#e0a800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M756.5,632.6 C756.5,596.5 604.5,602.2 589.3,568.0" fill="none" stroke="#8a6d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M756.5,632.6 C756.5,596.5 604.5,602.2 589.3,568.0" fill="none" stroke="#e0a800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680.5,632.6 C680.5,596.5 604.5,602.2 589.3,568.0" fill="none" stroke="#8a6d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680.5,632.6 C680.5,596.5 604.5,602.2 589.3,568.0" fill="none" stroke="#e0a800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="113.5" y1="539.5" x2="297.5" y2="539.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ahe8590c)" marker-start="url(#ahe8590c)"/>
 <text x="205.5" y="529.5" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="middle">100</text>
 <line x1="386.0" y1="631.5" x2="386.0" y2="571.0" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ahe8590c)" marker-start="url(#ahe8590c)"/>

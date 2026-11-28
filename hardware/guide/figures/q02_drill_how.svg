@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1120" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
-<rect x="0" y="0" width="1000" height="1120" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 996" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="996" fill="#fff"/>
 <text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">드릴로 구멍 뚫기 — 안전 3가지 · 순서 4칸</text>
 <text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">판·뚜껑은 무른 재료입니다. 천천히, 작은 구멍부터 넓혀 갑니다</text>
 <rect x="20" y="110" width="300" height="250" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
@@ -85,9 +85,5 @@
 <text x="46" y="822" font-size="24" fill="#222">• Ø3.5는 일반 드릴 날로 — 스텝드릴은 4mm부터라 못 뚫음</text>
 <text x="46" y="862" font-size="24" fill="#222">• 스텝드릴에 원하는 단이 없으면 한 단 작게 뚫고 줄로 넓힘</text>
 <text x="46" y="902" font-size="24" fill="#222">• PP 뚜껑은 특히 천천히 — 빨리 돌리면 열로 녹아 지저분해짐</text>
-<rect x="20" y="948" width="960" height="156" fill="#fff" stroke="#7e22ce" stroke-width="3" rx="12"/>
-<text x="46" y="990" font-size="28" font-weight="bold" fill="#7e22ce">드릴을 못 빌리면 — 손공구</text>
-<text x="46" y="1030" font-size="24" fill="#222">송곳으로 작은 구멍 → 테이퍼 리머를 돌려 넓힘</text>
-<text x="46" y="1064" font-size="24" fill="#222">사각 구멍은 커터칼 + 줄 · 구멍이 많아 몇 시간 걸림</text>
-<text x="46" y="1094" font-size="24" fill="#52606d">(리머·줄 세트·대형 커터칼 약 15,990원 — BOM 예산)</text>
+<text x="46" y="970" font-size="24" fill="#7b8794">(참고) 드릴이 없을 때의 손공구 방법은 본문 8번</text>
 </svg>

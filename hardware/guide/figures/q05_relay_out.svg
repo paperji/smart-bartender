@@ -4,6 +4,7 @@
 <defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
 <text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">묶음 3 — 펌프 전원 ⑰~⑳ (TB1 → 릴레이 COM)</text>
 <text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">COM 에만 꽂습니다. NO 는 펌프 빨강 자리(7·9단계), NC 는 안 씀.</text>
+<text x="30.0" y="130.0" font-size="24" fill="#c2410c" text-anchor="start" font-weight="bold">박스 안에서는 나사 단자가 뒤 벽을 봅니다 — 선은 뒤 벽 쪽에서 수평으로.</text>
 <rect x="30.0" y="196.0" width="940.0" height="140.0" rx="10" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
 <text x="147.0" y="186.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">K1 · 펌프 1</text>
 <text x="75.0" y="230.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>

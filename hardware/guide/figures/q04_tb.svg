@@ -43,7 +43,7 @@
 <text x="876.25" y="738" font-size="30" font-weight="bold" fill="#e8590c" text-anchor="middle"><tspan x="876.25" dy="0">⑤</tspan></text>
 <text x="876.25" y="772" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle"><tspan x="876.25" dy="0">지금</tspan></text>
 <polyline points="402.25,768 402.25,784 812.75,784 812.75,768" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="607.5" y="816" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle"><tspan x="607.5" dy="0">2~5번: 9단계(펌프 연결)에서 꽂음</tspan></text>
+<text x="607.5" y="816" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle"><tspan x="607.5" dy="0">2~5번: 7단계(잠깐) · 9단계(펌프 연결)에서 꽂음</tspan></text>
 <polyline points="123.75,436 123.75,452" fill="none" stroke="#8a96a3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="97.75" y="452" width="52" height="82" rx="9" fill="#1e3a5f" stroke="#0b1f33" stroke-width="3" />
 <rect x="134.75" y="455" width="12" height="76" rx="0" fill="#b8c7d9" stroke="none" stroke-width="0" />

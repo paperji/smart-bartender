@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1376" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
-<rect x="0" y="0" width="1000" height="1376" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1486" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1486" fill="#fff"/>
 <text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">전압 재는 곳과 정상 값 (SW1 ON)</text>
 <text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">빨강 리드 = 재는 곳 · 검정 리드 = GND</text>
 <text x="232" y="132" font-size="26" fill="#3e4c59">다이얼:</text>
@@ -7,7 +7,7 @@
 <line x1="348" y1="114" x2="376" y2="114" stroke="#102a43" stroke-width="3" stroke-linecap="butt"/>
 <line x1="348" y1="122" x2="376" y2="122" stroke="#102a43" stroke-width="3" stroke-linecap="butt" stroke-dasharray="6 4"/>
 <text x="386" y="132" font-size="26" fill="#102a43" font-weight="bold">20V (직류 전압) · 한 번에 한 곳씩</text>
-<rect x="40" y="152" width="920" height="286" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<rect x="40" y="152" width="920" height="322" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
 <circle cx="80" cy="194" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="80" y="204.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
 <text x="120" y="204" font-size="28" fill="#102a43" font-weight="bold">TB1 ↔ TB2 (+5V ↔ GND)</text>
@@ -25,55 +25,73 @@
 <line x1="210" y1="310" x2="262" y2="250" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
 <line x1="262" y1="250" x2="284.268" y2="224.307" stroke="#d62828" stroke-width="18" stroke-linecap="round"/>
 <circle cx="210" cy="310" r="5" fill="#d62828"/>
+<rect x="506" y="258" width="38" height="16" rx="3" fill="#222"/>
 <rect x="420" y="272" width="210" height="96" rx="10" fill="#15803d"/>
-<text x="470" y="302" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">+</text>
-<text x="580" y="302" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">−</text>
+<text x="470" y="302" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">−</text>
+<text x="580" y="302" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">+</text>
 <circle cx="470" cy="338" r="18" fill="#e5e7eb" stroke="#6b7785" stroke-width="3"/>
 <line x1="459.2" y1="338" x2="480.8" y2="338" stroke="#6b7785" stroke-width="3" stroke-linecap="round"/>
 <circle cx="580" cy="338" r="18" fill="#e5e7eb" stroke="#6b7785" stroke-width="3"/>
 <line x1="569.2" y1="338" x2="590.8" y2="338" stroke="#6b7785" stroke-width="3" stroke-linecap="round"/>
 <text x="525" y="400" font-size="24" fill="#102a43" font-weight="bold" text-anchor="middle">J1</text>
-<line x1="586" y1="332" x2="640" y2="266" stroke="#222" stroke-width="7" stroke-linecap="round"/>
-<line x1="640" y1="266" x2="661.53" y2="239.685" stroke="#222" stroke-width="18" stroke-linecap="round"/>
-<circle cx="586" cy="332" r="5" fill="#222"/>
+<line x1="464" y1="332" x2="410" y2="266" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<line x1="410" y1="266" x2="388.47" y2="239.685" stroke="#222" stroke-width="18" stroke-linecap="round"/>
+<circle cx="464" cy="332" r="5" fill="#222"/>
 <text x="700" y="256" font-size="24" fill="#3e4c59">정상</text>
 <text x="700" y="304" font-size="36" fill="#15803d" font-weight="bold">4.9~5.25 V</text>
 <text x="700" y="350" font-size="24" fill="#d62828" font-weight="bold">빨강: K1 COM 나사</text>
 <text x="700" y="384" font-size="24" fill="#102a43" font-weight="bold">검정: J1 − 나사</text>
-<rect x="40" y="456" width="920" height="330" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
-<circle cx="80" cy="498" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="80" y="508.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
-<circle cx="140" cy="498" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="140" y="508.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
-<text x="182" y="508" font-size="28" fill="#102a43" font-weight="bold">확장보드 단자 (보드 인쇄 글자로 찾기)</text>
-<rect x="80" y="536" width="270" height="212" rx="10" fill="#15803d"/>
-<rect x="98" y="552" width="120" height="180" rx="4" fill="#1f2937"/>
-<text x="158" y="642" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle" transform="rotate(-90 158 642)">ESP32</text>
-<rect x="236" y="556" width="92" height="44" rx="4" fill="#f1f5f9" stroke="#6b7785" stroke-width="3"/>
-<text x="282" y="587" font-size="26" fill="#e8590c" font-weight="bold" text-anchor="middle">3V3</text>
-<rect x="236" y="618" width="92" height="44" rx="4" fill="#f1f5f9" stroke="#6b7785" stroke-width="3"/>
-<text x="282" y="649" font-size="26" fill="#d62828" font-weight="bold" text-anchor="middle">5V</text>
-<rect x="236" y="680" width="92" height="44" rx="4" fill="#f1f5f9" stroke="#6b7785" stroke-width="3"/>
-<text x="282" y="711" font-size="26" fill="#222" font-weight="bold" text-anchor="middle">GND</text>
-<line x1="328" y1="578" x2="450" y2="578" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
-<line x1="450" y1="578" x2="500" y2="578" stroke="#d62828" stroke-width="18" stroke-linecap="round"/>
-<line x1="328" y1="640" x2="450" y2="640" stroke="#d62828" stroke-width="7" stroke-linecap="round"/>
-<line x1="450" y1="640" x2="500" y2="640" stroke="#d62828" stroke-width="18" stroke-linecap="round"/>
-<line x1="328" y1="702" x2="450" y2="702" stroke="#222" stroke-width="7" stroke-linecap="round"/>
-<line x1="450" y1="702" x2="500" y2="702" stroke="#222" stroke-width="18" stroke-linecap="round"/>
-<circle cx="392" cy="578" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="392" y="586.64" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
-<circle cx="392" cy="640" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="392" y="648.64" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
-<circle cx="560" cy="572" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="560" y="581.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
-<text x="594" y="581" font-size="26" fill="#102a43" font-weight="bold">5V ↔ GND</text>
-<text x="594" y="624" font-size="34" fill="#15803d" font-weight="bold">4.8~5.25 V</text>
-<circle cx="560" cy="668" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
-<text x="560" y="677.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
-<text x="594" y="677" font-size="26" fill="#102a43" font-weight="bold">3V3 ↔ GND</text>
-<text x="594" y="720" font-size="34" fill="#15803d" font-weight="bold">3.2~3.4 V</text>
-<text x="80" y="772" font-size="24" fill="#3e4c59">검정 리드는 확장보드 GND 단자에 그대로 두고, 빨강 리드만 옮깁니다</text>
+<text x="80" y="452" font-size="24" fill="#52606d">J1 + · − 자리는 예시 — J1 인쇄 표시(4단계에서 적어 둔 극성)를 따름</text>
+<rect x="40" y="492" width="920" height="404" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
+<circle cx="80" cy="534" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="80" y="544.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="140" cy="534" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="140" y="544.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="182" y="544" font-size="28" fill="#102a43" font-weight="bold">확장보드 단자 (보드 인쇄 글자로 찾기)</text>
+<text x="282" y="590" font-size="24" fill="#52606d" text-anchor="middle">▲ 뒤 벽 쪽 — 뒤 끝 5칸만 그림</text>
+<path d="M64,792 V610 Q64,600 74,600 H490 Q500,600 500,610 V792 L489.1,806 L478.2,792 L467.3,806 L456.4,792 L445.5,806 L434.6,792 L423.7,806 L412.8,792 L401.9,806 L391,792 L380.1,806 L369.2,792 L358.3,806 L347.4,792 L336.5,806 L325.6,792 L314.7,806 L303.8,792 L292.9,806 L282,792 L271.1,806 L260.2,792 L249.3,806 L238.4,792 L227.5,806 L216.6,792 L205.7,806 L194.8,792 L183.9,806 L173,792 L162.1,806 L151.2,792 L140.3,806 L129.4,792 L118.5,806 L107.6,792 L96.7,806 L85.8,792 L74.9,806 Z" fill="#343a40" stroke="#212529" stroke-width="2"/>
+<text x="116" y="632" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'27'</text>
+<text x="204" y="632" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'15'</text>
+<text x="292" y="632" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'0'</text>
+<text x="438" y="632" font-size="24" font-weight="bold" fill="#ffd43b" text-anchor="middle">'D0'</text>
+<line x1="91" y1="644" x2="91" y2="788" stroke="#ced4da" stroke-width="30" stroke-dasharray="24 6"/>
+<line x1="179" y1="644" x2="179" y2="788" stroke="#ced4da" stroke-width="30" stroke-dasharray="24 6"/>
+<line x1="267" y1="644" x2="267" y2="788" stroke="#ced4da" stroke-width="30" stroke-dasharray="24 6"/>
+<line x1="413" y1="644" x2="413" y2="788" stroke="#ced4da" stroke-width="30" stroke-dasharray="24 6"/>
+<line x1="82.5" y1="648" x2="82.5" y2="784" stroke="#868e96" stroke-width="9" stroke-dasharray="16 14"/>
+<line x1="170.5" y1="648" x2="170.5" y2="784" stroke="#868e96" stroke-width="9" stroke-dasharray="16 14"/>
+<line x1="258.5" y1="648" x2="258.5" y2="784" stroke="#868e96" stroke-width="9" stroke-dasharray="16 14"/>
+<line x1="404.5" y1="648" x2="404.5" y2="784" stroke="#868e96" stroke-width="9" stroke-dasharray="16 14"/>
+<line x1="98" y1="656" x2="98" y2="776.1" stroke="#495057" stroke-width="9" stroke-dasharray="0 30" stroke-linecap="round"/>
+<line x1="186" y1="656" x2="186" y2="776.1" stroke="#495057" stroke-width="9" stroke-dasharray="0 30" stroke-linecap="round"/>
+<line x1="274" y1="656" x2="274" y2="776.1" stroke="#495057" stroke-width="9" stroke-dasharray="0 30" stroke-linecap="round"/>
+<line x1="420" y1="656" x2="420" y2="776.1" stroke="#495057" stroke-width="9" stroke-dasharray="0 30" stroke-linecap="round"/>
+<g font-size="24" fill="#f1f3f5">
+<text x="112" y="664">RX</text><text x="112" y="694">TX</text><text x="112" y="724">EN</text><text x="112" y="754">VP</text><text x="112" y="784">VN</text>
+<text x="200" y="664">26</text><text x="200" y="694">25</text><text x="200" y="724">23</text><text x="200" y="754">22</text><text x="200" y="784">21</text>
+<text x="288" y="664" font-weight="bold" fill="#ff8787">5V</text><text x="288" y="694" font-weight="bold" fill="#ffa94d">3V3</text><text x="288" y="724">3V3</text><text x="288" y="754">14</text><text x="288" y="784">13</text>
+<text x="434" y="664" font-weight="bold">GND</text><text x="434" y="694" font-weight="bold">GND</text><text x="434" y="724" font-weight="bold">GND</text><text x="434" y="754" font-weight="bold">GND</text><text x="434" y="784">CLK</text>
+</g>
+<rect x="247" y="641.5" width="76" height="28" rx="5" fill="none" stroke="#ff6b6b" stroke-width="3"/>
+<rect x="247" y="673.5" width="93" height="27.5" rx="5" fill="none" stroke="#ffa94d" stroke-width="3"/>
+<rect x="393" y="641.5" width="100" height="119.5" rx="6" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="364" cy="656" r="14" fill="#e8590c" stroke="#fff" stroke-width="2"/>
+<text x="364" y="664.6" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="364" cy="688" r="14" fill="#e8590c" stroke="#fff" stroke-width="2"/>
+<text x="364" y="696.6" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="560" cy="590" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="560" y="599.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="594" y="599" font-size="26" fill="#102a43" font-weight="bold">5V ↔ GND</text>
+<text x="594" y="640" font-size="34" fill="#15803d" font-weight="bold">4.8~5.25 V</text>
+<text x="594" y="672" font-size="24" fill="#52606d">5V = '0' 줄 맨 뒤</text>
+<circle cx="560" cy="718" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="560" y="727.4" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="594" y="727" font-size="26" fill="#102a43" font-weight="bold">3V3 ↔ GND</text>
+<text x="594" y="768" font-size="34" fill="#15803d" font-weight="bold">3.2~3.4 V</text>
+<text x="594" y="800" font-size="24" fill="#52606d">3V3 = '0' 줄 뒤에서 2번째</text>
+<text x="64" y="842" font-size="24" fill="#102a43" font-weight="bold">흰 테두리 = GND — 'D0' 줄 뒤 1~4번째 (아무 칸이나)</text>
+<text x="64" y="878" font-size="24" fill="#3e4c59">검정 리드는 확장보드 GND 단자에 그대로 두고, 빨강 리드만 옮깁니다</text>
+<g transform="translate(0,110)">
 <rect x="40" y="804" width="920" height="392" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
 <circle cx="80" cy="846" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="80" y="856.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
@@ -132,4 +150,5 @@
 <text x="64" y="1254" font-size="28" fill="#9b1c1c" font-weight="bold">⚠ 리드 끝으로 핀 두 개를 한꺼번에 건드리지 않기</text>
 <text x="64" y="1292" font-size="24" fill="#9b1c1c">JD-VCC(5V)와 VCC(3.3V)가 닿으면 ESP32가 상할 수 있습니다</text>
 <text x="40" y="1352" font-size="26" fill="#d62828" font-weight="bold">범위를 벗어나면 → SW1 OFF → 어댑터 뽑고 배선 확인</text>
+</g>
 </svg>

@@ -1,81 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1390" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
-<rect x="0" y="0" width="1000" height="1390" fill="#fff"/>
-<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">집에서 먼저 재기 — 플러그 머리 · 스위치 · 펌프 리드</text>
-<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">이 값으로 구멍 크기와 드릴 쓰는 날 챙길 것을 정합니다</text>
-<rect x="20" y="110" width="470" height="800" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
-<text x="38" y="156" font-size="28" font-weight="bold" fill="#1f2933">① 어댑터(P11) 플러그 머리</text>
-<line x1="60" y1="255" x2="170" y2="255" stroke="#555" stroke-width="12" stroke-linecap="round"/>
-<rect x="170" y="225" width="150" height="60" fill="#3b3f45" stroke="#222" stroke-width="3" rx="10"/>
-<rect x="320" y="238" width="50" height="34" fill="#c9ced6" stroke="#222" stroke-width="3" rx="3"/>
-<text x="245" y="212" font-size="26" text-anchor="middle" font-weight="bold" fill="#e8590c">머리</text>
-<line x1="320" y1="225" x2="426" y2="225" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="320" y1="285" x2="426" y2="285" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="420" y1="226" x2="420" y2="284" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
-<text x="412" y="263.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"></text>
-<text x="434" y="263" font-size="28" font-weight="bold" fill="#e8590c">Ø?</text>
-<text x="255" y="324" font-size="24" text-anchor="middle" fill="#52606d">자로 머리의 굵기(지름)를 잼</text>
-<text x="255" y="356" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">→ 아래 두 가지를 따로 정함</text>
-<text x="50" y="406" font-size="26" font-weight="bold" fill="#1f2933">가) 뒤판 G의 구멍</text>
-<rect x="50" y="420" width="410" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
-<text x="68" y="457" font-size="27" font-weight="bold" fill="#15803d">12mm 이하</text>
-<text x="68" y="489" font-size="24" fill="#222">Ø12 그대로 · 그로밋 05 그대로</text>
-<rect x="50" y="512" width="410" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
-<text x="68" y="549" font-size="27" font-weight="bold" fill="#e8590c">12mm보다 큼</text>
-<text x="68" y="581" font-size="24" fill="#222">구멍을 머리 지름만큼 키움</text>
-<text x="68" y="611" font-size="24" fill="#222">05가 안 맞음 → 가장자리 글루건</text>
-<text x="50" y="668" font-size="26" font-weight="bold" fill="#1f2933">나) 전장 박스 뒤 벽 구멍</text>
-<rect x="50" y="682" width="410" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
-<text x="68" y="719" font-size="27" font-weight="bold" fill="#15803d">11mm 이하</text>
-<text x="68" y="751" font-size="24" fill="#222">Ø16 그대로</text>
-<rect x="50" y="774" width="410" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
-<text x="68" y="811" font-size="27" font-weight="bold" fill="#e8590c">11mm보다 큼</text>
-<text x="68" y="843" font-size="24" fill="#222">머리 지름 + 5mm로 넓힘</text>
-<text x="68" y="873" font-size="24" fill="#222">(②·④ 두 가닥 약 5mm와 함께)</text>
-<rect x="510" y="110" width="470" height="800" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
-<text x="528" y="156" font-size="28" font-weight="bold" fill="#1f2933">② 하네스 스위치 SW1(P73)</text>
-<rect x="646" y="236" width="198" height="178" fill="#555" stroke="#222" stroke-width="3" rx="8"/>
-<rect x="660" y="250" width="170" height="150" fill="#222" stroke="#222" stroke-width="3" rx="6"/>
-<rect x="678" y="264" width="134" height="61" fill="#4a4f57" stroke="#777" stroke-width="3" rx="4"/>
-<text x="745" y="308" font-size="36" text-anchor="middle" font-weight="bold" fill="#fff">I</text>
-<text x="745" y="378" font-size="32" text-anchor="middle" font-weight="bold" fill="#bbb">O</text>
-<line x1="646" y1="414" x2="646" y2="460" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="844" y1="414" x2="844" y2="460" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="647" y1="454" x2="843" y2="454" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
-<text x="745" y="445" font-size="24" text-anchor="middle" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">가로 ?</text>
-<line x1="646" y1="236" x2="604" y2="236" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="646" y1="414" x2="604" y2="414" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="610" y1="237" x2="610" y2="413" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
-<text x="602" y="333.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">세로 ?</text>
-<text x="745" y="520" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">&#x27;I&#x27;가 위로 오게 든 채로 잼</text>
-<text x="745" y="560" font-size="24" text-anchor="middle" fill="#52606d">보통 약 19×13mm (추정)</text>
-<text x="745" y="592" font-size="24" text-anchor="middle" fill="#52606d">— 꼭 직접 잽니다</text>
-<rect x="540" y="630" width="410" height="172" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
-<text x="558" y="667" font-size="27" font-weight="bold" fill="#e8590c">사각 구멍 크기</text>
-<text x="558" y="699" font-size="24" fill="#222">잰 가로·세로보다</text>
-<text x="558" y="729" font-size="24" fill="#222">0.5mm 작게 시작해서</text>
-<text x="558" y="759" font-size="24" fill="#222">조금씩 넓혀 &quot;딸깍&quot; 맞춤</text>
-<text x="558" y="789" font-size="24" fill="#222">(나) 뒤판 G에서</text>
-<rect x="20" y="930" width="960" height="330" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
-<text x="38" y="976" font-size="28" font-weight="bold" fill="#1f2933">③ 펌프 리드 길이 — 펌프 4개 모두</text>
-<rect x="90" y="1060" width="150" height="170" fill="#f1f8ff" stroke="#222" stroke-width="3" rx="10"/>
-<rect x="110" y="1054" width="110" height="12" fill="#fff" stroke="#222" stroke-width="3"/>
-<rect x="112" y="1186" width="100" height="34" fill="#868e96" stroke="#222" stroke-width="3" rx="6"/>
-<text x="162" y="1212" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">펌프</text>
-<path d="M202,1194 C230,1120 186,1090 190,1004" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M194,1194 C220,1120 176,1090 180,1004" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="200" y1="1004" x2="286" y2="1004" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="220" y1="1054" x2="286" y2="1054" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
-<line x1="280" y1="1005" x2="280" y2="1053" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)" stroke-linecap="butt"/>
-<text x="272" y="1037.6" font-size="24" text-anchor="end" font-weight="bold" fill="#e8590c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round"></text>
-<text x="294" y="1038" font-size="26" font-weight="bold" fill="#e8590c">? cm</text>
-<rect x="370" y="1004" width="590" height="82" fill="#fff" stroke="#15803d" stroke-width="4" rx="12"/>
-<text x="388" y="1041" font-size="27" font-weight="bold" fill="#15803d">입구 위로 약 5cm 이상</text>
-<text x="388" y="1073" font-size="24" fill="#222">충분 (뚜껑 위로 3cm 이상 나옴 — 추정)</text>
-<rect x="370" y="1102" width="590" height="112" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
-<text x="388" y="1139" font-size="27" font-weight="bold" fill="#e8590c">5cm보다 짧은 펌프가 있으면</text>
-<text x="388" y="1171" font-size="24" fill="#222">그 펌프에 &#x27;짧음&#x27; 테이프 · 학교 열풍기를 빌림</text>
-<text x="388" y="1201" font-size="24" fill="#222">솔더 슬리브 P25 2개 + AWG20 빨강·검정 각 6cm</text>
-<rect x="20" y="1276" width="960" height="100" fill="#fffbe6" stroke="#8a6d00" stroke-width="3" rx="12"/>
-<text x="500" y="1314" font-size="25" text-anchor="middle" font-weight="bold" fill="#222">메모   플러그 머리 Ø ______ mm   스위치 가로 ______ × 세로 ______ mm</text>
-<text x="500" y="1356" font-size="25" text-anchor="middle" font-weight="bold" fill="#222">리드가 짧은 펌프: 없음 / ______ 개 (&#x27;짧음&#x27; 테이프)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1580" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b8a3e"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c7ed6"/></marker>
+<pattern id="grid" width="6.1" height="6.1" patternUnits="userSpaceOnUse"><rect width="6.1" height="6.1" fill="#d9dee4"/><rect x="1.1" y="1.1" width="3.9" height="3.9" fill="#9aa5b1"/></pattern>
+</defs>
+<rect x="0" y="0" width="1000" height="1580" fill="#fff"/>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#102a43">재 둔 값 — 2026-11-28 실측</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">이 값으로 이 장의 구멍 크기가 정해졌습니다</text>
+
+<!-- ① 플러그 머리 -->
+<rect x="20" y="110" width="470" height="470" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<text x="38" y="156" font-size="28" font-weight="bold" fill="#102a43">① 어댑터(P11) 플러그 머리</text>
+<line x1="40" y1="240" x2="120" y2="240" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+<rect x="120" y="210" width="140" height="60" fill="#3b3f45" stroke="#222" stroke-width="3" rx="10"/>
+<rect x="260" y="223" width="40" height="34" fill="#c9ced6" stroke="#222" stroke-width="3" rx="3"/>
+<text x="190" y="198" font-size="26" text-anchor="middle" font-weight="bold" fill="#e8590c">머리</text>
+<line x1="262" y1="210" x2="338" y2="210" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="262" y1="270" x2="338" y2="270" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="330" y1="211" x2="330" y2="269" stroke="#2b8a3e" stroke-width="3" marker-start="url(#mg)" marker-end="url(#mg)"/>
+<text x="344" y="250" font-size="26" font-weight="bold" fill="#2b8a3e">12mm 이하</text>
+<text x="255" y="310" font-size="24" text-anchor="middle" fill="#52606d">손으로 잡는 굵은 부분의 지름</text>
+<rect x="40" y="330" width="430" height="100" fill="#fff" stroke="#2b8a3e" stroke-width="4" rx="12"/>
+<text x="58" y="368" font-size="26" font-weight="bold" fill="#2b8a3e">뒤판 G → Ø12 그대로</text>
+<text x="58" y="406" font-size="24" fill="#222">그로밋 05 그대로 · 통과시켜 봄</text>
+<rect x="40" y="444" width="430" height="120" fill="#fff" stroke="#2b8a3e" stroke-width="4" rx="12"/>
+<text x="58" y="482" font-size="26" font-weight="bold" fill="#2b8a3e">박스 뒤 벽 → Ø18</text>
+<text x="58" y="518" font-size="24" fill="#222">머리 12 + 빨강선 ②·④ 약 5 = 17</text>
+<text x="58" y="550" font-size="24" fill="#222">→ 넉넉히 18 (18 단이 없으면 20)</text>
+
+<!-- ③ 펌프 리드 -->
+<rect x="510" y="110" width="470" height="470" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<text x="528" y="156" font-size="28" font-weight="bold" fill="#102a43">③ 펌프 리드</text>
+<rect x="570" y="296" width="180" height="140" fill="#f1f8ff" stroke="#222" stroke-width="3"/>
+<rect x="556" y="280" width="208" height="16" fill="#e9ecef" stroke="#222" stroke-width="3" rx="3"/>
+<rect x="584" y="390" width="84" height="38" fill="#868e96" stroke="#222" stroke-width="3" rx="6"/>
+<text x="626" y="418" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">펌프</text>
+<path d="M640,390 C650,350 690,330 694,280 L694,186" fill="none" stroke="#d62828" stroke-width="4" stroke-linecap="round"/>
+<path d="M632,390 C642,350 682,330 686,280 L686,186" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="700" y1="186" x2="790" y2="186" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="766" y1="280" x2="790" y2="280" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="782" y1="187" x2="782" y2="279" stroke="#2b8a3e" stroke-width="3" marker-start="url(#mg)" marker-end="url(#mg)"/>
+<text x="796" y="242" font-size="26" font-weight="bold" fill="#2b8a3e">5cm 이상</text>
+<path d="M926,230 L938,244 L960,214" fill="none" stroke="#2b8a3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="772" y="326" font-size="24" fill="#52606d">뚜껑</text>
+<rect x="530" y="446" width="430" height="118" fill="#fff" stroke="#2b8a3e" stroke-width="4" rx="12"/>
+<text x="548" y="482" font-size="26" font-weight="bold" fill="#2b8a3e">충분 — 리드 늘리기 없음</text>
+<text x="548" y="518" font-size="24" fill="#222">열풍기 · 솔더 슬리브 필요 없음</text>
+<text x="548" y="552" font-size="24" fill="#52606d">4개 모두 3단계에서 하나씩 확인</text>
+
+<!-- ② 스위치 -->
+<rect x="20" y="600" width="960" height="480" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<text x="38" y="646" font-size="28" font-weight="bold" fill="#102a43">② 하네스 스위치 SW1(P73) — 잰 2 × 1.5cm 는 '테' 크기</text>
+<line x1="150" y1="768" x2="150" y2="714" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="390" y1="768" x2="390" y2="714" stroke="#e8590c" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="151" y1="720" x2="389" y2="720" stroke="#e8590c" stroke-width="3" marker-start="url(#mo)" marker-end="url(#mo)"/>
+<text x="270" y="710" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c" stroke="#f8fafc" stroke-width="7" paint-order="stroke" stroke-linejoin="round">테 20 × 15 (잰 값)</text>
+<path d="M192,770 L348,770 L340,748 L200,734 Z" fill="#222" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<rect x="150" y="770" width="240" height="26" fill="#3b3f45" stroke="#222" stroke-width="3" rx="4"/>
+<rect x="110" y="796" width="87" height="26" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="343" y="796" width="87" height="26" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
+<rect x="200" y="796" width="140" height="104" fill="#555" stroke="#222" stroke-width="3"/>
+<polygon points="200,826 182,831 200,864" fill="#868e96" stroke="#222" stroke-width="2"/>
+<polygon points="340,826 358,831 340,864" fill="#868e96" stroke="#222" stroke-width="2"/>
+<rect x="224" y="900" width="10" height="30" fill="#c9ced6" stroke="#222" stroke-width="2"/>
+<rect x="265" y="900" width="10" height="30" fill="#c9ced6" stroke="#222" stroke-width="2"/>
+<rect x="306" y="900" width="10" height="30" fill="#c9ced6" stroke="#222" stroke-width="2"/>
+<line x1="200" y1="934" x2="200" y2="962" stroke="#1c7ed6" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="340" y1="934" x2="340" y2="962" stroke="#1c7ed6" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="201" y1="956" x2="339" y2="956" stroke="#1c7ed6" stroke-width="3" marker-start="url(#mb)" marker-end="url(#mb)"/>
+<text x="270" y="992" font-size="24" text-anchor="middle" font-weight="bold" fill="#1c7ed6">몸통 약 19 × 13 (추정)</text>
+<line x1="104" y1="783" x2="148" y2="783" stroke="#52606d" stroke-width="2"/>
+<text x="98" y="791" font-size="24" text-anchor="end" font-weight="bold" fill="#c2410c">테</text>
+<line x1="80" y1="818" x2="108" y2="812" stroke="#52606d" stroke-width="2"/>
+<text x="74" y="826" font-size="24" text-anchor="end" fill="#102a43">판 G</text>
+<line x1="104" y1="858" x2="186" y2="840" stroke="#52606d" stroke-width="2"/>
+<text x="98" y="866" font-size="24" text-anchor="end" fill="#102a43">걸쇠</text>
+<line x1="104" y1="896" x2="198" y2="884" stroke="#52606d" stroke-width="2"/>
+<text x="98" y="904" font-size="24" text-anchor="end" font-weight="bold" fill="#1c7ed6">몸통</text>
+<text x="280" y="1040" font-size="24" text-anchor="middle" fill="#52606d">옆에서 본 모습 (차이를 키워 그림)</text>
+<rect x="560" y="676" width="400" height="136" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="578" y="714" font-size="26" font-weight="bold" fill="#c2410c">잰 값 20 × 15 = 테</text>
+<text x="578" y="750" font-size="24" fill="#222">판 밖에 걸리는 턱입니다</text>
+<text x="578" y="786" font-size="24" fill="#222">구멍이 이보다 크면 빠짐</text>
+<rect x="560" y="828" width="400" height="136" fill="#fff" stroke="#1c7ed6" stroke-width="4" rx="12"/>
+<text x="578" y="866" font-size="26" font-weight="bold" fill="#1c7ed6">구멍은 몸통 기준</text>
+<text x="578" y="902" font-size="24" fill="#222">몸통을 다시 재서(18번)</text>
+<text x="578" y="938" font-size="24" fill="#222">0.5 작게 시작: 예 18.5 × 12.5</text>
+<rect x="560" y="980" width="400" height="84" fill="#fff" stroke="#2b8a3e" stroke-width="4" rx="12"/>
+<text x="578" y="1014" font-size="24" fill="#222">줄로 조금씩 넓히다가</text>
+<text x="578" y="1048" font-size="24" font-weight="bold" fill="#2b8a3e">테에 가까워지면 멈춤</text>
+
+<!-- ④ 박스 · 속판 · 보드 -->
+<rect x="20" y="1100" width="960" height="344" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<text x="38" y="1146" font-size="28" font-weight="bold" fill="#102a43">④ 박스 · 속판 · 보드 크기 (같은 비율로 그림)</text>
+<rect x="60" y="1176" width="253.5" height="188.5" fill="#e9ecef" stroke="#52606d" stroke-width="3" rx="4"/>
+<rect x="67.2" y="1183.2" width="239.2" height="174.2" fill="url(#grid)" stroke="#52606d" stroke-width="2"/>
+<rect x="67.2" y="1183.2" width="13" height="13" fill="#e9ecef"/>
+<rect x="293.4" y="1183.2" width="13" height="13" fill="#e9ecef"/>
+<rect x="67.2" y="1344.4" width="13" height="13" fill="#e9ecef"/>
+<rect x="293.4" y="1344.4" width="13" height="13" fill="#e9ecef"/>
+<rect x="69" y="1256" width="20" height="28" fill="#d9dee4"/>
+<rect x="284.6" y="1256" width="20" height="28" fill="#d9dee4"/>
+<circle cx="78.6" cy="1270.3" r="5" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="295" cy="1270.3" r="5" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="186.8" y="1396" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43">박스 안쪽 195 × 145</text>
+<text x="186.8" y="1428" font-size="24" text-anchor="middle" fill="#52606d">속판(격자) 184 × 134</text>
+<rect x="400" y="1230" width="98.8" height="72.8" fill="#1c7ed6" stroke="#0b4f8a" stroke-width="3" rx="4"/>
+<rect x="408" y="1234" width="83" height="10" fill="#0b4f8a"/>
+<circle cx="404.2" cy="1234.2" r="2.6" fill="#fff"/>
+<circle cx="494.6" cy="1234.2" r="2.6" fill="#fff"/>
+<circle cx="404.2" cy="1298.6" r="2.6" fill="#fff"/>
+<circle cx="494.6" cy="1298.6" r="2.6" fill="#fff"/>
+<text x="449.4" y="1340" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43">릴레이</text>
+<text x="449.4" y="1372" font-size="24" text-anchor="middle" fill="#52606d">76 × 56</text>
+<rect x="571" y="1200" width="89.7" height="111.8" fill="#1f2933" stroke="#000" stroke-width="3" rx="4"/>
+<rect x="577" y="1209" width="78" height="36" fill="#3b3f45" stroke="#868e96" stroke-width="1.5"/>
+<rect x="628" y="1213" width="22" height="28" fill="#c9ced6" stroke="#868e96" stroke-width="1"/>
+<rect x="581" y="1253" width="12" height="46" fill="#868e96"/>
+<rect x="600" y="1253" width="12" height="46" fill="#868e96"/>
+<rect x="619" y="1253" width="12" height="46" fill="#868e96"/>
+<rect x="638" y="1253" width="12" height="46" fill="#868e96"/>
+<circle cx="575.6" cy="1204.6" r="2.6" fill="#fff"/>
+<circle cx="656.1" cy="1204.6" r="2.6" fill="#fff"/>
+<circle cx="575.6" cy="1307.2" r="2.6" fill="#fff"/>
+<circle cx="656.1" cy="1307.2" r="2.6" fill="#fff"/>
+<text x="615.9" y="1340" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43">확장보드 + ESP32</text>
+<text x="615.9" y="1372" font-size="24" text-anchor="middle" fill="#52606d">86 × 69</text>
+<rect x="740" y="1190" width="220" height="176" fill="#fff" stroke="#e8590c" stroke-width="4" rx="12"/>
+<text x="850" y="1230" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">속판 깊이 D</text>
+<text x="850" y="1272" font-size="24" text-anchor="middle" fill="#222">테두리 → 속판</text>
+<text x="850" y="1314" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">____ mm</text>
+<text x="850" y="1350" font-size="24" text-anchor="middle" fill="#52606d">(24번에서 잼)</text>
+
+<!-- 메모 -->
+<rect x="20" y="1460" width="960" height="104" fill="#fffbe6" stroke="#8a6d00" stroke-width="3" rx="12"/>
+<text x="500" y="1500" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">메모 (2026-11-28 실측) — 플러그 머리 12mm 이하 · 스위치 테 20 × 15</text>
+<text x="500" y="1542" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">펌프 리드 5cm 이상 · 다시 잴 것: 스위치 몸통 ____ × ____ mm (18번)</text>
 </svg>

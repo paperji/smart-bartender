@@ -1,103 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1392" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1422" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <title>비워 둘 자리</title>
-<rect x="0" y="0" width="1000" height="1392" fill="#fff"/>
-<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1422" fill="#fff"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
 <text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">비워 둘 자리 — 나중 단계에서 꽂음</text>
 <text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">펌프 선은 7단계(물 시험)에 잠깐, 9단계에 제대로. 앞판 선은 9단계.</text>
 <text x="30.0" y="146.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">벽 구멍 이름표 (마스킹테이프)</text>
+<text x="272.0" y="180.0" font-size="24" fill="#444" text-anchor="start" font-weight="bold">뒤 벽</text>
 <rect x="260.0" y="190.0" width="480.0" height="330.0" rx="12" fill="#d1d5db" stroke="#6b7280" stroke-width="3"/>
 <rect x="272.0" y="202.0" width="456.0" height="306.0" rx="6" fill="#f8fafc" stroke="#9ca3af" stroke-width="2"/>
-<rect x="300.0" y="230.0" width="190.0" height="150.0" rx="6" fill="#c7d2fe" stroke="#a5b4fc" stroke-width="2"/>
-<text x="395.0" y="315.0" font-size="24" fill="#3730a3" text-anchor="middle">릴레이</text>
-<rect x="560.0" y="300.0" width="150.0" height="205.0" rx="6" fill="#bbf7d0" stroke="#86efac" stroke-width="2"/>
-<text x="635.0" y="410.0" font-size="24" fill="#166534" text-anchor="middle">ESP32</text>
-<rect x="300.0" y="415.0" width="190.0" height="75.0" rx="6" fill="#fde68a" stroke="#facc15" stroke-width="2"/>
-<text x="395.0" y="462.0" font-size="24" fill="#854d0e" text-anchor="middle">TB1~TB3</text>
-<circle cx="610.0" cy="196.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
-<rect x="555.2" y="143.0" width="109.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
-<text x="610.0" y="172.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">① ② ④</text>
-<circle cx="266.0" cy="290.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
-<rect x="117.4" y="270.0" width="122.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
-<text x="178.7" y="299.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">펌프 1·2</text>
-<text x="240.0" y="342.0" font-size="24" fill="#444" text-anchor="end">Ø12</text>
-<circle cx="734.0" cy="290.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
-<rect x="760.0" y="270.0" width="122.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
-<text x="821.3" y="299.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">펌프 3·4</text>
-<text x="760.0" y="342.0" font-size="24" fill="#444" text-anchor="start">Ø12</text>
-<circle cx="660.0" cy="514.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
-<rect x="588.3" y="537.0" width="143.4" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
-<text x="660.0" y="566.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">앞판 ㉙~㊱</text>
-<text x="680.0" y="160.0" font-size="24" fill="#444" text-anchor="start">Ø16</text>
-<text x="550.0" y="566.0" font-size="24" fill="#444" text-anchor="end">Ø10</text>
-<text x="30.0" y="650.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">확장보드 오른쪽 줄 (J3)</text>
-<rect x="124.0" y="670.0" width="52.0" height="584.0" rx="6" fill="#2f6f4f" stroke="#1e4d36" stroke-width="2"/>
-<rect x="140.0" y="681.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="698.0" font-size="24" fill="#222" text-anchor="end" font-weight="bold">1</text>
-<text x="190.0" y="698.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GND</text>
-<rect x="134.0" y="676.0" width="32.0" height="28.0" rx="4" fill="none" stroke="#222" stroke-width="3"/>
-<text x="300.0" y="698.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">⑦ 꽂음</text>
-<rect x="140.0" y="711.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="728.0" font-size="24" fill="#222" text-anchor="end" font-weight="bold">2</text>
-<text x="190.0" y="728.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GPIO23</text>
-<rect x="134.0" y="706.0" width="32.0" height="28.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="300.0" y="728.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">㉚ 부저 I/O</text>
-<rect x="140.0" y="741.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="758.0" font-size="24" fill="#9ca3af" text-anchor="end">3</text>
-<text x="190.0" y="758.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO22</text>
-<rect x="140.0" y="771.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="788.0" font-size="24" fill="#9ca3af" text-anchor="end">4</text>
-<text x="190.0" y="788.0" font-size="24" fill="#9ca3af" text-anchor="start">TX</text>
-<rect x="140.0" y="801.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="818.0" font-size="24" fill="#9ca3af" text-anchor="end">5</text>
-<text x="190.0" y="818.0" font-size="24" fill="#9ca3af" text-anchor="start">RX</text>
-<rect x="140.0" y="831.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="848.0" font-size="24" fill="#9ca3af" text-anchor="end">6</text>
-<text x="190.0" y="848.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO21</text>
-<rect x="140.0" y="861.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="878.0" font-size="24" fill="#222" text-anchor="end" font-weight="bold">7</text>
-<text x="190.0" y="878.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GND</text>
-<rect x="134.0" y="856.0" width="32.0" height="28.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="300.0" y="878.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">㉛ 앞판 GND</text>
-<rect x="140.0" y="891.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="908.0" font-size="24" fill="#9ca3af" text-anchor="end">8</text>
-<text x="190.0" y="908.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO19</text>
-<rect x="140.0" y="921.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="938.0" font-size="24" fill="#9ca3af" text-anchor="end">9</text>
-<text x="190.0" y="938.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO18</text>
-<rect x="140.0" y="951.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="968.0" font-size="24" fill="#9ca3af" text-anchor="end">10</text>
-<text x="190.0" y="968.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO5</text>
-<rect x="140.0" y="981.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="998.0" font-size="24" fill="#9ca3af" text-anchor="end">11</text>
-<text x="190.0" y="998.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO17</text>
-<rect x="140.0" y="1011.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1028.0" font-size="24" fill="#9ca3af" text-anchor="end">12</text>
-<text x="190.0" y="1028.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO16</text>
-<rect x="140.0" y="1041.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1058.0" font-size="24" fill="#222" text-anchor="end" font-weight="bold">13</text>
-<text x="190.0" y="1058.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GPIO4</text>
-<rect x="134.0" y="1036.0" width="32.0" height="28.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="300.0" y="1058.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">㉝ 버튼</text>
-<rect x="140.0" y="1071.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1088.0" font-size="24" fill="#9ca3af" text-anchor="end">14</text>
-<text x="190.0" y="1088.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO0</text>
-<rect x="140.0" y="1101.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1118.0" font-size="24" fill="#222" text-anchor="end" font-weight="bold">15</text>
-<text x="190.0" y="1118.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GPIO2</text>
-<rect x="134.0" y="1096.0" width="32.0" height="28.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="300.0" y="1118.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">㉟ LED</text>
-<rect x="140.0" y="1131.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1148.0" font-size="24" fill="#9ca3af" text-anchor="end">16</text>
-<text x="190.0" y="1148.0" font-size="24" fill="#9ca3af" text-anchor="start">GPIO15</text>
-<rect x="140.0" y="1161.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1178.0" font-size="24" fill="#9ca3af" text-anchor="end">17</text>
-<text x="190.0" y="1178.0" font-size="24" fill="#9ca3af" text-anchor="start">D1</text>
-<rect x="140.0" y="1191.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1208.0" font-size="24" fill="#9ca3af" text-anchor="end">18</text>
-<text x="190.0" y="1208.0" font-size="24" fill="#9ca3af" text-anchor="start">D0</text>
-<rect x="140.0" y="1221.0" width="20.0" height="18.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
-<text x="110.0" y="1238.0" font-size="24" fill="#9ca3af" text-anchor="end">19</text>
-<text x="190.0" y="1238.0" font-size="24" fill="#9ca3af" text-anchor="start">CLK</text>
+<rect x="322.0" y="252.0" width="178.0" height="118.0" rx="6" fill="#c7d2fe" stroke="#a5b4fc" stroke-width="2"/>
+<text x="411.0" y="320.0" font-size="24" fill="#3730a3" text-anchor="middle">릴레이</text>
+<rect x="577.0" y="264.0" width="70.0" height="36.0" rx="4" fill="#2f9e44" stroke="#1b5e20" stroke-width="2"/>
+<text x="612.0" y="291.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">J1</text>
+<rect x="519.0" y="311.0" width="161.0" height="181.0" rx="6" fill="#bbf7d0" stroke="#86efac" stroke-width="2"/>
+<text x="599.5" y="395.0" font-size="24" fill="#166534" text-anchor="middle">확장보드</text>
+<text x="599.5" y="427.0" font-size="24" fill="#166534" text-anchor="middle">+ ESP32</text>
+<rect x="322.0" y="382.0" width="183.0" height="110.0" rx="6" fill="#fde68a" stroke="#facc15" stroke-width="2"/>
+<text x="413.5" y="444.0" font-size="24" fill="#854d0e" text-anchor="middle">TB1~TB3</text>
+<circle cx="620.0" cy="196.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
+<rect x="565.2" y="143.0" width="109.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="620.0" y="172.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">① ② ④</text>
+<text x="690.0" y="172.0" font-size="24" fill="#444" text-anchor="start">Ø18</text>
+<circle cx="266.0" cy="267.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
+<rect x="117.4" y="247.0" width="122.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="178.7" y="276.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">펌프 1·2</text>
+<text x="240.0" y="319.0" font-size="24" fill="#444" text-anchor="end">Ø12</text>
+<circle cx="734.0" cy="267.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
+<rect x="760.0" y="247.0" width="122.6" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="821.3" y="276.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">펌프 3·4</text>
+<text x="760.0" y="319.0" font-size="24" fill="#444" text-anchor="start">Ø12</text>
+<circle cx="620.0" cy="514.0" r="12" fill="#111827" stroke="#fff" stroke-width="2"/>
+<rect x="498.0" y="537.0" width="244.0" height="39.0" rx="4" fill="#fff3bf" stroke="#8a6d00" stroke-width="2"/>
+<text x="620.0" y="566.0" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">앞판 ㉙ ㉚ ㉛ ㉝ ㉟</text>
+<text x="488.0" y="566.0" font-size="24" fill="#444" text-anchor="end">Ø10</text>
+<text x="272.0" y="566.0" font-size="24" fill="#444" text-anchor="start" font-weight="bold">앞 벽</text>
+<text x="30.0" y="650.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">확장보드 단자 4줄 (위 = 뒤 벽 쪽)</text>
+<text x="33.0" y="692.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">'27' 줄</text>
+<text x="151.0" y="692.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">'15' 줄</text>
+<text x="269.0" y="692.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">'0' 줄</text>
+<text x="387.0" y="692.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">'D0' 줄</text>
+<rect x="33.0" y="702.0" width="26.0" height="482.0" rx="4" fill="#a3acb9" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="151.0" y="702.0" width="26.0" height="482.0" rx="4" fill="#a3acb9" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="269.0" y="702.0" width="26.0" height="482.0" rx="4" fill="#a3acb9" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="387.0" y="702.0" width="26.0" height="482.0" rx="4" fill="#a3acb9" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="36.0" y="708.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="726.0" font-size="24" fill="#9ca3af" text-anchor="start">RX</text>
+<rect x="36.0" y="758.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="776.0" font-size="24" fill="#9ca3af" text-anchor="start">TX</text>
+<rect x="36.0" y="808.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="826.0" font-size="24" fill="#9ca3af" text-anchor="start">EN</text>
+<rect x="36.0" y="858.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="876.0" font-size="24" fill="#9ca3af" text-anchor="start">VP</text>
+<rect x="36.0" y="908.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="926.0" font-size="24" fill="#9ca3af" text-anchor="start">VN</text>
+<rect x="36.0" y="958.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="976.0" font-size="24" fill="#9ca3af" text-anchor="start">35</text>
+<rect x="36.0" y="1008.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="68.0" y="1026.0" font-size="24" fill="#9ca3af" text-anchor="start">34</text>
+<circle cx="46.0" cy="1068.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="46.0" y="1076.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">15</text>
+<text x="68.0" y="1076.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">33</text>
+<circle cx="46.0" cy="1118.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="46.0" y="1126.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">14</text>
+<text x="68.0" y="1126.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">32</text>
+<circle cx="46.0" cy="1168.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="46.0" y="1176.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">13</text>
+<text x="68.0" y="1176.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">27</text>
+<circle cx="164.0" cy="718.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="164.0" y="726.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">12</text>
+<text x="186.0" y="726.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">26</text>
+<rect x="154.0" y="758.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="776.0" font-size="24" fill="#9ca3af" text-anchor="start">25</text>
+<circle cx="164.0" cy="818.0" r="17" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="164.0" y="826.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">30</text>
+<text x="186.0" y="826.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">23</text>
+<rect x="154.0" y="858.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="876.0" font-size="24" fill="#9ca3af" text-anchor="start">22</text>
+<rect x="154.0" y="908.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="926.0" font-size="24" fill="#9ca3af" text-anchor="start">21</text>
+<rect x="154.0" y="958.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="976.0" font-size="24" fill="#9ca3af" text-anchor="start">19</text>
+<rect x="154.0" y="1008.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="1026.0" font-size="24" fill="#9ca3af" text-anchor="start">18</text>
+<rect x="154.0" y="1058.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="1076.0" font-size="24" fill="#9ca3af" text-anchor="start">17</text>
+<rect x="154.0" y="1108.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="1126.0" font-size="24" fill="#9ca3af" text-anchor="start">16</text>
+<rect x="154.0" y="1158.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="186.0" y="1176.0" font-size="24" fill="#9ca3af" text-anchor="start">15</text>
+<circle cx="282.0" cy="718.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="282.0" y="726.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="304.0" y="726.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">5V</text>
+<circle cx="282.0" cy="768.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="282.0" y="776.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">10</text>
+<text x="304.0" y="776.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">3V3</text>
+<rect x="272.0" y="808.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="826.0" font-size="24" fill="#9ca3af" text-anchor="start">3V3</text>
+<rect x="272.0" y="858.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="876.0" font-size="24" fill="#9ca3af" text-anchor="start">14</text>
+<rect x="272.0" y="908.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="926.0" font-size="24" fill="#9ca3af" text-anchor="start">13</text>
+<rect x="272.0" y="958.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="976.0" font-size="24" fill="#9ca3af" text-anchor="start">12</text>
+<rect x="272.0" y="1008.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="1026.0" font-size="24" fill="#9ca3af" text-anchor="start">5</text>
+<circle cx="282.0" cy="1068.0" r="17" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="282.0" y="1076.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">33</text>
+<text x="304.0" y="1076.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">4</text>
+<circle cx="282.0" cy="1118.0" r="17" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="282.0" y="1126.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">35</text>
+<text x="304.0" y="1126.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">2</text>
+<rect x="272.0" y="1158.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="304.0" y="1176.0" font-size="24" fill="#9ca3af" text-anchor="start">0</text>
+<circle cx="400.0" cy="718.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="400.0" y="726.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="422.0" y="726.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GND</text>
+<circle cx="400.0" cy="768.0" r="17" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="400.0" y="776.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">16</text>
+<text x="422.0" y="776.0" font-size="24" fill="#222" text-anchor="start" font-weight="bold">GND</text>
+<circle cx="400.0" cy="818.0" r="17" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="400.0" y="826.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">31</text>
+<text x="422.0" y="826.0" font-size="24" fill="#4b5563" text-anchor="start" font-weight="bold">GND</text>
+<circle cx="400.0" cy="868.0" r="17" fill="#fff" stroke="#9ca3af" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="400.0" y="876.5" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">C2</text>
+<text x="422.0" y="876.0" font-size="24" fill="#6b7280" text-anchor="start">GND</text>
+<rect x="390.0" y="908.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="926.0" font-size="24" fill="#9ca3af" text-anchor="start">CLK</text>
+<rect x="390.0" y="958.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="976.0" font-size="24" fill="#9ca3af" text-anchor="start">CMD</text>
+<rect x="390.0" y="1008.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="1026.0" font-size="24" fill="#9ca3af" text-anchor="start">D3</text>
+<rect x="390.0" y="1058.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="1076.0" font-size="24" fill="#9ca3af" text-anchor="start">D2</text>
+<rect x="390.0" y="1108.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="1126.0" font-size="24" fill="#9ca3af" text-anchor="start">D1</text>
+<rect x="390.0" y="1158.0" width="20.0" height="20.0" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="422.0" y="1176.0" font-size="24" fill="#9ca3af" text-anchor="start">D0</text>
+<text x="33.0" y="1218.0" font-size="24" fill="#444" text-anchor="start">↓ 앞 (ESP32 쪽) · C2 = 선택 부품</text>
 <text x="520.0" y="650.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">TB3 (3V3 나눔)</text>
 <rect x="520.0" y="676.0" width="440.0" height="60.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
 <rect x="529.9" y="681.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
@@ -120,66 +159,104 @@
 <text x="520.0" y="776.0" font-size="24" fill="#444" text-anchor="start">1 ⑪ · 2 ⑩ 꽂음 / 3 = ㉙ 부저 3V3 비움</text>
 <text x="520.0" y="808.0" font-size="24" fill="#444" text-anchor="start">4~8 = 예비</text>
 <text x="520.0" y="870.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">릴레이 NO (펌프 빨강)</text>
-<rect x="510.0" y="890.0" width="96.0" height="56.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
-<circle cx="538.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="530.2" y1="910.2" x2="545.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<circle cx="538.0" cy="918.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
-<circle cx="578.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="570.2" y1="910.2" x2="585.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<text x="558.0" y="978.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K1</text>
-<rect x="618.0" y="890.0" width="96.0" height="56.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
-<circle cx="646.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="638.2" y1="910.2" x2="653.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<circle cx="646.0" cy="918.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
-<circle cx="686.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="678.2" y1="910.2" x2="693.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<text x="666.0" y="978.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K2</text>
-<rect x="726.0" y="890.0" width="96.0" height="56.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
-<circle cx="754.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="746.2" y1="910.2" x2="761.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<circle cx="754.0" cy="918.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
-<circle cx="794.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="786.2" y1="910.2" x2="801.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<text x="774.0" y="978.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K3</text>
-<rect x="834.0" y="890.0" width="96.0" height="56.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
-<circle cx="862.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="854.2" y1="910.2" x2="869.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<circle cx="862.0" cy="918.0" r="19" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
-<circle cx="902.0" cy="918.0" r="13" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
-<line x1="894.2" y1="910.2" x2="909.8" y2="925.8" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-<text x="882.0" y="978.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K4</text>
-<text x="520.0" y="1016.0" font-size="24" fill="#444" text-anchor="start">왼쪽(점선) NO 4곳 비움 = ㉑ ㉓ ㉕ ㉗</text>
-<text x="520.0" y="1046.0" font-size="24" fill="#444" text-anchor="start">오른쪽 COM 에는 ⑰~⑳ 꽂음</text>
-<text x="520.0" y="1098.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">TB2 (GND 나눔)</text>
-<rect x="520.0" y="1120.0" width="440.0" height="60.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
-<rect x="529.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
-<text x="547.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">8</text>
-<rect x="584.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<text x="602.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">7</text>
-<rect x="639.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<text x="657.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">6</text>
-<rect x="694.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<rect x="687.0" y="1121.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="712.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">5</text>
-<rect x="749.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<rect x="742.0" y="1121.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="767.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">4</text>
-<rect x="804.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<rect x="797.0" y="1121.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="822.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">3</text>
-<rect x="859.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<rect x="852.0" y="1121.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="877.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">2</text>
-<rect x="914.9" y="1125.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
-<text x="932.5" y="1171.0" font-size="24" fill="#334155" text-anchor="middle">1</text>
-<text x="520.0" y="1218.0" font-size="24" fill="#444" text-anchor="start">2~5 비움 = ㉒ ㉔ ㉖ ㉘ (펌프 검정)</text>
-<text x="520.0" y="1250.0" font-size="24" fill="#444" text-anchor="start">1 ⑤ · 8 C1 꽂음 / 6 시험 선 · 7 예비</text>
-<rect x="30.0" y="1270.0" width="940.0" height="112.0" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
-<rect x="50.0" y="1282.0" width="30.0" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
-<text x="90.0" y="1300.0" font-size="24" fill="#222" text-anchor="start">= 이미 꽂음</text>
-<rect x="260.0" y="1278.0" width="38.0" height="26.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="308.0" y="1300.0" font-size="24" fill="#222" text-anchor="start">= 나중에 꽂을 자리 (비움)</text>
-<rect x="636.0" y="1282.0" width="30.0" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
-<text x="676.0" y="1300.0" font-size="24" fill="#222" text-anchor="start">= 빈 예비 구멍</text>
-<text x="50.0" y="1350.0" font-size="24" fill="#222" text-anchor="start">㉜ ㉞ ㊱ 은 앞판 안에서만 이어지는 선이라 박스로 들어오지 않습니다.</text>
+<rect x="508.0" y="886.0" width="115.0" height="50.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="527.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="519.8" y1="903.8" x2="534.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="527.0" cy="911.0" r="16" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="565.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="557.8" y1="903.8" x2="572.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="565.0" cy="911.0" r="16" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="603.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="595.8" y1="903.8" x2="610.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="527.0" y1="928.0" x2="522.0" y2="946.0" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="522.0" cy="964.0" r="18" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="522.0" y="972.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">21</text>
+<line x1="565.0" y1="928.0" x2="565.0" y2="946.0" stroke="#d62828" stroke-width="4"/>
+<circle cx="565.0" cy="964.0" r="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="565.0" y="972.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">17</text>
+<text x="565.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K1</text>
+<rect x="627.0" y="886.0" width="115.0" height="50.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="646.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="638.8" y1="903.8" x2="653.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="646.0" cy="911.0" r="16" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="684.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="676.8" y1="903.8" x2="691.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="684.0" cy="911.0" r="16" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="722.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="714.8" y1="903.8" x2="729.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="646.0" y1="928.0" x2="641.0" y2="946.0" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="641.0" cy="964.0" r="18" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="641.0" y="972.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">23</text>
+<line x1="684.0" y1="928.0" x2="684.0" y2="946.0" stroke="#d62828" stroke-width="4"/>
+<circle cx="684.0" cy="964.0" r="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="684.0" y="972.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">18</text>
+<text x="684.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K2</text>
+<rect x="746.0" y="886.0" width="115.0" height="50.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="765.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="757.8" y1="903.8" x2="772.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="765.0" cy="911.0" r="16" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="803.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="795.8" y1="903.8" x2="810.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="803.0" cy="911.0" r="16" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="841.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="833.8" y1="903.8" x2="848.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="765.0" y1="928.0" x2="760.0" y2="946.0" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="760.0" cy="964.0" r="18" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="760.0" y="972.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">25</text>
+<line x1="803.0" y1="928.0" x2="803.0" y2="946.0" stroke="#d62828" stroke-width="4"/>
+<circle cx="803.0" cy="964.0" r="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="803.0" y="972.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">19</text>
+<text x="803.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K3</text>
+<rect x="865.0" y="886.0" width="115.0" height="50.0" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="884.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="876.8" y1="903.8" x2="891.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="884.0" cy="911.0" r="16" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="922.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="914.8" y1="903.8" x2="929.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="922.0" cy="911.0" r="16" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="960.0" cy="911.0" r="12" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="952.8" y1="903.8" x2="967.2" y2="918.2" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="884.0" y1="928.0" x2="879.0" y2="946.0" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="879.0" cy="964.0" r="18" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="879.0" y="972.5" font-size="24" fill="#4b5563" text-anchor="middle" font-weight="bold">27</text>
+<line x1="922.0" y1="928.0" x2="922.0" y2="946.0" stroke="#d62828" stroke-width="4"/>
+<circle cx="922.0" cy="964.0" r="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="922.0" y="972.5" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<text x="922.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">K4</text>
+<text x="508.0" y="1046.0" font-size="24" fill="#444" text-anchor="start">점선 = NO(릴레이에 적어 둔 'NO' 칸) 비움</text>
+<text x="508.0" y="1076.0" font-size="24" fill="#444" text-anchor="start">COM(가운데) 에는 ⑰~⑳ · NC 안 씀</text>
+<text x="520.0" y="1128.0" font-size="26" fill="#222" text-anchor="start" font-weight="bold">TB2 (GND 나눔)</text>
+<rect x="520.0" y="1150.0" width="440.0" height="60.0" rx="6" fill="#eef4fb" stroke="#6b7c93" stroke-width="2.5"/>
+<rect x="529.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="547.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">8</text>
+<rect x="584.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="602.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">7</text>
+<rect x="639.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="657.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">6</text>
+<rect x="694.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="687.0" y="1151.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="712.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">5</text>
+<rect x="749.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="742.0" y="1151.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="767.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">4</text>
+<rect x="804.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="797.0" y="1151.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="822.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">3</text>
+<rect x="859.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<rect x="852.0" y="1151.0" width="51.0" height="25.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="877.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">2</text>
+<rect x="914.9" y="1155.0" width="35.2" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<text x="932.5" y="1201.0" font-size="24" fill="#334155" text-anchor="middle">1</text>
+<text x="520.0" y="1248.0" font-size="24" fill="#444" text-anchor="start">2~5 비움 = ㉒ ㉔ ㉖ ㉘ (펌프 검정)</text>
+<text x="520.0" y="1280.0" font-size="24" fill="#444" text-anchor="start">1 ⑤ · 8 C1 꽂음 / 6 시험 선 · 7 예비</text>
+<rect x="30.0" y="1300.0" width="940.0" height="112.0" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<rect x="50.0" y="1312.0" width="30.0" height="16.0" rx="3" fill="#c9ced6" stroke="#8a94a3" stroke-width="1.2"/>
+<circle cx="102.0" cy="1320.0" r="13" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="126.0" y="1330.0" font-size="24" fill="#222" text-anchor="start">= 이미 꽂음</text>
+<rect x="290.0" y="1308.0" width="38.0" height="26.0" rx="4" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="352.0" cy="1320.0" r="13" fill="#fff" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="376.0" y="1330.0" font-size="24" fill="#222" text-anchor="start">= 나중에 꽂을 자리 (비움)</text>
+<rect x="690.0" y="1312.0" width="30.0" height="16.0" rx="3" fill="#f59f00" stroke="#b35c00" stroke-width="1.2"/>
+<text x="730.0" y="1330.0" font-size="24" fill="#222" text-anchor="start">= 빈 예비 구멍</text>
+<text x="50.0" y="1380.0" font-size="24" fill="#222" text-anchor="start">㉜ ㉞ ㊱ 은 앞판 안에서만 이어지는 선이라 박스로 들어오지 않습니다.</text>
 </svg>

@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><defs><marker id="mc2410c16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="mc2410c18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><clipPath id="gv1"><rect x="45" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv2"><rect x="375" y="186" width="250" height="250" rx="10"/></clipPath><clipPath id="gv3"><rect x="705" y="186" width="250" height="250" rx="10"/></clipPath></defs>
+<rect x="0" y="0" width="1000" height="990" fill="#fff"/>
+<text x="500" y="50" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">속판(격자판) 구멍 — 표시가 네모 구멍에 걸릴 때</text>
+<text x="500" y="90" font-size="24" text-anchor="middle" fill="#52606d">8곳 (릴레이 4 · 확장보드 4) · 네모 구멍 약 3mm · 간격 약 4.7mm (사진 추정)</text>
+<g transform="translate(330,0)">
+<rect x="20" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<circle cx="54" cy="152" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="54" y="160.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">2</text>
+<text x="82" y="161" font-size="24" font-weight="bold" fill="#102a43">볼트부터 넣어 봄</text>
+<g clip-path="url(#gv1)">
+<rect x="45" y="186" width="250" height="250" fill="#d9dee4"/>
+<rect x="-89.23" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-89.23" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="-29.21" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="30.81" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="90.83" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="150.84" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="210.86" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.88" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+</g>
+<rect x="45" y="186" width="250" height="250" fill="none" stroke="#52606d" stroke-width="2.5" rx="10"/>
+<line x1="159" y1="300" x2="181" y2="322" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="159" y1="322" x2="181" y2="300" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="170" cy="311" r="19.16" fill="#adb5bd" stroke="#343a40" stroke-width="2.5" fill-opacity="0.9"/>
+<circle cx="170" cy="311" r="13.16" fill="none" stroke="#495057" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="170" y="277" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">M3</text>
+<circle cx="269" cy="410" r="18" fill="#2b8a3e" stroke="#fff" stroke-width="3"/>
+<text x="269" y="418.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">✓</text>
+<text x="170" y="478" font-size="24" text-anchor="middle" fill="#102a43">표시가 네모 구멍 안이면</text>
+<text x="170" y="510" font-size="24" text-anchor="middle" fill="#102a43">M3 볼트를 넣어 봄</text>
+<text x="170" y="548" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">→ 들어가면 뚫지 않음 ✓</text>
+<rect x="350" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<circle cx="384" cy="152" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="384" y="160.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">3</text>
+<text x="412" y="161" font-size="24" font-weight="bold" fill="#102a43">안 들어가면 Ø3.5</text>
+<g clip-path="url(#gv2)">
+<rect x="375" y="186" width="250" height="250" fill="#d9dee4"/>
+<rect x="270.78" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="270.78" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="330.8" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="390.82" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="450.84" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="510.85" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.87" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="51.77" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="111.79" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="171.81" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="231.83" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="291.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="351.86" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.89" y="411.88" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+</g>
+<rect x="375" y="186" width="250" height="250" fill="none" stroke="#52606d" stroke-width="2.5" rx="10"/>
+<g clip-path="url(#gv2)">
+<circle cx="500" cy="311" r="22.35" fill="#3b4652"/>
+</g>
+<line x1="489" y1="300" x2="511" y2="322" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="489" y1="322" x2="511" y2="300" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="500" cy="311" r="35.12" fill="none" stroke="#1c7ed6" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="500" y="265.88" font-size="24" text-anchor="middle" font-weight="bold" fill="#1c7ed6" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">머리 Ø5.5</text>
+<text x="500" y="376.12" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Ø3.5</text>
+<text x="500" y="478" font-size="24" text-anchor="middle" fill="#102a43">Ø3.5 날로 아주 천천히</text>
+<text x="500" y="510" font-size="24" text-anchor="middle" fill="#102a43">머리 Ø5.5 라 안 빠짐</text>
+<text x="500" y="548" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b8a3e">옆 네모와 이어져도 OK</text>
+</g>
+<g transform="translate(-660,0)">
+<rect x="680" y="112" width="300" height="470" fill="#fff" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<circle cx="714" cy="152" r="20" fill="#e8590c" stroke="#fff" stroke-width="3"/>
+<text x="714" y="160.64" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">1</text>
+<text x="742" y="161" font-size="24" font-weight="bold" fill="#102a43">리브 선 위면 옮김</text>
+<g clip-path="url(#gv3)">
+<rect x="705" y="186" width="250" height="250" fill="#d9dee4"/>
+<rect x="570.77" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="570.77" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="630.79" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="690.81" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="750.83" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="810.85" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="870.86" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="105.78" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="165.8" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="225.82" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="285.84" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="345.85" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="405.87" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="930.88" y="465.89" width="38.31" height="38.31" fill="#3b4652" rx="1.5"/>
+<rect x="700" y="327.5" width="260" height="15" fill="#aab4bf" stroke="#52606d" stroke-width="2"/>
+</g>
+<rect x="705" y="186" width="250" height="250" fill="none" stroke="#52606d" stroke-width="2.5" rx="10"/>
+<text x="717" y="218" font-size="24" font-weight="bold" fill="#102a43" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">뒷면</text>
+<text x="945" y="321" font-size="24" text-anchor="end" font-weight="bold" fill="#3e4c59" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">리브</text>
+<line x1="819" y1="334" x2="841" y2="356" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="819" y1="356" x2="841" y2="334" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="830" cy="345" r="35.12" fill="none" stroke="#d62828" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="875.12" y1="345" x2="875.12" y2="383.31" stroke="#c2410c" stroke-width="3.5" marker-end="url(#mc2410c16)" stroke-linecap="round"/>
+<line x1="819" y1="372.31" x2="841" y2="394.31" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="819" y1="394.31" x2="841" y2="372.31" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="830" cy="383.31" r="35.12" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="830" y="478" font-size="24" text-anchor="middle" fill="#102a43">볼트 머리가 리브에 걸림</text>
+<text x="830" y="510" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">→ 부품을 2~3mm 옮겨</text>
+<text x="830" y="542" font-size="24" text-anchor="middle" font-weight="bold" fill="#c2410c">4곳 다시 표시</text>
+</g>
+<path d="M328,297 L342,311 L328,325" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M658,297 L672,311 L658,325" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="602" width="960" height="372" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" rx="14"/>
+<text x="44" y="644" font-size="28" font-weight="bold" fill="#1f2933">받침 나무판 + 클램프 — 얇은 격자판이 깨지지 않게</text>
+<rect x="96" y="905" width="408" height="34" fill="#d9b77e" stroke="#8a6a3b" stroke-width="2.5"/>
+<text x="300" y="931" font-size="24" text-anchor="middle" font-weight="bold" fill="#5c4320">책상</text>
+<rect x="110" y="865" width="380" height="40" fill="#f4dcaa" stroke="#a0773f" stroke-width="2.5"/>
+<text x="300" y="893" font-size="24" text-anchor="middle" font-weight="bold" fill="#7a5520">받침 나무판</text>
+<rect x="140" y="856" width="320" height="9" fill="#d9dee4" stroke="#52606d" stroke-width="2"/>
+<rect x="148" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="167.6" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="187.2" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="206.8" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="226.4" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="246" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="265.6" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="285.2" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="304.8" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="324.4" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="344" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="363.6" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="383.2" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="402.8" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="422.4" y="857.5" width="8" height="6" fill="#3b4652"/>
+<rect x="442" y="857.5" width="8" height="6" fill="#3b4652"/>
+<text x="205" y="844" font-size="24" text-anchor="middle" font-weight="bold" fill="#52606d">속판</text>
+<rect x="78" y="840" width="16" height="115" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="78" y="840" width="70" height="16" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="78" y="939" width="70" height="16" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="124" y="814" width="8" height="26" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="108" y="804" width="40" height="11" fill="#e8590c" stroke="#9a3412" stroke-width="2" rx="4"/>
+<rect x="506" y="840" width="16" height="115" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="452" y="840" width="70" height="16" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="452" y="939" width="70" height="16" fill="#495057" stroke="#212529" stroke-width="2"/>
+<rect x="468" y="814" width="8" height="26" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="452" y="804" width="40" height="11" fill="#e8590c" stroke="#9a3412" stroke-width="2" rx="4"/>
+<text x="110" y="792" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43">클램프</text>
+<text x="490" y="792" font-size="24" text-anchor="middle" font-weight="bold" fill="#102a43">클램프</text>
+<rect x="292" y="666" width="76" height="44" fill="#1c7ed6" stroke="#174ea6" stroke-width="2.5" rx="8"/>
+<rect x="315" y="710" width="30" height="34" fill="#868e96" stroke="#495057" stroke-width="2" rx="3"/>
+<line x1="330" y1="744" x2="330" y2="854" stroke="#868e96" stroke-width="6" stroke-linecap="butt"/>
+<line x1="380" y1="694" x2="380" y2="774" stroke="#c2410c" stroke-width="4" marker-end="url(#mc2410c18)" stroke-linecap="round"/>
+<text x="392" y="720" font-size="24" font-weight="bold" fill="#c2410c">Ø3.5 일반 날</text>
+<text x="392" y="750" font-size="24" fill="#c2410c">낮은 속도 · 살살</text>
+<circle cx="598" cy="700" r="6" fill="#e8590c"/>
+<text x="614" y="708" font-size="24" fill="#102a43">속판 밑에 나무판을 깔고</text>
+<text x="614" y="740" font-size="24" fill="#102a43">클램프 2개로 책상에 고정</text>
+<circle cx="598" cy="782" r="6" fill="#e8590c"/>
+<text x="614" y="790" font-size="24" fill="#102a43">누르지 말고 살살 —</text>
+<text x="614" y="822" font-size="24" fill="#102a43">격자가 얇아 깨지기 쉬움</text>
+<circle cx="598" cy="864" r="6" fill="#e8590c"/>
+<text x="614" y="872" font-size="24" fill="#102a43">뚫은 뒤 부품을 대 보고</text>
+<text x="614" y="904" font-size="24" fill="#102a43">볼트가 맞는지 확인</text>
+</svg>

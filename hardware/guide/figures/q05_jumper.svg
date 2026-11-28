@@ -53,34 +53,36 @@
 <rect x="20.0" y="680.0" width="960.0" height="330.0" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <rect x="34.0" y="694.0" width="42.0" height="42.0" rx="8" fill="#e8590c"/>
 <text x="55.0" y="724.2" font-size="28" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
-<text x="88.0" y="726.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">확장보드 푸시인 단자 — 누르는 곳은 받은 보드에서 확인</text>
-<rect x="160.0" y="840.0" width="140.0" height="80.0" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
-<rect x="156.0" y="884.0" width="10.0" height="24.0" rx="2" fill="#334155"/>
-<line x1="180.0" y1="890.0" x2="280.0" y2="874.0" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
-<rect x="206.0" y="830.0" width="50.0" height="16.0" rx="3" fill="#e8590c" stroke="#9a3412" stroke-width="1.5"/>
-<line x1="231.0" y1="830.0" x2="231.0" y2="796.0" stroke="#6b7280" stroke-width="5" stroke-linecap="round"/>
-<rect x="219.0" y="748.0" width="24.0" height="48.0" rx="6" fill="#f59f00" stroke="#92400e" stroke-width="2"/>
-<line x1="264.0" y1="756.0" x2="264.0" y2="810.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
-<text x="190.0" y="958.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="190" dy="0">① 일자드라이버로</tspan><tspan x="190" dy="30">누름 버튼을 누름</tspan></text>
-<rect x="470.0" y="840.0" width="140.0" height="80.0" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
-<rect x="466.0" y="884.0" width="10.0" height="24.0" rx="2" fill="#334155"/>
-<line x1="490.0" y1="890.0" x2="590.0" y2="874.0" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
-<rect x="516.0" y="830.0" width="50.0" height="16.0" rx="3" fill="#e8590c" stroke="#9a3412" stroke-width="1.5"/>
-<line x1="541.0" y1="830.0" x2="541.0" y2="796.0" stroke="#6b7280" stroke-width="5" stroke-linecap="round"/>
-<rect x="529.0" y="748.0" width="24.0" height="48.0" rx="6" fill="#f59f00" stroke="#92400e" stroke-width="2"/>
-<line x1="574.0" y1="756.0" x2="574.0" y2="810.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
-<polyline points="360,896 440,896" fill="none" stroke="#1d4ed8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="440.0" y="891.0" width="60.0" height="10.0" rx="3" fill="#c87533" stroke="#8a4b1c" stroke-width="1.5"/>
-<line x1="370.0" y1="866.0" x2="440.0" y2="866.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
-<text x="500.0" y="958.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="500" dy="0">② 누른 채로 선을</tspan><tspan x="500" dy="30">끝까지 넣음</tspan></text>
+<text x="88.0" y="726.0" font-size="28" fill="#222" text-anchor="start" font-weight="bold">확장보드 푸시인 단자 — 그림 5-6 과 같은 방향 (앞에서 본 모습)</text>
+<rect x="106.0" y="900.0" width="168.0" height="12.0" rx="2" fill="#1f2937"/>
+<polygon points="130,900 130,852 152,830 228,830 250,852 250,900" fill="#cbd5e1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<line x1="239.0" y1="841.0" x2="207.0" y2="873.0" stroke="#334155" stroke-width="11"/>
+<rect x="-13" y="-6" width="26" height="12" rx="2" fill="#e8590c" stroke="#9a3412" stroke-width="1.5" transform="translate(145 845) rotate(-45)"/>
+<line x1="140.0" y1="840.0" x2="109.0" y2="809.0" stroke="#6b7280" stroke-width="5" stroke-linecap="round"/>
+<rect x="-10" y="-46" width="20" height="46" rx="6" fill="#f59f00" stroke="#92400e" stroke-width="2" transform="translate(109 809) rotate(-45)"/>
+<line x1="88.0" y1="824.0" x2="118.0" y2="854.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="252.0" y="836.0" font-size="24" fill="#444" text-anchor="start" font-weight="bold">이름 쪽</text>
+<text x="190.0" y="958.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="190" dy="0">① 일자드라이버로</tspan><tspan x="190" dy="30">왼쪽 누름 버튼을 누름</tspan></text>
+<rect x="416.0" y="900.0" width="168.0" height="12.0" rx="2" fill="#1f2937"/>
+<polygon points="440,900 440,852 462,830 538,830 560,852 560,900" fill="#cbd5e1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<line x1="549.0" y1="841.0" x2="517.0" y2="873.0" stroke="#334155" stroke-width="11"/>
+<rect x="-13" y="-6" width="26" height="12" rx="2" fill="#e8590c" stroke="#9a3412" stroke-width="1.5" transform="translate(455 845) rotate(-45)"/>
+<line x1="450.0" y1="840.0" x2="419.0" y2="809.0" stroke="#6b7280" stroke-width="5" stroke-linecap="round"/>
+<rect x="-10" y="-46" width="20" height="46" rx="6" fill="#f59f00" stroke="#92400e" stroke-width="2" transform="translate(419 809) rotate(-45)"/>
+<line x1="398.0" y1="824.0" x2="428.0" y2="854.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<line x1="622.0" y1="768.0" x2="556.0" y2="834.0" stroke="#1d4ed8" stroke-width="8" stroke-linecap="round"/>
+<line x1="556.0" y1="834.0" x2="522.0" y2="868.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="636.0" y1="790.0" x2="580.0" y2="846.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<text x="500.0" y="958.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="500" dy="0">② 누른 채로 선을</tspan><tspan x="500" dy="30">비스듬히 끝까지 넣음</tspan></text>
 <line x1="344.0" y1="760.0" x2="344.0" y2="990.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
-<rect x="780.0" y="840.0" width="140.0" height="80.0" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
-<rect x="776.0" y="884.0" width="10.0" height="24.0" rx="2" fill="#334155"/>
-<line x1="800.0" y1="890.0" x2="900.0" y2="874.0" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
-<rect x="826.0" y="822.0" width="50.0" height="16.0" rx="3" fill="#e8590c" stroke="#9a3412" stroke-width="1.5"/>
-<polyline points="670,896 750,896" fill="none" stroke="#1d4ed8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="750.0" y="891.0" width="60.0" height="10.0" rx="3" fill="#c87533" stroke="#8a4b1c" stroke-width="1.5"/>
-<line x1="750.0" y1="866.0" x2="680.0" y2="866.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+<rect x="726.0" y="900.0" width="168.0" height="12.0" rx="2" fill="#1f2937"/>
+<polygon points="750,900 750,852 772,830 848,830 870,852 870,900" fill="#cbd5e1" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<line x1="859.0" y1="841.0" x2="827.0" y2="873.0" stroke="#334155" stroke-width="11"/>
+<rect x="-13" y="-6" width="26" height="12" rx="2" fill="#e8590c" stroke="#9a3412" stroke-width="1.5" transform="translate(760 840) rotate(-45)"/>
+<text x="742.0" y="836.0" font-size="24" fill="#444" text-anchor="end" font-weight="bold">버튼</text>
+<line x1="932.0" y1="768.0" x2="866.0" y2="834.0" stroke="#1d4ed8" stroke-width="8" stroke-linecap="round"/>
+<line x1="866.0" y1="834.0" x2="832.0" y2="868.0" stroke="#c87533" stroke-width="5" stroke-linecap="round"/>
+<line x1="890.0" y1="846.0" x2="940.0" y2="796.0" stroke="#e8590c" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
 <text x="810.0" y="958.0" font-size="24" fill="#222" text-anchor="middle"><tspan x="810" dy="0">③ 떼고 살짝 당겨</tspan><tspan x="810" dy="30">안 빠지면 ✔</tspan></text>
 <line x1="654.0" y1="760.0" x2="654.0" y2="990.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
 </svg>

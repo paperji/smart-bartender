@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1190" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <rect x="0" y="0" width="1000" height="1190" fill="#fff"/>
-<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">2단계에서 만드는 것 — 구멍 약 51개</text>
+<text x="500" y="52" font-size="34" text-anchor="middle" font-weight="bold" fill="#1f2933">2단계에서 만드는 것 — 구멍 55개</text>
 <text x="500" y="92" font-size="24" text-anchor="middle" fill="#52606d">드릴을 쓰는 날 하루에 모두 뚫고, 뚫자마자 부품을 끼워 봅니다</text>
 <rect x="20" y="120" width="470" height="300" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
 <text x="38" y="166" font-size="28" font-weight="bold" fill="#1f2933">가) 용기 뚜껑 ×4</text>
@@ -12,8 +12,8 @@
 <text x="932.9" y="165.6" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">2개</text>
 <rect x="20" y="440" width="470" height="300" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
 <text x="38" y="486" font-size="28" font-weight="bold" fill="#1f2933">다) 전장 박스</text>
-<rect x="411.7" y="453" width="62.3" height="40" fill="#e8590c" rx="8"/>
-<text x="442.9" y="485.6" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">8개</text>
+<rect x="396" y="453" width="78" height="40" fill="#e8590c" rx="8"/>
+<text x="435" y="485.6" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">12개</text>
 <rect x="510" y="440" width="470" height="300" fill="#fff" stroke="#cfd8e3" stroke-width="3" rx="14"/>
 <text x="528" y="486" font-size="28" font-weight="bold" fill="#1f2933">라) 판 A · C · D</text>
 <rect x="886" y="453" width="78" height="40" fill="#e8590c" rx="8"/>
@@ -54,20 +54,28 @@
 <text x="855" y="285" font-size="26" text-anchor="middle" font-weight="bold" fill="#555">뒤(바깥)</text>
 <text x="745" y="370" font-size="24" text-anchor="middle" fill="#52606d">Ø12 (어댑터 선) · 사각 (스위치)</text>
 <text x="745" y="402" font-size="24" text-anchor="middle" fill="#52606d">퓨즈 구멍은 없음</text>
-<rect x="130" y="512" width="250" height="168" fill="#f1f3f5" stroke="#222" stroke-width="4" rx="8"/>
-<rect x="142" y="524" width="226" height="144" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
-<rect x="156" y="536" width="100" height="66" fill="#cfe0fb" stroke="#1d4ed8" stroke-width="3"/>
-<circle cx="164" cy="544" r="6" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="248" cy="544" r="6" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="164" cy="594" r="6" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="248" cy="594" r="6" fill="#fff" stroke="#e8590c" stroke-width="3"/>
-<circle cx="130" cy="567" r="10" fill="#fff" stroke="#e8590c" stroke-width="4"/>
-<circle cx="380" cy="567" r="10" fill="#fff" stroke="#e8590c" stroke-width="4"/>
-<circle cx="290" cy="512" r="12" fill="#fff" stroke="#e8590c" stroke-width="4"/>
-<circle cx="355" cy="680" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
-<text x="80" y="590" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">왼</text>
-<text x="430" y="590" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">오른</text>
-<text x="255" y="724" font-size="24" text-anchor="middle" fill="#52606d">벽 4 + 속판(릴레이) 4</text>
+<g transform="translate(0,6)">
+<rect x="135" y="506" width="240" height="180" fill="#f1f3f5" stroke="#222" stroke-width="4" rx="8"/>
+<rect x="144.6" y="515.6" width="220.8" height="160.8" fill="#fff" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="163.8" y="537.2" width="91.2" height="67.2" fill="#cfe0fb" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="168" cy="541.4" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="250.8" cy="541.4" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="168" cy="600.2" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="250.8" cy="600.2" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<rect x="264.6" y="570.8" width="82.8" height="103.2" fill="#3b3f45" stroke="#222" stroke-width="3"/>
+<circle cx="269.4" cy="575.6" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="342.6" cy="575.6" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="269.4" cy="669.2" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="342.6" cy="669.2" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+<circle cx="135" cy="548" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<circle cx="375" cy="548" r="9" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<circle cx="315" cy="506" r="13" fill="#fff" stroke="#e8590c" stroke-width="5"/>
+<circle cx="315" cy="686" r="8" fill="#fff" stroke="#e8590c" stroke-width="4"/>
+<text x="292" y="500" font-size="24" text-anchor="end" font-weight="bold" fill="#c2410c">뒤 Ø18</text>
+<text x="100" y="556" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">왼</text>
+<text x="410" y="556" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">오</text>
+</g>
+<text x="255" y="731" font-size="24" text-anchor="middle" fill="#52606d">벽 4 (뒤 Ø18) + 속판 8 (릴레이 4 · 보드 4)</text>
 <rect x="535" y="540" width="130" height="80" fill="#dfeaf7" stroke="#222" stroke-width="3"/>
 <text x="600" y="592" font-size="30" text-anchor="middle" font-weight="bold" fill="#555">A</text>
 <circle cx="545" cy="604" r="5" fill="#fff" stroke="#e8590c" stroke-width="3"/>
@@ -122,6 +130,6 @@
 <text x="850" y="960" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">Ø16 · Ø5</text>
 <text x="745" y="1042" font-size="24" text-anchor="middle" fill="#52606d">튜브 통로 · 버튼 · LED</text>
 <rect x="20" y="1078" width="960" height="96" fill="#fff4e6" stroke="#e8590c" stroke-width="3" rx="14"/>
-<text x="500" y="1116" font-size="30" text-anchor="middle" font-weight="bold" fill="#e8590c">합계 51개 = 12 + 2 + 8 + 14 + 12 + 3</text>
-<text x="500" y="1156" font-size="24" text-anchor="middle" fill="#222">선택 구멍(고른 사람만): 확장보드 나사 · 박스 바닥 2 · D 2 · H 1</text>
+<text x="500" y="1116" font-size="30" text-anchor="middle" font-weight="bold" fill="#e8590c">합계 55개 = 12 + 2 + 12 + 14 + 12 + 3</text>
+<text x="500" y="1156" font-size="24" text-anchor="middle" fill="#222">선택 구멍(고른 사람만): 박스 바닥 2 · D 2 · H 1</text>
 </svg>

@@ -140,15 +140,16 @@
 <text x="40" y="1101" font-size="24" fill="#222" font-weight="bold">GND 모음: ㉛ ㉞ ㊱ ㉜ + 1칸 비움</text>
 <text x="520" y="865" font-size="26" fill="#222" font-weight="bold">박스로 — 9단계에서 꽂음</text>
 <text x="520" y="905" font-size="26" fill="#222" font-weight="bold">㉝</text>
-<text x="560" y="905" font-size="24" fill="#222">노랑 → GPIO4 (J3-13)</text>
+<text x="560" y="905" font-size="24" fill="#222">노랑 → 4 ('0' 줄 앞 3번째)</text>
 <text x="520" y="943" font-size="26" fill="#222" font-weight="bold">㉟</text>
-<text x="560" y="943" font-size="24" fill="#222">노랑 → GPIO2 (J3-15)</text>
+<text x="560" y="943" font-size="24" fill="#222">노랑 → 2 ('0' 줄 앞 2번째)</text>
 <text x="520" y="981" font-size="26" fill="#222" font-weight="bold">㉚</text>
-<text x="560" y="981" font-size="24" fill="#222">노랑 → GPIO23 (J3-2)</text>
+<text x="560" y="981" font-size="24" fill="#222">노랑 → 23 ('15' 줄 뒤 3번째)</text>
 <text x="520" y="1019" font-size="26" fill="#222" font-weight="bold">㉙</text>
 <text x="560" y="1019" font-size="24" fill="#222">노랑 → TB3-3 (3V3)</text>
 <text x="520" y="1057" font-size="26" fill="#222" font-weight="bold">㉛</text>
-<text x="560" y="1057" font-size="24" fill="#222">검정 → GND (J3-7)</text>
+<text x="560" y="1057" font-size="24" fill="#222">검정 → GND ('D0' 줄 뒤 3번째)</text>
+<text x="520" y="1095" font-size="24" fill="#52606d">숫자 = 확장보드에 인쇄된 이름</text>
 <rect x="30" y="1130" width="940" height="100" fill="#fff5f5" stroke="#ffc9c9" stroke-width="3" rx="10"/>
 <text x="50" y="1170" font-size="24" fill="#d62828" font-weight="bold">⚠ 커넥터·R1은 F 면에 납작하게 붙이고 절연테이프로 감습니다.</text>
 <text x="50" y="1204" font-size="24" fill="#475569">F와 전장 박스 사이가 약 35mm뿐이라 튀어나오면 눌려서 선이 빠집니다.</text>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1230" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1270" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <title>묶음 2 신호선</title>
-<rect x="0" y="0" width="1000" height="1230" fill="#fff"/>
+<rect x="0" y="0" width="1000" height="1270" fill="#fff"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
 <text x="30.0" y="50.0" font-size="32" fill="#222" text-anchor="start" font-weight="bold">묶음 2 — 신호선 ⑫~⑯ (ESP32 ↔ 릴레이 입력 헤더)</text>
 <text x="30.0" y="90.0" font-size="24" fill="#444" text-anchor="start">소켓은 릴레이 핀에 그대로, 자른 끝은 8mm 벗겨 확장보드에.</text>
@@ -57,6 +57,8 @@
 <text x="840.0" y="128.0" font-size="24" fill="#444" text-anchor="middle">점퍼 헤더 (캡 뽑음)</text>
 <text x="40.0" y="128.0" font-size="24" fill="#444" text-anchor="start">릴레이 입력 헤더 6핀</text>
 <text x="40.0" y="428.0" font-size="24" fill="#444" text-anchor="start">⑪ · ⑨ 는 묶음 1 에서 이미 꽂았습니다. 핀 이름은 보드 인쇄를 보고 꽂습니다.</text>
+<text x="40.0" y="462.0" font-size="24" fill="#444" text-anchor="start">실물: 점퍼 헤더는 오른쪽 짧은 변에 세로 — 위(릴레이 쪽) 핀 = JD-VCC</text>
+<g transform="translate(0,40)">
 <rect x="50.0" y="505.0" width="200.0" height="50.0" rx="6" fill="#2f6f4f" stroke="#1e4d36" stroke-width="2"/>
 <rect x="64.0" y="512.0" width="36.0" height="36.0" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
 <rect x="72.0" y="516.0" width="20.0" height="8.0" rx="2" fill="#f59f00"/>
@@ -65,8 +67,8 @@
 <rect x="200.0" y="512.0" width="36.0" height="36.0" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
 <rect x="208.0" y="516.0" width="20.0" height="8.0" rx="2" fill="#f59f00"/>
 <rect x="126.0" y="506.0" width="48.0" height="48.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
-<rect x="96.8" y="467.0" width="106.4" height="36.0" rx="18.0" fill="#1e4d36"/>
-<text x="150.0" y="493.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">GPIO26</text>
+<rect x="118.4" y="467.0" width="63.2" height="36.0" rx="18.0" fill="#1e4d36"/>
+<text x="150.0" y="493.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">26</text>
 <rect x="750.0" y="505.0" width="200.0" height="50.0" rx="6" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
 <rect x="792.0" y="522.0" width="16.0" height="16.0" rx="2" fill="#1f2937"/>
 <rect x="796.0" y="526.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
@@ -77,7 +79,7 @@
 <rect x="896.0" y="526.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
 <rect x="818.4" y="467.0" width="63.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
 <text x="850.0" y="493.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">IN1</text>
-<text x="150.0" y="590.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">확장보드 J2-10</text>
+<text x="150.0" y="590.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">26 · '15' 줄 맨 뒤</text>
 <text x="850.0" y="590.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 1</text>
 <polyline points="262,530 738,530" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="262,530 738,530" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -95,8 +97,8 @@
 <rect x="200.0" y="652.0" width="36.0" height="36.0" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
 <rect x="208.0" y="656.0" width="20.0" height="8.0" rx="2" fill="#f59f00"/>
 <rect x="126.0" y="646.0" width="48.0" height="48.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
-<rect x="96.8" y="607.0" width="106.4" height="36.0" rx="18.0" fill="#1e4d36"/>
-<text x="150.0" y="633.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">GPIO27</text>
+<rect x="118.4" y="607.0" width="63.2" height="36.0" rx="18.0" fill="#1e4d36"/>
+<text x="150.0" y="633.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">27</text>
 <rect x="750.0" y="645.0" width="200.0" height="50.0" rx="6" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
 <rect x="792.0" y="662.0" width="16.0" height="16.0" rx="2" fill="#1f2937"/>
 <rect x="796.0" y="666.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
@@ -107,7 +109,7 @@
 <rect x="896.0" y="666.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
 <rect x="818.4" y="607.0" width="63.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
 <text x="850.0" y="633.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">IN2</text>
-<text x="150.0" y="730.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">확장보드 J2-11</text>
+<text x="150.0" y="730.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">27 · '27' 줄 맨 앞</text>
 <text x="850.0" y="730.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 2</text>
 <polyline points="262,670 738,670" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="262,670 738,670" fill="none" stroke="#15803d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -125,8 +127,8 @@
 <rect x="200.0" y="792.0" width="36.0" height="36.0" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
 <rect x="208.0" y="796.0" width="20.0" height="8.0" rx="2" fill="#f59f00"/>
 <rect x="126.0" y="786.0" width="48.0" height="48.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
-<rect x="96.8" y="747.0" width="106.4" height="36.0" rx="18.0" fill="#1e4d36"/>
-<text x="150.0" y="773.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">GPIO32</text>
+<rect x="118.4" y="747.0" width="63.2" height="36.0" rx="18.0" fill="#1e4d36"/>
+<text x="150.0" y="773.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">32</text>
 <rect x="750.0" y="785.0" width="200.0" height="50.0" rx="6" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
 <rect x="792.0" y="802.0" width="16.0" height="16.0" rx="2" fill="#1f2937"/>
 <rect x="796.0" y="806.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
@@ -137,7 +139,7 @@
 <rect x="896.0" y="806.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
 <rect x="818.4" y="747.0" width="63.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
 <text x="850.0" y="773.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">IN3</text>
-<text x="150.0" y="870.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">확장보드 J2-7</text>
+<text x="150.0" y="870.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">32 · '27' 줄 앞 2번째</text>
 <text x="850.0" y="870.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 3</text>
 <polyline points="262,810 738,810" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="262,810 738,810" fill="none" stroke="#8a6d00" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
@@ -156,8 +158,8 @@
 <rect x="200.0" y="932.0" width="36.0" height="36.0" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
 <rect x="208.0" y="936.0" width="20.0" height="8.0" rx="2" fill="#f59f00"/>
 <rect x="126.0" y="926.0" width="48.0" height="48.0" rx="5" fill="none" stroke="#e8590c" stroke-width="4"/>
-<rect x="96.8" y="887.0" width="106.4" height="36.0" rx="18.0" fill="#1e4d36"/>
-<text x="150.0" y="913.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">GPIO33</text>
+<rect x="118.4" y="887.0" width="63.2" height="36.0" rx="18.0" fill="#1e4d36"/>
+<text x="150.0" y="913.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">33</text>
 <rect x="750.0" y="925.0" width="200.0" height="50.0" rx="6" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
 <rect x="792.0" y="942.0" width="16.0" height="16.0" rx="2" fill="#1f2937"/>
 <rect x="796.0" y="946.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
@@ -168,7 +170,7 @@
 <rect x="896.0" y="946.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
 <rect x="818.4" y="887.0" width="63.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
 <text x="850.0" y="913.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">IN4</text>
-<text x="150.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">확장보드 J2-8</text>
+<text x="150.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">33 · '27' 줄 앞 3번째</text>
 <text x="850.0" y="1010.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">펌프 4</text>
 <polyline points="262,950 738,950" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="262,950 738,950" fill="none" stroke="#7e22ce" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -198,7 +200,7 @@
 <rect x="896.0" y="1086.0" width="8.0" height="8.0" rx="1" fill="#d4a017"/>
 <rect x="818.4" y="1027.0" width="63.2" height="36.0" rx="18.0" fill="#1e3a8a"/>
 <text x="850.0" y="1053.0" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
-<text x="150.0" y="1150.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">확장보드 J2-14</text>
+<text x="150.0" y="1150.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">GND · 'D0' 줄 뒤 2번째</text>
 <text x="850.0" y="1150.0" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">릴레이 GND</text>
 <polyline points="262,1090 738,1090" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="262,1090 738,1090" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -208,5 +210,6 @@
 <text x="272.0" y="1128.0" font-size="24" fill="#e8590c" text-anchor="start" font-weight="bold">8mm</text>
 <text x="728.0" y="1128.0" font-size="24" fill="#6b7280" text-anchor="end" font-weight="bold">소켓 그대로</text>
 <line x1="30.0" y1="1158.0" x2="970.0" y2="1158.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
-<text x="30.0" y="1190.0" font-size="26" fill="#b91c1c" text-anchor="start" font-weight="bold">⚠ 32·33 은 26·27 보다 위(안테나 쪽). 인쇄 이름을 보고 꽂습니다.</text>
+<text x="30.0" y="1190.0" font-size="26" fill="#b91c1c" text-anchor="start" font-weight="bold">⚠ 26 만 '15' 줄 — 27·32·33 은 '27' 줄 앞쪽 3칸. 인쇄 이름을 보고 꽂습니다.</text>
+</g>
 </svg>
