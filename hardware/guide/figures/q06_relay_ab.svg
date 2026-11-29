@@ -182,7 +182,7 @@
 <rect x="40" y="1058" width="920" height="128" rx="14" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
 <circle cx="78" cy="1094" r="22" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="78" y="1103.36" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
-<text x="112" y="1103" font-size="26" fill="#102a43" font-weight="bold">도통 확인 — 전원 없이, 멀티미터 도통 모드</text>
+<text x="112" y="1103" font-size="26" fill="#102a43" font-weight="bold">이어짐 확인 — 전원 없이, 멀티미터 삐 자리 (Ω · ▶|•)))</text>
 <text x="64" y="1140" font-size="24" fill="#102a43">TB1(K1 COM 나사) ↔ 입력 VCC 핀 · ↔ JD-VCC 핀 = 둘 다 '삐'</text>
 <text x="64" y="1172" font-size="24" fill="#d62828" font-weight="bold">TB1(K1 COM 나사) ↔ TB3(확장보드 3V3 단자) = 조용 ← 꼭 확인</text>
 <text x="40" y="1224" font-size="24" fill="#102a43" font-weight="bold">왜 이 순서?</text>

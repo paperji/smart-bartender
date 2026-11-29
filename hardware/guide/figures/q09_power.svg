@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1794" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 전원선 다시 잇기</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1794" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1960" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif"><title>9단계 전원선 다시 잇기</title><defs><marker id="ahe8590c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs><rect x="0" y="0" width="1000" height="1960" fill="#fff"/>
 <text x="30.0" y="50.0" font-size="32" font-weight="bold" fill="#222" text-anchor="start">전원선 다시 잇기 — ②·④ 꽂기, 어댑터 선 ①, 전압 확인</text>
 <rect x="20.0" y="75.0" width="960.0" height="495.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
 <circle cx="54.0" cy="109.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
@@ -132,7 +132,7 @@
 <text x="52.0" y="1242.0" font-size="24" fill="#52606d" text-anchor="start">Ø18 에는 ② · ④ 가 먼저 지나가 있음 → 한쪽으로 모으면 플러그가 잘 들어감</text>
 <text x="500.0" y="1292.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="middle">밖에서 살짝 당겨도 J1 에서 플러그가 빠지지 않으면 ✔</text>
 <g transform="translate(0,362)">
-<rect x="20.0" y="970.0" width="960.0" height="450.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="20.0" y="970.0" width="960.0" height="605.0" rx="14" fill="#fff" stroke="#9aa5b1" stroke-width="3"/>
 <circle cx="54.0" cy="1004.0" r="22.0" fill="#e8590c" stroke="#e8590c" stroke-width="2"/>
 <text x="54.0" y="1013.4" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
 <text x="86.0" y="1014.0" font-size="28" font-weight="bold" fill="#222" text-anchor="start">전압 다시 재기 — K1 COM 나사 ↔ J1 − 나사</text>
@@ -155,34 +155,47 @@
 <circle cx="348.0" cy="1078.0" r="12.0" fill="none" stroke="#e8590c" stroke-width="4"/>
 <text x="348.0" y="1054.0" font-size="28" font-weight="bold" fill="#e8590c" text-anchor="middle">−</text>
 <text x="408.0" y="1052.0" font-size="24" font-weight="bold" fill="#222" text-anchor="middle">+</text>
-<rect x="150.0" y="1215.0" width="190.0" height="155.0" rx="14" fill="#ffd43b" stroke="#222" stroke-width="3"/>
-<rect x="170.0" y="1233.0" width="150.0" height="56.0" rx="4" fill="#e9fac8" stroke="#222" stroke-width="2"/>
-<text x="245.0" y="1274.0" font-size="34" font-weight="bold" fill="#222" text-anchor="middle">5.02</text>
-<circle cx="245.0" cy="1330.0" r="26.0" fill="#495057" stroke="#222" stroke-width="2"/>
-<line x1="245.0" y1="1330.0" x2="262.0" y2="1313.0" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-<path d="M150,1250 C40,1250 26,1070 70,1062 C100,1058 128,1060 136,1070" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M325,1215 C325,1185 288,1185 288,1140 C288,1090 305,1070 337,1075" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="60.0" y="1320.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="60.0" dy="0.0">빨강</tspan><tspan x="60.0" dy="30.0">리드</tspan></text>
-<text x="366.0" y="1320.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start"><tspan x="366.0" dy="0.0">검정</tspan><tspan x="366.0" dy="30.0">리드</tspan></text>
+<g transform="translate(150,1200)">
+<rect x="0" y="0" width="120" height="190" rx="14" fill="#3d4f63" stroke="#24313f" stroke-width="3"/>
+<rect x="12" y="12" width="96" height="48" rx="5" fill="#c9dba0" stroke="#24313f" stroke-width="2"/>
+<text x="60" y="47" font-size="28" font-weight="bold" fill="#222" text-anchor="middle">5.02</text>
+<rect x="22" y="73" width="76" height="14" rx="7" fill="#1f2a36"/>
+<rect x="41.5" y="69" width="18" height="22" rx="6" fill="#d9dee4" stroke="#24313f" stroke-width="1.5"/>
+<circle cx="60" cy="138" r="34" fill="#4a5d72" stroke="#24313f" stroke-width="2"/>
+<circle cx="35.2" cy="141.5" r="5.5" fill="#fff"/>
+<rect x="25" y="186" width="10" height="12" rx="2" fill="#d62828"/>
+<rect x="85" y="186" width="10" height="12" rx="2" fill="#222"/>
+</g>
+<path d="M180,1398 C180,1450 30,1450 30,1330 L30,1120 C30,1068 60,1058 92,1058 C116,1058 130,1062 136,1069" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="138.0" cy="1071.0" r="5.0" fill="#d62828"/>
+<path d="M240,1398 C240,1450 292,1440 292,1330 L292,1130 C292,1092 304,1078 330,1077" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="334.0" cy="1077.0" r="5.0" fill="#222"/>
+<text x="44.0" y="1300.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start"><tspan x="44.0" dy="0.0">빨강</tspan><tspan x="44.0" dy="30.0">리드</tspan></text>
+<text x="306.0" y="1300.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start"><tspan x="306.0" dy="0.0">검정</tspan><tspan x="306.0" dy="30.0">리드</tspan></text>
+<text x="210.0" y="1484.0" font-size="26" font-weight="bold" fill="#1d4ed8" text-anchor="middle">전압 자리</text>
+<text x="210.0" y="1516.0" font-size="24" fill="#222" text-anchor="middle">슬라이드 ⎓V · 다이얼 20</text>
 <rect x="480.0" y="1030.0" width="485.0" height="48.0" fill="#f0f4f8" stroke="#cbd2d9" stroke-width="2"/>
 <text x="498.0" y="1063.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">상태</text>
-<text x="708.0" y="1063.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">모드</text>
-<text x="828.0" y="1063.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">정상</text>
+<text x="680.0" y="1063.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">멀티미터</text>
+<text x="808.0" y="1063.0" font-size="24" font-weight="bold" fill="#222" text-anchor="start">정상 화면</text>
 <rect x="480.0" y="1078.0" width="485.0" height="58.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="498.0" y="1116.0" font-size="24" fill="#222" text-anchor="start">어댑터 뽑음</text>
-<text x="708.0" y="1116.0" font-size="24" fill="#222" text-anchor="start">Ω</text>
-<text x="828.0" y="1116.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">커지다 OL</text>
+<text x="680.0" y="1116.0" font-size="24" fill="#222" text-anchor="start">저항 자리</text>
+<text x="808.0" y="1116.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">커지다 → '1'</text>
 <rect x="480.0" y="1136.0" width="485.0" height="58.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="498.0" y="1174.0" font-size="24" fill="#222" text-anchor="start">꽂음, SW1 OFF</text>
-<text x="708.0" y="1174.0" font-size="24" fill="#222" text-anchor="start">DC V</text>
-<text x="828.0" y="1174.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">0V</text>
+<text x="680.0" y="1174.0" font-size="24" fill="#222" text-anchor="start">전압 자리</text>
+<text x="808.0" y="1174.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">0.00 (0V)</text>
 <rect x="480.0" y="1194.0" width="485.0" height="58.0" fill="#fff" stroke="#cbd2d9" stroke-width="2"/>
 <text x="498.0" y="1232.0" font-size="24" fill="#222" text-anchor="start">SW1 ON</text>
-<text x="708.0" y="1232.0" font-size="24" fill="#222" text-anchor="start">DC V</text>
-<text x="828.0" y="1232.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">4.9~5.25V</text>
-<text x="490.0" y="1290.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">끝나면 SW1 OFF → 어댑터를</text>
-<text x="490.0" y="1324.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">콘센트에서 뽑기</text>
-<text x="490.0" y="1362.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ 0Ω 근처 그대로 = 단락 → 멈춤</text>
-<text x="40.0" y="1404.0" font-size="24" fill="#52606d" text-anchor="start">J1 의 + · − 자리는 예시 — J1 인쇄 표시(4단계에서 적어 둔 실제 극성)를 따름</text>
+<text x="680.0" y="1232.0" font-size="24" fill="#222" text-anchor="start">전압 자리</text>
+<text x="808.0" y="1232.0" font-size="24" font-weight="bold" fill="#15803d" text-anchor="start">4.9~5.25</text>
+<text x="490.0" y="1292.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ 0.000 근처 숫자 그대로 = 단락 → 멈춤</text>
+<text x="490.0" y="1336.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">끝나면 SW1 OFF → 어댑터를</text>
+<text x="490.0" y="1370.0" font-size="26" font-weight="bold" fill="#e8590c" text-anchor="start">콘센트에서 뽑기 · 다이얼 OFF</text>
+<text x="490.0" y="1420.0" font-size="24" fill="#222" text-anchor="start"><tspan font-weight="bold">저항 자리</tspan> = 슬라이드 Ω · 다이얼 2</text>
+<text x="490.0" y="1456.0" font-size="24" fill="#222" text-anchor="start"><tspan font-weight="bold">전압 자리</tspan> = 슬라이드 ⎓V · 다이얼 20</text>
+<text x="490.0" y="1496.0" font-size="24" font-weight="bold" fill="#d62828" text-anchor="start">⚠ ⎓A 로 재면 멀티미터 퓨즈가 끊어짐</text>
+<text x="40.0" y="1552.0" font-size="24" fill="#52606d" text-anchor="start">J1 의 + · − 자리는 예시 — J1 인쇄 표시(4단계에서 적어 둔 실제 극성)를 따름</text>
 </g>
 </svg>

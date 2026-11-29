@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1486" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <rect x="0" y="0" width="1000" height="1486" fill="#fff"/>
 <text x="500" y="54" font-size="34" fill="#102a43" font-weight="bold" text-anchor="middle">전압 재는 곳과 정상 값 (SW1 ON)</text>
-<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">빨강 리드 = 재는 곳 · 검정 리드 = GND</text>
-<text x="232" y="132" font-size="26" fill="#3e4c59">다이얼:</text>
-<text x="326" y="132" font-size="28" fill="#102a43" font-weight="bold">V</text>
-<line x1="348" y1="114" x2="376" y2="114" stroke="#102a43" stroke-width="3" stroke-linecap="butt"/>
-<line x1="348" y1="122" x2="376" y2="122" stroke="#102a43" stroke-width="3" stroke-linecap="butt" stroke-dasharray="6 4"/>
-<text x="386" y="132" font-size="26" fill="#102a43" font-weight="bold">20V (직류 전압) · 한 번에 한 곳씩</text>
+<text x="500" y="94" font-size="24" fill="#3e4c59" text-anchor="middle">빨강 리드 = 재는 곳 · 검정 리드 = GND · 한 번에 한 곳씩</text>
+<text x="500" y="132" font-size="26" fill="#3e4c59" text-anchor="middle">멀티미터 = <tspan fill="#102a43" font-weight="bold">전압 자리 (슬라이드 ⎓V — 왼쪽에서 두 번째 · 다이얼 20)</tspan></text>
 <rect x="40" y="152" width="920" height="322" rx="16" fill="#f8fafc" stroke="#cbd2d9" stroke-width="3"/>
 <circle cx="80" cy="194" r="26" fill="#e8590c" stroke="#fff" stroke-width="3"/>
 <text x="80" y="204.8" font-size="30" fill="#fff" font-weight="bold" text-anchor="middle">1</text>

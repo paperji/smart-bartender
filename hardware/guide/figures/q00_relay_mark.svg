@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 935" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
 <rect x="0" y="0" width="1000" height="935" fill="#fff"/>
-<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">릴레이 단자 표시 — 전원 없이, 도통(•))) 모드</text>
+<text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">릴레이 단자 표시 — 전원 없이, 삐 자리 (Ω · ▶|•)))</text>
 <rect x="170" y="90" width="600" height="600" rx="14" fill="#1e2f6b" stroke="#0b1640" stroke-width="3"/>
 <rect x="190" y="116" width="62" height="112" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
 <circle cx="221" cy="134" r="14" fill="#c9d1d9" stroke="#52606d" stroke-width="2"/>

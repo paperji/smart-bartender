@@ -1,75 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
-<rect x="0" y="0" width="1000" height="1060" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1080" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<rect x="0" y="0" width="1000" height="1080" fill="#fff"/>
 <text x="500" y="52" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">다이오드 방향 보는 법 — 1N4007 (P10)</text>
-<line x1="110" y1="200" x2="330" y2="200" stroke="#9aa5b1" stroke-width="8" stroke-linecap="round"/>
-<line x1="630" y1="200" x2="890" y2="200" stroke="#9aa5b1" stroke-width="8" stroke-linecap="round"/>
+<line x1="110.0" y1="200.0" x2="330.0" y2="200.0" stroke="#9aa5b1" stroke-width="8" stroke-linecap="round"/>
+<line x1="630.0" y1="200.0" x2="890.0" y2="200.0" stroke="#9aa5b1" stroke-width="8" stroke-linecap="round"/>
 <rect x="330" y="160" width="300" height="80" rx="24" fill="#222"/>
 <rect x="600" y="160" width="14" height="80" fill="#d9dde2"/>
 <text x="465" y="210" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1N4007</text>
-<circle cx="576" cy="176" r="11" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<circle cx="576.0" cy="176.0" r="11" fill="#d62828" stroke="#fff" stroke-width="2"/>
 <text x="220" y="146" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="middle">띠 없는 쪽</text>
 <text x="220" y="180" font-size="24" fill="#3e4c59" text-anchor="middle">애노드 (A)</text>
 <text x="770" y="146" font-size="28" font-weight="bold" fill="#1f2933" text-anchor="middle">은색 띠 쪽</text>
 <text x="770" y="180" font-size="24" fill="#3e4c59" text-anchor="middle">캐소드 (K)</text>
-<line x1="686" y1="160" x2="600" y2="170" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
+<line x1="686.0" y1="160.0" x2="600.0" y2="170.0" stroke="#52606d" stroke-width="2" stroke-linecap="round"/>
 <text x="500" y="290" font-size="24" font-weight="bold" fill="#d62828" text-anchor="middle">확인한 뒤 띠 쪽 끝에 빨간 네임펜 점 → 3단계 "+" 커넥터(펌프 빨강) 쪽</text>
-<line x1="330" y1="365" x2="452" y2="365" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<polygon points="452,339 452,391 500,365" fill="#222"/>
-<line x1="502" y1="337" x2="502" y2="393" stroke="#222" stroke-width="6" stroke-linecap="round"/>
-<line x1="502" y1="365" x2="620" y2="365" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="330.0" y1="365.0" x2="452.0" y2="365.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<polygon points="452.0,339.0 452.0,391.0 500.0,365.0" fill="#222"/>
+<line x1="502.0" y1="337.0" x2="502.0" y2="393.0" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<line x1="502.0" y1="365.0" x2="620.0" y2="365.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
 <text x="310" y="374" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="end">A</text>
 <text x="640" y="374" font-size="26" font-weight="bold" fill="#1f2933">K</text>
 <text x="690" y="374" font-size="24" fill="#3e4c59">← 회로 기호: 막대 = 띠</text>
-<rect x="20" y="420" width="470" height="620" rx="16" fill="#fff" stroke="#7e22ce" stroke-width="3"/>
-<text x="42" y="464" font-size="26" font-weight="bold" fill="#7e22ce">가. 다이오드 모드(▶|)가 있으면</text>
-<rect x="510" y="420" width="470" height="620" rx="16" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
-<text x="532" y="464" font-size="26" font-weight="bold" fill="#1d4ed8">나. ▶| 자리가 없으면 — 저항 2k</text>
-<line x1="70" y1="600" x2="170" y2="600" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<line x1="320" y1="600" x2="430" y2="600" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<rect x="170" y="580" width="150" height="40" rx="12" fill="#222"/>
-<rect x="290" y="580" width="14" height="40" fill="#d9dde2"/>
-<line x1="50" y1="536" x2="90" y2="578" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
-<polygon points="86.3793,581.448 93.6207,574.552 106.552,595.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<line x1="450" y1="536" x2="410" y2="578" stroke="#222" stroke-width="10" stroke-linecap="round"/>
-<polygon points="406.379,574.552 413.621,581.448 393.448,595.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<rect x="180" y="508" width="130" height="46" rx="6" fill="#c9d8c5" stroke="#52606d" stroke-width="2.5"/>
-<text x="245" y="541" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">0.5~0.7</text>
-<text x="325" y="542" font-size="30" font-weight="bold" fill="#15803d">✔</text>
-<text x="255" y="660" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">빨강 → 띠 없는 쪽, 검정 → 띠 쪽</text>
-<line x1="70" y1="800" x2="170" y2="800" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<line x1="320" y1="800" x2="430" y2="800" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<rect x="170" y="780" width="150" height="40" rx="12" fill="#222"/>
-<rect x="290" y="780" width="14" height="40" fill="#d9dde2"/>
-<line x1="50" y1="736" x2="90" y2="778" stroke="#222" stroke-width="10" stroke-linecap="round"/>
-<polygon points="86.3793,781.448 93.6207,774.552 106.552,795.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<line x1="450" y1="736" x2="410" y2="778" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
-<polygon points="406.379,774.552 413.621,781.448 393.448,795.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<rect x="180" y="708" width="130" height="46" rx="6" fill="#c9d8c5" stroke="#52606d" stroke-width="2.5"/>
-<text x="245" y="741" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">OL</text>
-<text x="255" y="860" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">반대로 대면 OL</text>
-<text x="44" y="920" font-size="24" fill="#3e4c59"><tspan x="44" dy="0">다이오드 4개를 모두 확인하고</tspan><tspan x="44" dy="34">띠 쪽 끝에 빨간 점을 찍어 둡니다.</tspan></text>
-<line x1="560" y1="600" x2="660" y2="600" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<line x1="810" y1="600" x2="920" y2="600" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<rect x="660" y="580" width="150" height="40" rx="12" fill="#222"/>
-<rect x="780" y="580" width="14" height="40" fill="#d9dde2"/>
-<line x1="540" y1="536" x2="580" y2="578" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
-<polygon points="576.379,581.448 583.621,574.552 596.552,595.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<line x1="940" y1="536" x2="900" y2="578" stroke="#222" stroke-width="10" stroke-linecap="round"/>
-<polygon points="896.379,574.552 903.621,581.448 883.448,595.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<rect x="670" y="508" width="130" height="46" rx="6" fill="#c9d8c5" stroke="#52606d" stroke-width="2.5"/>
-<text x="735" y="541" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">숫자</text>
-<text x="815" y="542" font-size="30" font-weight="bold" fill="#15803d">✔</text>
-<text x="745" y="660" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">한쪽 방향만 숫자가 나옴</text>
-<line x1="560" y1="800" x2="660" y2="800" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<line x1="810" y1="800" x2="920" y2="800" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
-<rect x="660" y="780" width="150" height="40" rx="12" fill="#222"/>
-<rect x="780" y="780" width="14" height="40" fill="#d9dde2"/>
-<line x1="540" y1="736" x2="580" y2="778" stroke="#222" stroke-width="10" stroke-linecap="round"/>
-<polygon points="576.379,781.448 583.621,774.552 596.552,795.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<line x1="940" y1="736" x2="900" y2="778" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
-<polygon points="896.379,774.552 903.621,781.448 883.448,795.379" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
-<rect x="670" y="708" width="130" height="46" rx="6" fill="#c9d8c5" stroke="#52606d" stroke-width="2.5"/>
-<text x="735" y="741" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">OL</text>
-<text x="745" y="860" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">반대 방향은 OL</text>
-<text x="534" y="910" font-size="24" fill="#3e4c59"><tspan x="534" dy="0">숫자가 나올 때 빨강이 닿은 다리</tspan><tspan x="534" dy="32">= 띠 없는 쪽(애노드).</tspan><tspan x="534" dy="32">두 방향 모두 OL이면(추정): 띠를</tspan><tspan x="534" dy="32">사진 찍어 팀원과 두 번 확인.</tspan></text>
+<rect x="20" y="420" width="960" height="262" rx="16" fill="#e6f6ec" stroke="#15803d" stroke-width="3"/>
+<line x1="86.0" y1="624.0" x2="86.0" y2="633.9" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<rect x="79" y="633.9" width="14" height="12.1" rx="3" fill="#222"/>
+<polygon points="82.0,646.0 90.0,646.0 86.0,660.0" fill="#c9d1d9" stroke="#52606d" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="126.0" y1="624.0" x2="126.0" y2="633.9" stroke="#d62828" stroke-width="6" stroke-linecap="round"/>
+<rect x="119" y="633.9" width="14" height="12.1" rx="3" fill="#d62828"/>
+<polygon points="122.0,646.0 130.0,646.0 126.0,660.0" fill="#c9d1d9" stroke="#52606d" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="46" y="438" width="120" height="190" rx="14" fill="#3d4f63" stroke="#24313f" stroke-width="3"/>
+<rect x="56" y="450" width="100" height="46" rx="4" fill="#c9dba0" stroke="#7d8f5a" stroke-width="2"/>
+<text x="106" y="483" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">620</text>
+<rect x="60" y="508" width="92" height="18" rx="9" fill="#1c2530"/>
+<rect x="130.5" y="509" width="20" height="16" rx="4" fill="#c9d1d9" stroke="#24313f" stroke-width="1.5"/>
+<circle cx="106.0" cy="622.0" r="2.5" fill="#9fb0c2"/>
+<circle cx="83.0" cy="615.8" r="2.5" fill="#9fb0c2"/>
+<circle cx="66.2" cy="599.0" r="2.5" fill="#9fb0c2"/>
+<circle cx="60.4" cy="582.4" r="2.5" fill="#9fb0c2"/>
+<circle cx="61.8" cy="563.3" r="2.5" fill="#9fb0c2"/>
+<circle cx="73.5" cy="543.5" r="4" fill="#fff"/>
+<circle cx="106.0" cy="576.0" r="38" fill="#4a5d72" stroke="#24313f" stroke-width="2"/>
+<line x1="106.0" y1="576.0" x2="86.9" y2="556.9" stroke="#8597ab" stroke-width="3" stroke-linecap="round"/>
+<circle cx="86.9" cy="556.9" r="7" fill="#fff" stroke="#24313f" stroke-width="1.5"/>
+<text x="196" y="482" font-size="30" font-weight="bold" fill="#15803d">멀티미터: 삐 자리</text>
+<text x="196" y="526" font-size="26" font-weight="bold" fill="#1f2933">슬라이드 Ω (오른쪽 끝) · 다이얼 ▶|•))) (왼쪽 위)</text>
+<text x="196" y="570" font-size="24" fill="#3e4c59">이어졌나(삐)와 다이오드 방향을 같은 자리에서 봅니다.</text>
+<text x="196" y="604" font-size="24" fill="#3e4c59">화면 숫자는 0.5~0.7V 를 mV 로 보여 준 것</text>
+<text x="196" y="638" font-size="24" fill="#3e4c59">(기계에 따라 소수점이 붙어 .5xx~.7xx 로 보일 수 있음)</text>
+<rect x="20" y="702" width="470" height="300" rx="16" fill="#fff" stroke="#7e22ce" stroke-width="3"/>
+<text x="42" y="746" font-size="26" font-weight="bold" fill="#7e22ce">가. 빨강 → 띠 없는 쪽</text>
+<rect x="510" y="702" width="470" height="300" rx="16" fill="#fff" stroke="#7e22ce" stroke-width="3"/>
+<text x="532" y="746" font-size="26" font-weight="bold" fill="#7e22ce">나. 반대로 대면</text>
+<line x1="70.0" y1="880.0" x2="170.0" y2="880.0" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
+<line x1="320.0" y1="880.0" x2="430.0" y2="880.0" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
+<rect x="170" y="860" width="150" height="40" rx="12" fill="#222"/>
+<rect x="290" y="860" width="14" height="40" fill="#d9dde2"/>
+<line x1="50.0" y1="816.0" x2="90.0" y2="858.0" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
+<polygon points="86.4,861.4 93.6,854.6 107.2,876.1" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="450.0" y1="816.0" x2="410.0" y2="858.0" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<polygon points="406.4,854.6 413.6,861.4 392.8,876.1" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="180" y="772" width="130" height="46" rx="6" fill="#c9dba0" stroke="#7d8f5a" stroke-width="2.5"/>
+<text x="245" y="805" font-size="26" font-weight="bold" fill="#1f2933" text-anchor="middle">500~700</text>
+<text x="325" y="806" font-size="30" font-weight="bold" fill="#15803d">✔</text>
+<text x="255" y="940" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">빨강 → 띠 없는 쪽, 검정 → 띠 쪽</text>
+<text x="255" y="976" font-size="24" fill="#3e4c59" text-anchor="middle">500~700 정도 = 정상</text>
+<line x1="560.0" y1="880.0" x2="660.0" y2="880.0" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
+<line x1="810.0" y1="880.0" x2="920.0" y2="880.0" stroke="#9aa5b1" stroke-width="6" stroke-linecap="round"/>
+<rect x="660" y="860" width="150" height="40" rx="12" fill="#222"/>
+<rect x="780" y="860" width="14" height="40" fill="#d9dde2"/>
+<line x1="540.0" y1="816.0" x2="580.0" y2="858.0" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<polygon points="576.4,861.4 583.6,854.6 597.2,876.1" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="940.0" y1="816.0" x2="900.0" y2="858.0" stroke="#d62828" stroke-width="10" stroke-linecap="round"/>
+<polygon points="896.4,854.6 903.6,861.4 882.8,876.1" fill="#c9d1d9" stroke="#52606d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="670" y="772" width="130" height="46" rx="6" fill="#c9dba0" stroke="#7d8f5a" stroke-width="2.5"/>
+<text x="686" y="806" font-size="28" font-weight="bold" fill="#1f2933">1</text>
+<text x="815" y="806" font-size="30" font-weight="bold" fill="#15803d">✔</text>
+<text x="745" y="940" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">화면 왼쪽에 '1'만</text>
+<text x="745" y="976" font-size="24" fill="#3e4c59" text-anchor="middle">(전기가 안 통하는 방향) = 정상</text>
+<text x="500" y="1048" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">다이오드 4개 모두 → 띠 쪽 끝에 빨간 점 → 다 쓰면 다이얼 OFF</text>
 </svg>
