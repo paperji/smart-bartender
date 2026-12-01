@@ -1,6 +1,6 @@
 # 사용자의 감정 및 취향 분석 기반 AI 맞춤형 음료 및 칵테일 배합 메이커 (팀 홍당무)
 
-> 앱 v3.1 · 앱 화면 이름 "AI 스마트 바텐더"
+> 앱 v3.2 · 앱 화면 이름 "AI 스마트 바텐더"
 > 안양대학교 정보전기전자공학과 캡스톤디자인Ⅱ (2026/2학기) · 팀 **홍당무**
 
 앱에서 기분·맛·도수·날씨·상황·성향을 고르면, AI(내가 고른 Gemini·ChatGPT·Claude 등)가 **기기에 장착된 재료만으로** 레시피를 만들어
@@ -15,7 +15,7 @@
 > 하드웨어가 없어도 **데모 모드(가상 기기)** 로 추천 → 제조 → 기록까지 전체 흐름을 체험할 수 있어요.
 
 ```
-[앱 v3.1 — 한 소스(app/)에서 네 가지 형태]
+[앱 v3.2 — 한 소스(app/)에서 네 가지 형태]
   웹(Chrome·Edge) · 설치형 웹앱(PWA) · 안드로이드 APK(Capacitor) · Windows EXE(Electron)
       │
       ├─ HTTPS ──► 고른 AI API (Gemini·ChatGPT·Claude·Grok·DeepSeek·Mistral·Groq·OpenRouter)
@@ -37,7 +37,7 @@
 
 | 폴더 / 파일 | 내용 | 먼저 볼 문서 |
 |---|---|---|
-| `app/` | **앱 v3.0** — Vite + React 19 + TypeScript. 같은 빌드로 웹·PWA·APK·EXE. 데모 모드 포함 | [`app/README.md`](app/README.md) |
+| `app/` | **앱 v3.2** — Vite + React 19 + TypeScript. 같은 빌드로 웹·PWA·APK·EXE. 데모 모드 포함 | [`app/README.md`](app/README.md) |
 | `docs/SPEC.md` | **모든 산출물이 따르는 설계 명세(계약)** — 핀맵, BLE 명령, AI 요청·보정 규칙 | — |
 | `docs/WEBAPP_DESIGN.md` | 앱 v3.0 설계 기준 — 플랫폼·스택·밝은 톤 디자인·BYOK AI·화면·플랫폼 어댑터 | — |
 | `docs/프로젝트_정리.md` | 과제 자료 정리(진행 이력, 구매 부품, 발견한 문제점, 진행 결과) | — |
@@ -62,8 +62,8 @@
 |---|---|---|
 | 웹앱 | 위 웹 주소를 **Chrome·Edge** 로 열기 | Web Bluetooth — 연결할 때마다 브라우저 기기 선택 창. **아이폰(사파리)은 블루투스 불가**(데모·AI 추천만) |
 | 설치형 웹앱(PWA) | 웹앱에서 **설정 → 앱 정보 → 앱 설치** (또는 Chrome 메뉴 "앱 설치"·"홈 화면에 추가") | 웹앱과 같음. 인터넷 없이도 열림(AI·날씨만 인터넷 필요) |
-| 안드로이드 APK | Releases 의 `SmartBartender-3.1.0.apk` → 휴대폰에서 열어 설치("출처를 알 수 없는 앱" 허용) | 네이티브 BLE, 앱 안 검색 목록, 마지막 기기 자동 재연결 |
-| Windows EXE | Releases 의 `SmartBartender-3.1.0-portable.exe` → 더블클릭(설치 없음). SmartScreen 경고 → "추가 정보" → "실행" | PC 블루투스(4.0 이상) 어댑터 필요, 앱 안 기기 선택 창 |
+| 안드로이드 APK | Releases 의 `SmartBartender-3.2.0.apk` → 휴대폰에서 열어 설치("출처를 알 수 없는 앱" 허용) | 네이티브 BLE, 앱 안 검색 목록, 마지막 기기 자동 재연결 |
+| Windows EXE | Releases 의 `SmartBartender-3.2.0-portable.exe` → 더블클릭(설치 없음). SmartScreen 경고 → "추가 정보" → "실행" | PC 블루투스(4.0 이상) 어댑터 필요, 앱 안 기기 선택 창 |
 
 처음 켜면 데모 모드(가상 기기)가 켜져 있어요. 실제 기기는 **기기 탭 → 데모 모드 끄기 → 기기 검색(선택)** 으로 연결해요
 ([`app/README.md`](app/README.md) 4-2).
@@ -84,8 +84,8 @@ npm run dev            # http://localhost:5173 — 데모 기기(가상 ESP32)�
 npm test               # 자동 테스트 (실제 AI·공유 서버 호출 없음, 가짜 fetch)
 npm run typecheck      # 타입 검사
 npm run build          # 타입 검사 → vite build(dist/, PWA) → 키 검사(check-no-secrets)
-npm run build:android  # release/SmartBartender-3.1.0.apk  (Windows · JDK 21 · Android SDK — app/README.md 3-3)
-npm run build:exe      # release/SmartBartender-3.1.0-portable.exe (app/README.md 3-4)
+npm run build:android  # release/SmartBartender-3.2.0.apk  (Windows · JDK 21 · Android SDK — app/README.md 3-3)
+npm run build:exe      # release/SmartBartender-3.2.0-portable.exe (app/README.md 3-4)
 ```
 
 ---
@@ -97,15 +97,16 @@ npm run build:exe      # release/SmartBartender-3.1.0-portable.exe (app/README.m
 2. 그다음 `main` 에 `app/` 변경을 push 하거나, **Actions → "Deploy web app to GitHub Pages" → Run workflow** 를 눌러요.
    워크플로가 `npm ci` → `npm test` → `npm run build`(키 검사 포함) → 배포까지 해요. 빌드에는 API 키가 들어가지 않아요.
 3. **APK·EXE**: 팀 PC 에서 `npm run build:android`, `npm run build:exe` 로 만든 `app/release/` 의 두 파일을
-   GitHub **Releases**(예: 태그 `v3.1.0`)에 올려요. 깃에는 올리지 않아요(`.gitignore`).
+   GitHub **Releases**(예: 태그 `v3.2.0`)에 올려요. 깃에는 올리지 않아요(`.gitignore`).
    APK 서명 키(`app/android/keystore/`)는 커밋되지 않으니 **팀 드라이브에 따로 백업**하세요 — 잃어버리면 기존 앱 위에 업데이트 설치가 안 돼요.
 
 ---
 
-## 4. 지금 상태 (2026-11-08)
+## 4. 지금 상태 (2026-12-02)
 
 | 항목 | 검증된 것 | 아직 안 된 것 |
 |---|---|---|
+| 앱 v3.2.0 | **사용법 안내**(처음 쓰는 사람용 9단계)·숫자 칸을 눌러 **직접 입력** 추가. `npm test` **421개** 통과(Node 22), APK·EXE 빌드(서명 키 같음·EXE 실행 시험·키 검사 통과) | 3.2.0 실기 시험(앱 안 업데이트로 받기·실제 기기 제조) |
 | 앱 v3.1.0 | **v3.1 실기 시험**: 모두의 레시피 공유(EXE) → 다른 기기에서 그 레시피로 실제 제조(APK·휴대폰 크롬·PC 크롬) → 만든 수 1·2·3·TOP 1, 여러 AI 키(가짜 키 거절·Gemini 실제 호출), 설정 톱니바퀴 문제 해결 (`docs/프로젝트_정리.md` 10장). `npm test` **383개** 통과(Windows 기준 — Linux CI 에서는 PowerShell 빌드 스크립트 시험 1개를 건너뜀)(가짜 AI·가짜 공유 서버·가짜 BLE, 앱↔백엔드 보정 규칙 비교 포함), `npm run typecheck` 0 오류, 웹·PWA 빌드와 키 검사 통과, APK(약 6MB)·EXE(약 108MB, 창 없이 실행 점검 통과) 빌드, **Windows 앱·휴대폰 APK ↔ 실제 ESP32** 연결·제조·비상 정지·재부팅 뒤 자동 재연결(2026-11-07, 갤럭시 S20 Ultra(안드로이드 13)), **v3.0.3 실기 시험**: 앱 안 업데이트 3.0.2 → 3.0.3(APK·EXE)·웹 자동 업데이트(PC·휴대폰 크롬), 페어링 PC 크롬 5/5·휴대폰 크롬 6/6·APK 8/8(모두 첫 시도)·EXE 5/5 (`docs/프로젝트_정리.md` 9.1) | 휴대폰 첫 연결이 가끔 실패할 수 있음(앱이 4번까지 자동으로 다시 시도 — v3.0.3 시험에서는 0번) |
 | 펌웨어 v2.1.2 | PC 단위 테스트 **213/213**(펌프 4개 180 + 8개 11 + BLE 송신 링버퍼·연결 감지 22), 컴파일 경고 0, **실제 보드(ESP32-D0WD-V3)에 업로드**, PC 블루투스 자동 시험 **32/32**(`firmware/test/ble_e2e.py`) | 릴레이·펌프를 단 실물 구동, 캘리브레이션 실측 |
 | 백엔드(기준 구현) v2.1 | 로컬 테스트 **68/68**(가짜 Gemini 응답, 2026-11-07 다시 실행) | 배포하지 않음(앱이 쓰지 않음) |

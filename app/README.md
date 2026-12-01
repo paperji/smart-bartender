@@ -1,4 +1,4 @@
-# 사용자의 감정 및 취향 분석 기반 AI 맞춤형 음료 및 칵테일 배합 메이커 — 앱 v3.1 (웹앱 · PWA · APK · EXE 공용 소스)
+# 사용자의 감정 및 취향 분석 기반 AI 맞춤형 음료 및 칵테일 배합 메이커 — 앱 v3.2 (웹앱 · PWA · APK · EXE 공용 소스)
 
 > 팀 **홍당무** · 안양대학교 정보전기전자공학과 캡스톤디자인 Ⅱ (2026-2학기)
 > 앱 화면 이름: "AI 스마트 바텐더"
@@ -100,8 +100,8 @@
 | 결과물 | 명령 | 나오는 곳 |
 |---|---|---|
 | 웹앱(PWA) | `npm run build` | `dist/` (HTTPS 로 올리면 "앱 설치" 가능) |
-| 안드로이드 APK | `npm run build:android` | `release/SmartBartender-3.0.3.apk` |
-| Windows EXE | `npm run build:exe` | `release/SmartBartender-3.0.3-portable.exe` |
+| 안드로이드 APK | `npm run build:android` | `release/SmartBartender-3.2.0.apk` |
+| Windows EXE | `npm run build:exe` | `release/SmartBartender-3.2.0-portable.exe` |
 
 ### 3-1. 준비물 (한 번만)
 
@@ -133,7 +133,7 @@ npm run build:android
 2. 타입 검사 → `vite build` → 비밀값 검사(dist)
 3. `npx cap sync android` (웹 파일을 `android/app/src/main/assets/public` 으로) → 다시 비밀값 검사
 4. `gradlew assembleRelease` — 릴리스 서명 키로 서명(아래)
-5. `release/SmartBartender-3.0.3.apk` 로 복사 → `apksigner verify`(서명 확인)·`aapt2 dump permissions`(권한 목록) 출력
+5. `release/SmartBartender-3.2.0.apk` 로 복사 → `apksigner verify`(서명 확인)·`aapt2 dump permissions`(권한 목록) 출력
 6. APK 를 임시 폴더에 풀어서 비밀값 검사 → Gradle 데몬 종료(`gradlew --stop`)
 
 옵션: `npm run build:android -- -SkipTypecheck` (다른 화면 작업 중 타입 오류가 있을 때 임시로), `-CleanInstall`, `-NewKeystore`(맨 처음 릴리스 때만 — 아래).
@@ -149,12 +149,12 @@ npm run build:android
 
 1. APK 파일을 휴대폰으로 옮겨요(GitHub Releases 에서 바로 내려받기·USB·카카오톡 나에게 보내기·구글 드라이브 등).
 2. 파일을 눌러 설치 → "출처를 알 수 없는 앱" 허용(그 앱—예: 내 파일·Chrome·카카오톡—에 대해서만) → 설치. Play 프로텍트 경고가 나오면 "무시하고 설치".
-3. PC 에 USB 디버깅으로 연결돼 있으면 `adb install -r release/SmartBartender-3.0.3.apk` 도 돼요.
+3. PC 에 USB 디버깅으로 연결돼 있으면 `adb install -r release/SmartBartender-3.2.0.apk` 도 돼요.
 4. 처음 연결할 때 "근처 기기" 권한(안드로이드 12 이상), 안드로이드 11 이하는 위치 권한을 허용해 주세요. 첫 제조 때 알림 권한을 물어봐요. 홈 화면 날씨 자동 채우기는 "대략적 위치"만 허용해도 돼요.
 
 **연결이 가끔 첫 시도에 실패하면** — 실제 갤럭시 S20 Ultra(안드로이드 13) ↔ ESP32 시험에서 연결 요청을 보내도 기기가 첫 연결 패킷을 놓쳐 0.3초 만에 실패(안드로이드 GATT 133, HCI 0x3E)하는 일이 있었어요(첫 시도 연결: 펌웨어 2.1.1 이중 모드 14번 중 7번, 2.1.2 BLE 전용 26번 중 22번 — 같은 펌웨어도 시험할 때마다 달라 휴대폰 쪽 무선 상황 영향이 큼). 그래서 3.0.3 부터 앱이 이 오류면 0.4초 쉬고 **4번까지 자동으로 다시 시도**해요(15초 시간 초과는 다시 시도하지 않음). 연결이 끊긴 뒤의 자동 재연결은 원래부터 계속 다시 시도해요.
 
-**APK 안의 구성** — 앱 ID `kr.ac.anyang.hongdangmu.bartender`, 버전 3.0.3(versionCode 30003), 안드로이드 7.0(API 24) 이상, 대상 API 36.
+**APK 안의 구성** — 앱 ID `kr.ac.anyang.hongdangmu.bartender`, 버전 3.2.0(versionCode 30200), 안드로이드 7.0(API 24) 이상, 대상 API 36.
 
 | 권한 | 왜 |
 |---|---|
@@ -187,7 +187,7 @@ npm run build:exe
 2. `scripts/build-exe.mjs` — 실행에 필요한 것만 모아(`dist/` + `electron/main.cjs`·`preload.cjs`·`updater.cjs`·아이콘, node_modules 없음) electron-builder 로 **portable x64** EXE 를 만듦
 3. 묶음(`win-unpacked/resources/app.asar`)·dist 비밀값 검사
 4. 자동 점검: 창을 띄우지 않고 앱을 실행해(`SmartBartender.exe --smoke-test`) 화면이 그려지는지, `navigator.bluetooth`·보안 컨텍스트·`window.sbElectron` 이 있는지 확인 후 종료 (`-SkipSmoke` 로 건너뛰기)
-5. `release/SmartBartender-3.0.3-portable.exe` 로 복사
+5. `release/SmartBartender-3.2.0-portable.exe` 로 복사
 
 **사용** — 설치 없이 EXE 를 더블클릭하면 바로 열려요(처음엔 압축을 푸느라 몇 초 걸림). 설정·AI 키는 이 PC 의 `%APPDATA%\AI 스마트 바텐더` 에 저장돼요.
 - **코드 서명이 없어서** 처음 실행 때 Windows SmartScreen 이 "Windows의 PC 보호" 를 띄울 수 있어요 → "추가 정보" → "실행".
@@ -210,10 +210,10 @@ npm run build:exe
 - `base: './'` + HashRouter(`#/…`)라 하위 경로·새로고침에서도 그대로 동작하고, 새 버전이 올라가면 서비스 워커가 자동으로 바꿔요(열려 있던 창은 기기 작업·AI 추천·실제 기기 연결이 없을 때 새로고침 한 번).
 
 **APK·EXE (사람이 직접)**
-1. 3-3·3-4 로 `release/SmartBartender-3.0.3.apk`, `release/SmartBartender-3.0.3-portable.exe` 를 만들어요(서명 키 백업 확인).
-2. `node scripts/check-no-secrets.mjs release/SmartBartender-3.0.3.apk release/SmartBartender-3.0.3-portable.exe` 로 한 번 더 검사해요.
-3. GitHub → **Releases → Draft a new release** → 태그 `v3.0.3` → 두 파일을 올리고 **Publish release**. 앱의 "APK·EXE 내려받기" 링크가 `releases/latest` 를 가리켜요.
-   (GitHub CLI 를 쓰면 `gh release create v3.0.3 release/SmartBartender-3.0.3.apk release/SmartBartender-3.0.3-portable.exe --title "v3.0.3"`.)
+1. 3-3·3-4 로 `release/SmartBartender-3.2.0.apk`, `release/SmartBartender-3.2.0-portable.exe` 를 만들어요(서명 키 백업 확인).
+2. `node scripts/check-no-secrets.mjs release/SmartBartender-3.2.0.apk release/SmartBartender-3.2.0-portable.exe` 로 한 번 더 검사해요.
+3. GitHub → **Releases → Draft a new release** → 태그 `v3.2.0` → 두 파일을 올리고 **Publish release**. 앱의 "APK·EXE 내려받기" 링크가 `releases/latest` 를 가리켜요.
+   (GitHub CLI 를 쓰면 `gh release create v3.2.0 release/SmartBartender-3.2.0.apk release/SmartBartender-3.2.0-portable.exe --title "v3.2.0"`.)
 4. 버전을 올릴 때는 `package.json` 의 `version`, `src/lib/appInfo.ts` 의 `APP_VERSION`, `android/app/build.gradle` 의 `versionCode`/`versionName` 을 함께 바꿔요(파일 이름도 바뀜).
 5. **앱 업데이트(4-7)가 새 버전을 찾게 하려면** 릴리스가 이 규칙을 지켜야 해요:
    - 태그 `vX.Y.Z`(앱 버전과 같게), **초안·시험판(pre-release) 아님** — 앱은 `releases/latest` 만 봐요.
@@ -408,7 +408,7 @@ app/
 ## 7. 검증 명령
 
 ```bash
-npm test             # 자동 테스트 (2026-11-08 기준 383개 통과) — 실제 AI·공유 서버·기기 호출 없음(가짜 fetch·가짜 BLE)
+npm test             # 자동 테스트 (2026-12-02 기준 421개 통과) — 실제 AI·공유 서버·기기 호출 없음(가짜 fetch·가짜 BLE)
                      #  보정 규칙 1~9(normalize) · 탐색·오프라인 후보·거절 회피(explore·offline) · 성인 확인 전 제안·NO_MIXER(adult-nomixer)
                      #  · 백엔드 JS 와 결과 비교(parity: ../backend/lib 를 직접 불러옴) · 프로토콜·데모 기기 = 펌웨어 규칙(device)
                      #  · 연결 끊김·재연결 뒤 status.last 판정(device-client) · 제조 결과 처리(brew-effects) · 화면 계산(recipe·brewing·explore·history·ingredients)
@@ -425,7 +425,7 @@ npm test             # 자동 테스트 (2026-11-08 기준 383개 통과) — �
                      #    ·EXE 메인(주소·버전 검사, SHA-256, 같은 파일 재사용·한 번만 받기, 권한 오류 시 다운로드 폴더, 파일 잠금 재시도, 실행 확인 뒤 종료)
 npm run typecheck    # tsc --noEmit (0 오류)
 npm run build        # 타입 검사 → dist/ → 키 검사
-node scripts/check-no-secrets.mjs release/SmartBartender-3.0.3.apk release/SmartBartender-3.0.3-portable.exe   # APK·EXE 를 만든 뒤
+node scripts/check-no-secrets.mjs release/SmartBartender-3.2.0.apk release/SmartBartender-3.2.0-portable.exe   # APK·EXE 를 만든 뒤
 node ../backend/test/local-test.js                                                                             # 기준 구현(백엔드) 테스트 68개
 ```
 
