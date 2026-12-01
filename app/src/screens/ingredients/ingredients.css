@@ -145,6 +145,19 @@
   align-self: flex-start;
 }
 
+/* ───────── 편집: 도수 안내 줄 ─────────
+ * 높이 고정 — 숫자 직접 입력 칸을 둔 채 아래 버튼을 누르면 누르는 순간 도수가 저장되며 문구가 생김·바뀜.
+ * 높이가 변하면 그 아래가 밀려 누름이 빗나가므로, 두 문구를 한 칸에 겹쳐 두고 visibility 만 바꿈 (높이 = 긴 문구) */
+.ingredients-edit__abvnote {
+  display: grid;
+}
+.ingredients-edit__abvnote > * {
+  grid-area: 1 / 1;
+}
+.ingredients-edit__abvnote > .is-hidden {
+  visibility: hidden;
+}
+
 /* ───────── 편집: 남은 양 ───────── */
 .ingredients-edit__stock {
   display: flex;

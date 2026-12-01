@@ -19,6 +19,7 @@ export { EmptyState, type EmptyStateProps } from './EmptyState';
 export { ListRow, type ListRowProps } from './ListRow';
 export { Modal, Sheet, type ModalProps, type SheetProps } from './Modal';
 export { NumberStepper, type NumberStepperProps } from './NumberStepper';
+export { blockOnInvalidStepper } from './stepperGuard';
 export { Columns, Divider, Page, Row, Stack, type ColumnsProps, type PageProps, type StackProps } from './Page';
 export { PageHeader, type PageHeaderProps } from './PageHeader';
 export { ProgressBar, type ProgressBarProps } from './ProgressBar';

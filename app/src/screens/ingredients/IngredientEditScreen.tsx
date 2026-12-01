@@ -39,6 +39,7 @@ import { useHistory } from '@/store/history';
 import { useSlots } from '@/store/slots';
 import { toast } from '@/store/toast';
 import {
+  blockOnInvalidStepper,
   Button,
   Card,
   Chip,
@@ -156,6 +157,8 @@ function IngredientEditForm({ pump }: { pump: number }) {
   };
 
   const save = async () => {
+    // 도수·용량·남은 양 칸에 범위 밖 숫자가 남아 있으면 저장하지 않고 그 칸으로 (경고가 '저장했어요'에 묻히지 않게)
+    if (blockOnInvalidStepper()) return;
     const n = name.trim();
     if (!n) {
       toast('재료 이름을 입력해 주세요.', 'warning');
@@ -355,15 +358,21 @@ function IngredientEditForm({ pump }: { pump: number }) {
               unit="%"
               presets={ABV_STEPPER.presets}
             />
-            {abv > 0 ? (
-              <Text variant="caption" tone="warning">
+            {/* 안내 줄 높이 고정 — 도수 칸에 숫자를 친 채 아래 버튼을 누르면 누르는 순간(blur) 도수가 저장되며
+                이 문구가 생기거나 바뀜 → 높이가 변하면 아래 버튼이 밀려 그 누름이 빗나감.
+                두 문구를 같은 칸에 겹쳐 두고 보이기만 바꿈 → 높이는 늘 긴 쪽 (글자 크기와 상관없이) */}
+            <div className="ingredients-edit__abvnote" aria-live="polite">
+              <Text variant="caption" tone="warning" className={abv > 0 ? undefined : 'is-hidden'} aria-hidden={abv > 0 ? undefined : true}>
                 주류가 장착되면 제조 전에 성인 확인을 해요.
               </Text>
-            ) : looksAlcoholic(name, category) ? (
-              <Text variant="caption" tone="danger">
+              <Text
+                variant="caption"
+                tone="danger"
+                className={abv <= 0 && looksAlcoholic(name, category) ? undefined : 'is-hidden'}
+                aria-hidden={abv <= 0 && looksAlcoholic(name, category) ? undefined : true}>
                 술인데 도수가 0%예요. 0%로 두면 무알콜 레시피에 들어가요.
               </Text>
-            ) : null}
+            </div>
           </Section>
         </Stack>
 

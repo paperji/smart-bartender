@@ -14,7 +14,7 @@ import { haptic } from '@/platform/haptics';
 import { DEFAULT_INPUT, useDraft, useSession } from '@/store/draft';
 import { installedSlots, useSlots } from '@/store/slots';
 import { startTutorial } from '@/store/tutorial';
-import { alertMessage, Button, Columns, IconButton, Page, PageHeader, Stack } from '@/ui';
+import { alertMessage, blockOnInvalidStepper, Button, Columns, IconButton, Page, PageHeader, Stack } from '@/ui';
 
 import { ActionCard, InstalledCard, OnboardingCard } from './HomeCards';
 import { CupSection, MoodSection, PreferenceSection, SituationSection, StrengthSection, TasteSection, WeatherSection } from './HomeSections';
@@ -38,6 +38,8 @@ function HomeScreenContent() {
 
   const onGenerate = async () => {
     if (generating) return;
+    // 잔 용량 칸에 범위 밖 숫자가 남아 있으면 그 칸으로 (예전 용량으로 만들지 않게)
+    if (blockOnInvalidStepper()) return;
     if (installed.length === 0) {
       alertMessage(
         '장착된 재료가 없어요',
@@ -58,6 +60,7 @@ function HomeScreenContent() {
   /** 탐색(explore) 모드: 새 재료 1개를 장착하면 만들 수 있는 레시피 (빈 기기에서도 동작) */
   const onExplore = async () => {
     if (generating) return;
+    if (blockOnInvalidStepper()) return;
     setGenerating(true);
     haptic.press();
     try {

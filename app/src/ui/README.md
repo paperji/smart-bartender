@@ -176,6 +176,11 @@ import { Sparkles } from 'lucide-react'; // 아이콘은 lucide-react 컴포넌�
 
 ### `NumberStepper`
 `value`, `onChange`, `min`, `max`, `step`, `label`(필수, 화면 읽기용), `showLabel`, `unit`, `presets`(빠른 선택), `format`, `disabled`. v2.1 `Stepper` 와 같은 반올림(step 단위·소수 2자리).
+가운데 숫자를 누르면 키보드로 바로 입력합니다.
+- Enter·완료·스테퍼 밖 누름 = 저장, Esc·안드로이드 뒤로(APK) = 취소, 같은 스테퍼의 −/+·빠른 선택 = 친 글자를 버리고 그 값으로(누를 때 입력 칸 초점을 유지해 blur 저장이 먼저 일어나지 않음). 글자를 안 바꾸고 나가면 값 그대로. 열려 있는 동안 값이 바깥에서 바뀌면(예: '가득 채움') 친 글자를 버리고 닫음.
+- 소수 자리만 step 에 맞추고 칸에는 맞추지 않습니다 — 칸 사이 값(355ml 캔 등)도 그대로 들어갑니다.
+- min~max 밖이면 **자르지 않고** 값은 그대로 둔 채 경고 토스트 + 칸을 빨간 테두리로 열어 둡니다(그 뒤 범위가 바뀌어 범위 안이 되면 그 글자로 저장하고 닫음). 이 값을 쓰는 저장·실행 버튼은 맨 앞에서 `if (blockOnInvalidStepper()) return;` 을 부르세요(그 칸으로 초점, 경고가 다른 토스트에 묻히지 않게).
+- 글자 처리는 `stepperInput.ts`(`parseStepperInput`), 열린 범위 밖 칸 목록은 `stepperGuard.ts`, 뒤로 버튼 취소는 `lib/backCancel.ts`.
 
 ```tsx
 <NumberStepper label="잔 용량" value={input.cupMl} onChange={(cupMl) => setInput({ cupMl })} min={30} max={500} step={10} unit="ml" presets={[150, 200, 250, 300]} />

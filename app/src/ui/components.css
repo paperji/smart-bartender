@@ -257,9 +257,43 @@
 }
 .sb-stepper__btn:hover:not(:disabled) { background: var(--surface-2); }
 .sb-stepper__btn:disabled { opacity: 0.35; }
-.sb-stepper__value { flex: 1; display: flex; align-items: baseline; justify-content: center; gap: 4px; }
+/* 높이 48px 고정 (− + 버튼과 같음) — 숫자 ↔ 입력 칸을 바꿔도, 글자를 크게 키워도 줄 높이가 안 바뀜 (바로 아래 누름이 빗나가지 않게) */
+.sb-stepper__value { flex: 1; min-width: 0; height: 48px; display: flex; align-items: center; justify-content: center; gap: 4px; }
 .sb-stepper__num { font-size: var(--fs-title); font-weight: 800; }
-.sb-stepper__unit { color: var(--text-2); font-weight: 600; font-size: var(--fs-label); }
+.sb-stepper__unit { color: var(--text-2); font-weight: 600; font-size: var(--fs-label); white-space: nowrap; flex: none; }
+/* 가운데 숫자 = 누르면 직접 입력 (점선 밑줄 + 연필로 누를 수 있다는 표시) */
+.sb-stepper__edit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  min-height: 48px;
+  padding: 0 10px;
+  border: 1px dashed transparent;
+  border-radius: var(--radius-input);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: text;
+}
+.sb-stepper__edit:hover:not(:disabled) { border-color: var(--border-strong); }
+.sb-stepper__edit .sb-stepper__num { text-decoration: underline dotted var(--text-3); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.sb-stepper__pencil { color: var(--text-3); align-self: center; flex: none; }
+.sb-stepper__input {
+  flex: 0 1 6.5ch;
+  width: 6.5ch;
+  min-width: 3ch;
+  min-height: 48px;
+  padding: 0 6px;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-input);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--fs-title);
+  font-weight: 800;
+  text-align: center;
+}
+.sb-stepper__input::placeholder { color: var(--text-3); font-size: var(--fs-caption); font-weight: 600; }
+.sb-stepper__input[aria-invalid='true'] { border-color: var(--red); }
 .sb-stepper__presets { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .sb-stepper__preset {
   min-height: 36px;
