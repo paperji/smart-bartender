@@ -26,14 +26,6 @@
 |:---|:---|:---|
 | 기분 · 맛 · 도수 · 날씨를 골라요 | AI가 **지금 장착된 재료만으로** 레시피를 만들어요 | 블루투스로 보내면 펌프 4개가 양을 맞춰 섞어요 |
 
-```mermaid
-flowchart LR
-    A["📱 앱"] -- "HTTPS" --> B["🤖 AI<br/>Gemini · ChatGPT · Claude …"]
-    A -- "블루투스(BLE)" --> C["ESP32"]
-    C --> D["릴레이 → 펌프 ×4"]
-    D --> E["🍹 한 잔"]
-```
-
 ## 주요 기능
 
 - **AI 8종 중 선택** — Gemini · ChatGPT · Claude 등. 내 API 키는 내 기기에만 저장돼요.
@@ -44,11 +36,9 @@ flowchart LR
 
 ## 시작하기
 
-| | 방법 |
-|:---|:---|
-| 🌐 **웹앱** | [paperji.github.io/smart-bartender](https://paperji.github.io/smart-bartender/)를 **Chrome · Edge**로 열기 (아이폰 사파리는 블루투스 미지원) |
-| 🤖 **안드로이드** | [Releases](https://github.com/paperji/smart-bartender/releases/latest)에서 `.apk`를 받아 설치 |
-| 🪟 **Windows** | [Releases](https://github.com/paperji/smart-bartender/releases/latest)에서 `-portable.exe`를 받아 실행 (설치 없음) |
+- 🌐 **웹앱** — [paperji.github.io/smart-bartender](https://paperji.github.io/smart-bartender/)를 **Chrome · Edge**로 열기 (아이폰 사파리는 블루투스 미지원)
+- 🤖 **안드로이드** — [Releases](https://github.com/paperji/smart-bartender/releases/latest)에서 `.apk`를 받아 설치
+- 🪟 **Windows** — [Releases](https://github.com/paperji/smart-bartender/releases/latest)에서 `-portable.exe`를 받아 실행 (설치 없음)
 
 처음 켜면 데모 모드예요. 실제 기기는 **기기 탭 → 데모 모드 끄기 → 기기 검색**으로 연결해요.
 
