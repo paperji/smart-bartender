@@ -17,6 +17,7 @@ from openpyxl.styles import Alignment
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bom_data import (HW, SRC_XLSX, SRC_MD_REL, DM, CAT_ORDER, load_cfg, build_items, vendor_group, order_sheet, copy_sheet,  # noqa: E402
                       ledger, orders, plan_diff, bought_in, purchase_total, line_amount,
+                      first_semester, short_name, semester_md, S1_ITEMS,
                       f_title, f_sub, f_body, f_bold, f_grey, f_link, f_sec, fill_row, fill_buy, fill_done, fill_none,
                       fill_total, fill_input, wrap, center, NUM, put, header, widths)
 
@@ -173,6 +174,7 @@ wbud = wb.create_sheet("예산")
 put(wbud, 1, 1, "예산 — 두 기준 비교 (2학기 금액은 VAT 포함)", f_title, b=False, align=Alignment())
 put(wbud, 2, 1, f"작성 {DATE}. 노란 칸은 확인한 값으로 고치는 칸입니다. 기준별 자세한 예산은 각 기준 BOM의 '예산' 시트.", f_sub, b=False, align=Alignment())
 s_b = src["예산"]
+S1 = first_semester(src)
 r = 4
 put(wbud, r, 1, "A. 1학기(캡스톤디자인Ⅰ) 실습비 집행 — 결과보고서 정산서 기준", f_sec, b=False)
 r += 1
@@ -216,7 +218,7 @@ R_BALL = r
 put(wbud, r, 1, "2학기 전체 (이미 결제 + 앞으로)", f_bold, fill_total)
 put(wbud, r, 2, f"=B{R_B1}+B{R_B2}+B{R_BS}+B{R_B3}", f_bold, fill_total, NUM)
 put(wbud, r, 3, f"=C{R_B1}+C{R_B2}+C{R_BS}+C{R_B3}", f_bold, fill_total, NUM)
-put(wbud, r, 4, "선택 구매·공구 구매·가격 미확인 품목 제외 · 배송비 포함")
+put(wbud, r, 4, "선택 구매·가격 미확인 품목 제외 · 공구·소모품은 산 것만 포함 · 배송비 포함")
 for ex in VS.get("budget_extra", []):
     r += 1
     same = any(e["label"] == ex["label"] for e in VN.get("budget_extra", []))
@@ -254,6 +256,23 @@ put(wbud, r, 1, "남는 돈")
 put(wbud, r, 2, f"=B{R_F}-B{R_BALL}", f_bold, None, NUM)
 put(wbud, r, 3, f"=B{R_F}-C{R_BALL}", f_bold, None, NUM)
 put(wbud, r, 4, f'=IF(B{R_F2}="","실습비가 아직 입력되지 않음","")')
+r += 2
+put(wbud, r, 1, "D. 학기별로 실제 쓴 돈 (1학기 · 2학기 · 합계 — 두 기준 같음)", f_sec, b=False)
+r += 1
+header(wbud, r, ["학기", "실제 지출(원)", "", "내역"])
+r += 1
+R_S1 = r
+put(wbud, r, 1, "1학기 (학교 지원 실습비 집행)")
+put(wbud, r, 2, "=B9", f_body, None, NUM)
+put(wbud, r, 4, f"위 A — 지원 {S1['support']:,}원 중 집행 · " + " · ".join(f"{lab} {amt:,}원" for lab, amt in S1["rows"]) + f" ({S1_ITEMS})")
+r += 1
+put(wbud, r, 1, "2학기 (이미 결제한 것)")
+put(wbud, r, 2, f"=B{R_B1}", f_body, None, NUM)
+put(wbud, r, 4, "위 B — " + " · ".join(f"{short_name(s_['name'])} {s_['amount']:,}원" for s_ in OD))
+r += 1
+put(wbud, r, 1, "1·2학기 합계", f_bold, fill_total)
+put(wbud, r, 2, f"=B{R_S1}+B{R_S1 + 1}", f_bold, fill_total, NUM)
+put(wbud, r, 4, "앞으로 살 것·환불 예정은 넣지 않음")
 widths(wbud, [50, 16, 16, 90])
 
 # ================================================================ 주문_링크 (두 기준 수량)
@@ -294,7 +313,7 @@ put(wsum, 1, 1, "통합 BOM — 납땜 기준 · 무납땜 기준 비교 · 사�
 put(wsum, 2, 1, f"팀 홍당무 · 작성 {DATE} · 원본 BOM(2026-11-06)은 research/BOM_원본_20261106.xlsx 로 보관. 기준별 자세한 BOM: BOM_납땜기준.xlsx · BOM_무납땜기준.xlsx", f_sub, b=False, align=Alignment())
 r = 4
 put(wsum, r, 1, "이 파일은", f_sec, b=False)
-intro = ["**2026-11-11 팀은 무납땜 기준으로 부품을 모두 샀습니다**(디바이스마트 35품목 · 다이소 6품목 — 지출_완료 시트에 부품별). 무납땜 열의 '앞으로 살 것'은 0이고, 납땜 열은 '지금 납땜 기준으로 바꾸면 더 사야 할 것'입니다.",
+intro = ["**2026-11-11 팀은 무납땜 기준으로 부품을 모두 샀습니다**(디바이스마트 35품목 · 다이소 6품목 — 지출_완료 시트에 부품별). 무납땜 열의 '앞으로 살 것'은 0이고, 납땜 열은 '지금 납땜 기준으로 바꾸면 더 사야 할 것'입니다. 만들면서 더 산 공구·소모품·식용색소(다이소·쿠팡, 날짜 기록 없음)도 '이미 결제한 것'에 들어 있습니다(지출_완료 시트 끝).",
          "두 기준(납땜 = 인두기로 원래 설계대로, 무납땜 = 레버 커넥터·선 달린 부품)을 한 표로 비교한 통합판입니다. 부품마다 '적용'(공통 / 납땜 기준만 / 무납땜 기준만)과 기준별 필요·구매 수량이 있습니다.",
          "주문할 때는 '주문_링크' 시트를 보세요 — 앞으로 살 부품을 구매처별로 모았고(이미 산 것은 아래 '☑ 이미 산 것' 구획), 링크를 누르면 상품 페이지가 열립니다.",
          "학교 물품구매의뢰서 양식(VAT 별도)은 기준별 BOM의 '추가구매_의뢰서용' 시트에 있습니다.",
@@ -312,12 +331,25 @@ for lab, a, b_, note in [
     ("  └ 디바이스마트 배송비 (66,000원 미만일 때)", f"=예산!B{R_BS}", f"=예산!C{R_BS}", "2,700원(조사값, VAT 포함)"),
     ("앞으로 ② 다이소·편의점 등 (가격 아는 것만)", f"=BOM_전체!M{R_ETC}", f"=BOM_전체!N{R_ETC}", "가격 미확인: " + (" · ".join(sorted({row['id'] for row in buy if vendor_group(row['x']) != DM and not isinstance(row['x']['unitPriceKRW'], (int, float))})) or "없음")),
     ("이미 결제한 것", f"=지출_완료!F{R_SP}", f"=지출_완료!F{R_SP}", " · ".join(o["name"] for o in OD) + " — 실제로 쓴 돈이라 두 기준 같음"),
-    ("2학기 전체", f"=예산!B{R_BALL}", f"=예산!C{R_BALL}", "선택 구매·공구 구매 제외 · 디바이스마트 주문액이 66,000원 미만이면 배송비 2,700원 포함"),
+    ("2학기 전체", f"=예산!B{R_BALL}", f"=예산!C{R_BALL}", "선택 구매 제외 · 공구·소모품은 산 것만 포함 · 디바이스마트 주문액이 66,000원 미만이면 배송비 2,700원 포함"),
 ]:
     r += 1
     put(wsum, r, 1, lab, f_bold if "전체" in lab else f_body)
     put(wsum, r, 2, a, f_bold, None, NUM)
     put(wsum, r, 3, b_, f_bold, None, NUM)
+    put(wsum, r, 4, note)
+r += 2
+put(wsum, r, 1, "학기별로 실제 쓴 돈 (1학기 · 2학기 따로, 합계 같이 — 두 기준 같음)", f_sec, b=False)
+r += 1
+header(wsum, r, ["학기", "실제 지출(원)", "", "내역"])
+for lab, val, note in [
+    ("1학기 (학교 지원 실습비 집행)", "=예산!B9", f"지원 {S1['support']:,}원 중 집행(잔액 {S1['left']:,}원) — " + " · ".join(f"{l_} {a_:,}원" for l_, a_ in S1["rows"]) + f" ({S1_ITEMS})"),
+    ("2학기 (이미 결제한 것)", f"=지출_완료!F{R_SP}", " · ".join(f"{short_name(o['name'])} {o['amount']:,}원" for o in OD)),
+    ("1·2학기 합계", f"=예산!B9+지출_완료!F{R_SP}", "앞으로 살 것·환불 예정은 넣지 않음"),
+]:
+    r += 1
+    put(wsum, r, 1, lab, f_bold if "합계" in lab else f_body)
+    put(wsum, r, 2, val, f_bold, None, NUM)
     put(wsum, r, 4, note)
 r += 2
 put(wsum, r, 1, "두 기준에서 달라지는 부품", f_sec, b=False)
@@ -395,7 +427,7 @@ A("")
 A("## 0. 한눈에 보기")
 A("")
 if cfg.get("purchases"):
-    A("> **2026-11-11 팀은 무납땜 기준으로 부품을 모두 샀습니다**(디바이스마트 35품목 · 다이소 6품목, 4장). 무납땜의 '앞으로 살 것'은 0원이고, 납땜 열은 '지금 납땜 기준으로 바꾸면 더 사야 할 것'입니다.")
+    A("> **2026-11-11 팀은 무납땜 기준으로 부품을 모두 샀습니다**(디바이스마트 35품목 · 다이소 6품목, 4장). 무납땜의 '앞으로 살 것'은 0원이고, 납땜 열은 '지금 납땜 기준으로 바꾸면 더 사야 할 것'입니다. 만들면서 더 산 공구·소모품·식용색소(다이소·쿠팡, 날짜 기록 없음)도 '이미 결제한 것'에 들어 있습니다(4장).")
     A("")
 A("| 항목 | 납땜 기준 | 무납땜 기준 | 비고 |")
 A("|---|---:|---:|---|")
@@ -406,10 +438,13 @@ if ss or sn:
     A(f"| └ 디바이스마트 배송비 | {ss:,}원 | {sn:,}원 | 주문액 66,000원 미만일 때 {DM_SHIP:,}원(조사값) |")
 A(f"| 앞으로 ② 다이소·편의점 등 | {es:,}원 ({nes}품목) | {en:,}원 ({nen}품목) | 가격 아는 것만 |")
 A(f"| 이미 결제한 것 | {spent:,}원 | {spent:,}원 | " + " · ".join(f"{o['name']} {o['amount']:,}원" for o in OD) + " |")
-A(f"| **2학기 전체** | **{spent + ds + ss + es:,}원** | **{spent + dn + sn + en:,}원** | 선택 구매·공구 구매 제외 · 배송비 포함 |")
+A(f"| **2학기 전체** | **{spent + ds + ss + es:,}원** | **{spent + dn + sn + en:,}원** | 선택 구매 제외 · 공구·소모품은 산 것만 포함 · 배송비 포함 |")
 if rf:
     A("")
     A("환불 예정(합계 미포함): " + " · ".join(f"{s_['name']} {s_['amount']:,}원" for s_ in rf))
+A("")
+for line in semester_md(S1, OD, spent):
+    A(line)
 A("")
 A("- **납땜 기준**: 원래 설계 그대로 인두기로 납땜(학교 실습실 공구 대여). 제작: [`guide/제작가이드_납땜기준.md`](guide/제작가이드_납땜기준.md)")
 A("- **무납땜 기준**: 레버 커넥터·선 달린 스위치·인라인 퓨즈로 집에서 조립. 제작: [`guide/제작가이드_무납땜기준.md`](guide/제작가이드_무납땜기준.md)")
@@ -441,7 +476,8 @@ for gname in (DM, "다이소", "기타"):
 A("")
 A(f"## 3. 전체 BOM ({len(rows)}개 항목, 분류별)")
 A("")
-A("필요·구매 = 납땜 기준 / 무납땜 기준. 단가는 VAT 포함. 상태가 두 기준에서 같으면 하나만 적었습니다.")
+A("필요·구매 = 납땜 기준 / 무납땜 기준. 단가는 VAT 포함. 상태가 두 기준에서 같으면 하나만 적었습니다. "
+  "공구 니퍼 P50 · 글루건 P51 · 스텝드릴 P53은 BOM 제품과 다른 제품을 샀습니다 — 단가·링크 칸은 BOM 제품 조사값이고, 실제 결제액은 상태 칸의 '지출'과 4장에 있습니다.")
 for cat in CAT_ORDER:
     g = [row for row in rows if row["x"]["category"] == cat]
     if not g:
@@ -453,8 +489,8 @@ for cat in CAT_ORDER:
     A("|---|---|---|---:|---:|---:|---:|---|---|")
     for row in g:
         x, s, n = row["x"], row["s"], row["n"]
-        st_s = s["_status"] if s else "해당 없음"
-        st_n = n["_status"] if n else "해당 없음"
+        st_s = (s["_status"] + (f" · 지출 {s['spent']:,}원" if s.get("spent") else "")) if s else "해당 없음"
+        st_n = (n["_status"] + (f" · 지출 {n['spent']:,}원" if n.get("spent") else "")) if n else "해당 없음"
         st = st_s if st_s == st_n else f"{st_s} / {st_n}"
         A(f"| {row['id']} | {cell(x['name'])} | {row['scope']} | {need(s) if s else 0} / {need(n) if n else 0} | {x['qtyOwned']} | {tobuy(s)} / {tobuy(n)} | "
           f"{won(x['unitPriceKRW'])} | {cell(st)} | {cell((x.get('vendor') or '') + (' · ' + link(x) if link(x) else ''))} |")
@@ -467,6 +503,11 @@ for o in OD:
     A(f"| {o['date']} | {cell(o['name'])} | {o['vendor']} | {o['qty']} | {o['amount']:,} | {cell(o['status'])} |")
 A(f"| | **합계** | | | **{spent:,}** | |")
 A("")
+grouped = [o for o in OD if o.get("items")]   # 품목별로 적은 지출(같은 order)을 한 주문으로 묶은 것 — 품목별 금액
+for o in grouped:
+    A(f"- **{cell(o['name'])}** 품목별 ({o['date']}): " + " · ".join(f"{cell(n)} {a:,}원" for n, a in o["items"]))
+if grouped:
+    A("")
 for p in cfg.get("purchases", []):
     ex = p["vat"] == "ex"
     A(f"### {p['title']} ({p['date']}) — 무납땜 BOM 계획 대비")

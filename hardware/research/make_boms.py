@@ -18,6 +18,7 @@ from openpyxl.styles import Alignment, Font
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bom_data import (HW, SRC_XLSX, SRC_MD_REL, DM, CAT_ORDER, FONT, load_cfg, build_items, vendor_group, order_sheet, copy_sheet,  # noqa: E402
                       ledger, orders, plan_diff, bought_in, purchase_total, line_amount, unit_inc,
+                      first_semester, short_name, semester_md, S1_ITEMS,
                       f_title, f_sub, f_head, f_body, f_bold, f_grey, f_link, f_sec, fill_head, fill_row, fill_buy,
                       fill_done, fill_none, fill_total, fill_input, border, wrap, center, NUM, put, header, widths)
 
@@ -221,6 +222,7 @@ put(wbud, 1, 1, f"예산 — 1학기 집행 · 2학기 지출 완료 · 앞으�
 put(wbud, 2, 1, f"작성 {DATE}. 노란 칸은 확인한 값으로 고치는 칸입니다(고치면 아래 판단이 자동으로 다시 계산됨). "
                 "2학기 금액은 VAT 포함(보수적).", f_sub, b=False, align=Alignment())
 s_b = src["예산"]
+S1 = first_semester(src)
 r = 4
 put(wbud, r, 1, "A. 1학기(캡스톤디자인Ⅰ) 실습비 집행 — 결과보고서 정산서 기준", f_sec, b=False)
 r += 1
@@ -274,7 +276,7 @@ r += 1
 R_ALL = r
 put(wbud, r, 1, "2학기 전체 (B 지출 완료 + C 앞으로 살 것)", f_bold, fill_total)
 put(wbud, r, 2, f"=B{R_B_SP}+B{R_C}", f_bold, fill_total, NUM)
-put(wbud, r, 5, "선택 구매(③④⑤)와 공구 구매는 넣지 않음")
+put(wbud, r, 5, "선택 구매(③④⑤)와 아래 '(공구 직접 구매)' 줄은 넣지 않음 · 이미 산 공구·소모품은 B(지출 완료)에 들어 있음")
 r += 1
 put(wbud, r, 1, "③ 선택 업그레이드 (선택_업그레이드 시트)")
 put(wbud, r, 2, "=선택_업그레이드!H11", f_body, None, NUM)
@@ -330,6 +332,23 @@ put(wbud, r, 1, "앞으로 살 것만 (이미 결제한 돈은 개인·다른 �
 put(wbud, r, 2, f"=B{R_C}", f_body, None, NUM)
 put(wbud, r, 3, f"=B{R_F}-B{r}", f_body, None, NUM)
 put(wbud, r, 5, f'=IF(C{r}>=0,"재원 합계 안에서 가능","재원 합계 초과")')
+r += 2
+put(wbud, r, 1, "E. 학기별로 실제 쓴 돈 (1학기 · 2학기 · 합계)", f_sec, b=False)
+r += 1
+header(wbud, r, ["학기", "실제 지출(원)", "", "", "내역"])
+r += 1
+R_S1 = r
+put(wbud, r, 1, "1학기 (학교 지원 실습비 집행)")
+put(wbud, r, 2, "=B9", f_body, None, NUM)
+put(wbud, r, 5, f"위 A — 지원 {S1['support']:,}원 중 집행 · " + " · ".join(f"{lab} {amt:,}원" for lab, amt in S1["rows"]) + f" ({S1_ITEMS})")
+r += 1
+put(wbud, r, 1, "2학기 (이미 결제한 것)")
+put(wbud, r, 2, f"=B{R_B_SP}", f_body, None, NUM)
+put(wbud, r, 5, "위 B — " + " · ".join(f"{short_name(s['name'])} {s['amount']:,}원" for s in OD))
+r += 1
+put(wbud, r, 1, "1·2학기 합계", f_bold, fill_total)
+put(wbud, r, 2, f"=B{R_S1}+B{R_S1 + 1}", f_bold, fill_total, NUM)
+put(wbud, r, 5, "앞으로 살 것·환불 예정은 넣지 않음")
 widths(wbud, [52, 14, 18, 4, 90])
 
 # ================================================================ 주문_링크 (요약 다음)
@@ -378,12 +397,25 @@ summary_rows = [
     ("앞으로 살 것 ② 다이소·철물점·기타 (가격 아는 것만)", f"=BOM_전체!J{R_ETC}", "작성 시점 가격 미확인: " + (" · ".join(x["id"] for x in etc if not isinstance(x["unitPriceKRW"], (int, float))) or "없음")),
     ("앞으로 살 것 합계 (① + 배송비 + ②)", f"=예산!B{R_C}", "디바이스마트 주문액이 66,000원 미만이면 배송비 2,700원 포함"),
     ("이미 결제한 것 (지출_완료 시트)", f"=지출_완료!F{R_SP}", " · ".join(f"{s['name']}" for s in OD)),
-    ("2학기 전체 (이미 결제 + 앞으로)", f"=예산!B{R_ALL}", "선택 구매·공구 구매 제외"),
+    ("2학기 전체 (이미 결제 + 앞으로)", f"=예산!B{R_ALL}", "선택 구매 제외 · 공구·소모품은 산 것만 포함"),
     ("환불 예정 (합계 미포함)", f"=SUM(지출_완료!F{R_SP + 4}:F{R_SP + 3 + max(1, len(rf))})", " · ".join(s["name"] for s in rf)),
 ]
 for lab, val, note in summary_rows:
     r += 1
     put(wsum, r, 1, lab, f_bold if "합계" in lab or "전체" in lab else f_body)
+    put(wsum, r, 2, val, f_bold, None, NUM)
+    put(wsum, r, 3, note)
+r += 2
+put(wsum, r, 1, "학기별로 실제 쓴 돈 (1학기 · 2학기 따로, 합계 같이)", f_sec, b=False)
+r += 1
+header(wsum, r, ["학기", "실제 지출(원)", "내역"])
+for lab, val, note in [
+    ("1학기 (학교 지원 실습비 집행)", "=예산!B9", f"지원 {S1['support']:,}원 중 집행(잔액 {S1['left']:,}원) — " + " · ".join(f"{l_} {a_:,}원" for l_, a_ in S1["rows"]) + f" ({S1_ITEMS})"),
+    ("2학기 (이미 결제한 것)", f"=지출_완료!F{R_SP}", " · ".join(f"{short_name(s['name'])} {s['amount']:,}원" for s in OD)),
+    ("1·2학기 합계", f"=예산!B9+지출_완료!F{R_SP}", "앞으로 살 것·환불 예정은 넣지 않음"),
+]:
+    r += 1
+    put(wsum, r, 1, lab, f_bold if "합계" in lab else f_body)
     put(wsum, r, 2, val, f_bold, None, NUM)
     put(wsum, r, 3, note)
 r += 2
@@ -453,7 +485,10 @@ else:
 A(f"- **이미 결제한 것: {spent_sum:,}원** — " + " · ".join(f"{s['name']} {s['amount']:,}원" for s in OD))
 if rf:
     A("- 환불 예정(합계 미포함): " + " · ".join(f"{s['name']} {s['amount']:,}원 ({s['status']})" for s in rf))
-A(f"- 2학기 전체(이미 결제 + 앞으로 살 것" + (" + 배송비" if dm_ship else "") + f"): **{spent_sum + future:,}원** (선택 구매·공구 구매·가격 미확인 품목 제외)")
+A(f"- 2학기 전체(이미 결제 + 앞으로 살 것" + (" + 배송비" if dm_ship else "") + f"): **{spent_sum + future:,}원** (선택 구매·가격 미확인 품목 제외 · 공구·소모품은 산 것만 포함)")
+A("")
+for line in semester_md(S1, OD, spent_sum):
+    A(line)
 A("")
 A("## 1. 원본 BOM에서 바뀐 점")
 A("")
@@ -471,7 +506,7 @@ if V.get("joints"):
 sec = 3 if V.get("joints") else 2
 A(f"## {sec}. 전체 BOM ({len(items)}개 항목, 분류별)")
 A("")
-A("구매 = 추가로 사야 할 수량, 금액 = 구매 × 단가(VAT 포함). 상태: 구매 필요 · 보유 · 주문 완료 · 구매 완료 · 학교 대여 · 불필요 · 선택 · 미사용.")
+A("구매 = 추가로 사야 할 수량, 금액 = 구매 × 단가(VAT 포함). 상태: 구매 필요 · 보유 · 주문 완료 · 구매 완료 · 일부 구매 · 학교 대여 · 불필요 · 선택 · 미사용.")
 A("")
 for cat in CAT_ORDER:
     g = [x for x in items if x["category"] == cat]
@@ -553,7 +588,7 @@ A(f"## {sec}. 예산 요약")
 A("")
 A("| 구분 | 금액(원) | 비고 |")
 A("|---|---:|---|")
-A("| 1학기 실습비 지원 / 집행 / 잔액 | 200,000 / 161,400 / 38,600 | 결과보고서 정산서 기준. 잔액 이월 여부 확인 필요 |")
+A(f"| 1학기 실습비(학교 지원) 지원 / 집행 / 잔액 | {S1['support']:,} / {S1['spent']:,} / {S1['left']:,} | 결과보고서 정산서 기준. 잔액 이월 여부 확인 필요 |")
 A("| 경진대회 예선 참가 지원금 | 50,000 | 받았는지·사용 기한 확인 필요 |")
 A("| 캡스톤디자인Ⅱ 실습비 | 확인 필요 | 1학기는 200,000원 |")
 A(f"| 2학기 이미 결제 | {spent_sum:,} | " + " · ".join(s["name"] for s in OD) + " |")
@@ -561,7 +596,8 @@ A(f"| 2학기 앞으로 ① 디바이스마트 | {dm_inc:,} | VAT 포함 (VAT �
 if dm_ship:
     A(f"| └ 디바이스마트 배송비 | {dm_ship:,} | 주문액 66,000원 미만(조사값) |")
 A(f"| 2학기 앞으로 ② 다이소·철물점·기타 | {etc_known:,} | 가격 미확인 품목 제외 |")
-A(f"| **2학기 전체** | **{spent_sum + future:,}** | 선택 구매·공구 구매 제외" + (" · 배송비 포함" if dm_ship else "") + " |")
+A(f"| **2학기 전체** | **{spent_sum + future:,}** | 선택 구매 제외 · 공구·소모품은 산 것만 포함" + (" · 배송비 포함" if dm_ship else "") + " |")
+A(f"| **1·2학기 실제 지출 합계** | **{S1['spent'] + spent_sum:,}** | 1학기 집행 {S1['spent']:,} + 2학기 이미 결제 {spent_sum:,} (앞으로 살 것·환불 예정 제외) |")
 for extra in V.get("budget_extra", []):
     A(f"| {extra['label']} | {won(extra['amount'])} | {extra['note']} |")
 A("")

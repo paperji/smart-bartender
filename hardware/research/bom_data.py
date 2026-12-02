@@ -161,10 +161,43 @@ def plan_diff(x, title=None):
     return " · ".join(d) or "BOM 계획과 같음"
 
 
+# ---------------------------------------------------------------- 직접 적은 지출 (cfg["spent"])
+# 주문·영수증 하나 = 한 줄(금액은 VAT 포함 결제액, bomId는 그 부품 — 없으면 null). 부품 수량·단가는 건드리지 않으므로
+# 상태·보유 수량은 changes에서 따로 고친다. 같은 "order"(주문 이름)를 가진 줄은 장부에는 품목별로, 요약(orders)에는 한 주문으로 나온다.
+# 장부·요약은 날짜(MM-DD) 순서(같은 날짜는 적은 순서 그대로)이고, date가 null이면 '날짜 기록 없음'으로 적어 맨 끝에 둔다.
+NO_DATE = "날짜 기록 없음"
+
+
+def _by_date(blocks):
+    """[(날짜 또는 None, [줄…])] → 날짜 순으로 펼친 줄 목록 (날짜 기록 없는 묶음은 맨 끝)."""
+    return [r for _, rows in sorted(blocks, key=lambda b: (b[0] is None, b[0] or "")) for r in rows]
+
+
+def _spent_groups(cfg):
+    """직접 적은 지출을 주문 단위로 묶음 — [[지출 줄…]] (order가 같으면 한 묶음, 아니면 한 줄씩)."""
+    out, grp = [], {}
+    for s in cfg["spent"]:
+        g = s.get("order")
+        if g and g in grp:
+            grp[g].append(s)
+            continue
+        out.append([s])
+        if g:
+            grp[g] = out[-1]
+    return out
+
+
+def _spent_row(s):
+    r = {k: v for k, v in s.items() if k != "order"}
+    r["date"] = s.get("date") or NO_DATE
+    return r
+
+
 def ledger(cfg):
-    """지출 장부 — 직접 적은 지출(cfg['spent']) + 구매 기록을 부품 줄·배송비 줄로 펼친 것."""
-    rows = [dict(s) for s in cfg["spent"]]
+    """지출 장부 — 직접 적은 지출(cfg['spent']) + 구매 기록을 부품 줄·배송비 줄로 펼친 것 (날짜 순, 날짜 기록 없는 것은 맨 끝)."""
+    blocks = [(g[0].get("date"), [_spent_row(s) for s in g]) for g in _spent_groups(cfg)]
     for p in cfg.get("purchases", []):
+        rows = []
         for ln in p["lines"]:
             unit_txt = f"단가 {ln['unit']:,}원(VAT {'별도' if p['vat'] == 'ex' else '포함'})"
             rows.append({"date": p["date"], "name": ln["name"], "vendor": p["vendor"], "qty": str(ln["qty"]), "amount": line_amount(ln, p),
@@ -172,17 +205,56 @@ def ledger(cfg):
         if p.get("shipping"):
             rows.append({"date": p["date"], "name": "배송비", "vendor": p["vendor"], "qty": "", "amount": p["shipping"],
                          "status": p["status"], "bomId": None, "note": p.get("shippingNote")})
-    return rows
+        blocks.append((p["date"], rows))
+    return _by_date(blocks)
 
 
 def orders(cfg):
-    """주문 단위 요약 — 직접 적은 지출 한 줄씩 + 구매 기록 한 건씩."""
-    out = [{"date": s["date"], "name": s["name"], "vendor": s["vendor"], "qty": s["qty"], "amount": s["amount"],
-            "status": s["status"], "note": s.get("note")} for s in cfg["spent"]]
+    """주문 단위 요약 — 직접 적은 지출 한 줄씩(같은 order는 한 줄 · items에 품목별 금액) + 구매 기록 한 건씩 (날짜 순, 날짜 기록 없는 것은 맨 끝)."""
+    blocks = []
+    for g in _spent_groups(cfg):
+        s = g[0]
+        o = {"date": s.get("date") or NO_DATE, "name": s["name"], "vendor": s["vendor"], "qty": s["qty"], "amount": s["amount"],
+             "status": s["status"], "note": s.get("note")}
+        if s.get("order"):
+            o.update(name=s["order"], qty=f"{len(g)}품목", amount=sum(x["amount"] for x in g), items=[(x["name"], x["amount"]) for x in g],
+                     note=" · ".join(f"{x['name']} {x['amount']:,}원" for x in g))
+        blocks.append((s.get("date"), [o]))
     for p in cfg.get("purchases", []):
-        out.append({"date": p["date"], "name": p["title"], "vendor": p["vendor"], "qty": f"{len(p['lines'])}품목",
-                    "amount": purchase_total(p), "status": p["status"], "note": p.get("note")})
-    return out
+        blocks.append((p["date"], [{"date": p["date"], "name": p["title"], "vendor": p["vendor"], "qty": f"{len(p['lines'])}품목",
+                                    "amount": purchase_total(p), "status": p["status"], "note": p.get("note")}]))
+    return _by_date(blocks)
+
+
+S1_ITEMS = "ESP32·릴레이·펌프·체크밸브·튜브 등"
+
+
+def first_semester(src):
+    """1학기(캡스톤디자인Ⅰ) 학교 지원 실습비 — 원본 엑셀 '예산' 시트 6행(지원 금액)·7~8행(두 차례 물품구매의뢰서)."""
+    s_b = src["예산"]
+    rows = [(s_b.cell(k, 1).value, s_b.cell(k, 2).value) for k in (7, 8)]
+    spent = sum(a for _, a in rows)
+    support = s_b.cell(6, 2).value
+    return {"support": support, "rows": rows, "spent": spent, "left": support - spent}
+
+
+def short_name(name):
+    """지출 장부 주문 이름에서 괄호 설명을 뺀 짧은 이름."""
+    return name.split(" (")[0]
+
+
+def semester_md(s1, od, spent2):
+    """학기별로 실제 쓴 돈 — md 표(1학기 · 2학기 · 합계)."""
+    return [
+        "**학기별로 실제 쓴 돈** (1학기·2학기를 따로 두고 합계를 같이 적음 — 앞으로 살 것·환불 예정은 넣지 않음)",
+        "",
+        "| 학기 | 실제 지출 | 내역 |",
+        "|---|---:|---|",
+        f"| 1학기 (학교 지원 실습비) | {s1['spent']:,}원 | 지원 {s1['support']:,}원 중 집행(잔액 {s1['left']:,}원) — "
+        + " · ".join(f"{lab} {amt:,}원" for lab, amt in s1["rows"]) + f" ({S1_ITEMS}) |",
+        f"| 2학기 | {spent2:,}원 | " + " · ".join(f"{short_name(o['name'])} {o['amount']:,}원" for o in od) + " |",
+        f"| **1·2학기 합계** | **{s1['spent'] + spent2:,}원** | 1학기 {s1['spent']:,}원 + 2학기 {spent2:,}원 |",
+    ]
 
 
 def build_items(cfg, var, src, warn=True):
