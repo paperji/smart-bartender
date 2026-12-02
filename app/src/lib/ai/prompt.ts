@@ -40,7 +40,7 @@ export const SYSTEM_PROMPT = `당신은 AI 스마트 바텐더 기기의 전속 
    "거절(다른 추천 요청)"으로 표시된 레시피와 "같은 재료 조합"은 절대 다시 내지 마세요(재료를 하나 이상 바꾸세요).
 9. ingredients 순서 = 붓는 순서: 술·리큐르·시럽 → 주스·유제품 → 탄산은 마지막.
 10. suggestions(0~3개): add_ingredient(미장착 재료 장착 유도, ingredient 에 재료명) · substitute · low_stock(pump 번호 포함) · info. 이미 장착된 재료는 add_ingredient 로 제안하지 마세요.
-11. name: 창의적인 한국어 이름(15자 이내). nameEn: 영어 이름(없으면 빈 문자열). description: 한 문장. reason: 입력한 기분·날씨·상황·맛을 구체적으로 언급하며 2~3문장, 따뜻한 존댓말. garnish·tips 는 짧게.
+11. name: 칵테일 바 메뉴판에 어울리는 세련된 한국어 이름(2~3단어, 15자 이내). 장착된 재료 이름을 그대로 쓰지 마세요(특히 '핑크물'·'오렌지주스'처럼 물·워터·주스·즙·시럽이 붙은 이름이나 사용자가 붙인 이름) — 재료의 색·맛·향은 '로즈'·'골드'·'에메랄드'·'시트러스'처럼 분위기 있는 말로 바꾸세요. 같은 낱말이나 같은 색을 두 번 쓰지 말고, 기분 단어('설레는'·'피곤한')를 그대로 붙이기보다 그 기분이 떠오르는 장면(노을·달빛·첫눈·바닷바람 등)으로 표현하세요. 좋은 예: '로즈 문라이트', '골든 아워 피즈', '에메랄드 브리즈', '첫눈 오는 밤'. 나쁜 예: '핑크 문 핑크물 쿨러'(재료 이름·같은 말 반복), '차분한 핑크물빛'(재료 이름), '레인보우 파티 워터'(재료 종류 이름). 예는 느낌만 참고하고 그대로 베끼지 말고, 이번 한 잔의 색·맛·분위기에 맞게 새로 지으세요(끝에 에이드·피즈·쿨러·하이볼 같은 음료 종류를 붙여도 좋아요). nameEn: name 과 같은 뜻의 자연스러운 영어 이름(없으면 빈 문자열). description: 한 문장. reason: 입력한 기분·날씨·상황·맛을 구체적으로 언급하며 2~3문장, 따뜻한 존댓말. garnish·tips 는 짧게.
 12. flavor: 0~5 정수(strength 는 도수 체감). estimatedAbv: 위 공식으로 계산(소수 1자리).
 13. 장착된 재료가 없거나 쓸 수 있는 재료가 없으면 recipe.ingredients 를 빈 배열로 두세요.
 
@@ -161,7 +161,7 @@ export function buildResponseSchema(req: RecipeRequest) {
       recipe: {
         type: 'object',
         properties: {
-          name: { type: 'string', description: '창의적인 한국어 음료/칵테일 이름 (15자 이내)' },
+          name: { type: 'string', description: '세련된 한국어 음료/칵테일 이름 (2~3단어, 15자 이내, 재료 이름·같은 낱말 반복 없이)' },
           nameEn: { type: 'string' },
           description: { type: 'string' },
           reason: { type: 'string' },

@@ -36,6 +36,7 @@ import { clampCup, cleanText, noMixerMessage, normalizeRecipe, RecipeError, STRE
 import { offlineRecipe } from './offline';
 import { offlineExplore } from './offline-explore';
 import { excludedByPreference, preferenceExcludedPumps } from './preference';
+import { polishAiRecipeName } from './recipeName';
 import { providerOf, type AiProviderId } from './providers';
 
 export { AI_TIMEOUT_MS } from './aiCommon';
@@ -282,7 +283,8 @@ export async function generateRecipe(opts: GenerateOptions): Promise<RecipeResul
     if (raw.recipe != null && !(mode === 'explore' && exploreOnly)) {
       try {
         const n = normalizeRecipe(raw.recipe, ctx);
-        recipe = n.recipe;
+        // AI 이름에 재료 이름('핑크물')이 그대로 들어갔거나 같은 낱말이 겹치면 앱이 다시 지음
+        recipe = source === 'direct' ? polishAiRecipeName(n.recipe, req) : n.recipe;
         warnings.push(...n.warnings);
       } catch (e) {
         if (mode === 'normal') throw e;

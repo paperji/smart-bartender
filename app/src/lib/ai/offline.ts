@@ -13,6 +13,7 @@ import { profileOf, type FlavorProfile } from '../presets';
 import type { HistoryHint, IngredientInfo, RecipeRequest, Suggestion } from '../types';
 import { nameKey } from './explore';
 import { preferenceExcludedPumps } from './preference';
+import { recipeName } from './recipeName';
 
 /** 술이 없어 무알콜로 만든 경우, 성인 확인 전 안내 (술 장착 권유 없이 — SPEC §3.2 예시 문장, 백엔드 fallback NO_ALCOHOL_INFO 와 같음) */
 export const OFFLINE_NO_ALCOHOL_INFO = '장착된 주류가 없어 무알콜로 만들었어요.';
@@ -251,46 +252,22 @@ function buildOfflineRecipe(req: RecipeRequest, variation: number, attempt: numb
   // ── 이름·설명·이유 ──
   const main = [...parts].sort((a, b) => b.ml - a.ml).find((p) => !(p.s.info.abv > 0)) ?? parts[0];
   const mainWord = main ? shortName(main.s.info.name) : '하우스';
-  const adj = has(moods, '행복')
-    ? '선샤인'
-    : has(moods, '설렘')
-      ? '핑크 문'
-      : has(moods, '피곤')
-        ? '리프레시'
-        : has(moods, '스트레스')
-          ? '쿨 다운'
-          : has(moods, '우울')
-            ? '블루 스카이'
-            : has(moods, '차분')
-              ? '문라이트'
-              : has(moods, '신남')
-                ? '파티 팝'
-                : has(moods, '나른')
-                  ? '선데이'
-                  : cond.includes('비')
-                    ? '레이니'
-                    : cond.includes('눈')
-                      ? '스노우'
-                      : hot
-                        ? '썸머'
-                        : cold
-                          ? '윈터'
-                          : '하우스';
   const alcoholic = alcoholMl > 0;
-  const noun = alcoholic
-    ? flavor.fizzy >= 3
-      ? '하이볼'
-      : flavor.sour >= 3
-        ? '사워'
-        : '칵테일'
-    : flavor.fizzy >= 3
-      ? flavor.sour >= 2
-        ? '에이드'
-        : '스파클러'
-      : flavor.sweet >= 3
-        ? '펀치'
-        : '쿨러';
-  const name = `${adj} ${mainWord} ${noun}`.replace(/\s+/g, ' ').trim();
+  const name = recipeName({
+    moods,
+    situation,
+    cond,
+    hot,
+    cold,
+    alcoholic,
+    flavor,
+    hasDairy: main?.s.info.category === 'dairy',
+    // 많이 들어간 재료부터 (칵테일이면 술 먼저 — '진 하이볼'처럼)
+    ingredientNames: [...parts]
+      .sort((a, b) => (alcoholic ? Number(b.s.info.abv > 0) - Number(a.s.info.abv > 0) : 0) || b.ml - a.ml)
+      .map((p) => p.s.info.name),
+    seed: seed ^ 0x9e3779b9,
+  });
 
   const names = parts.map((p) => p.s.info.name);
   const last = names[names.length - 1] ?? '';
