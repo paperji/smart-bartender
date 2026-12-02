@@ -3,7 +3,7 @@
 <marker id="ae8590c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker>
 </defs>
 <rect x="0" y="0" width="1000" height="1395" fill="#fff"/>
-<text x="500" y="50" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">나사 단자 · 푸시인 단자 — 4 · 5 · 9단계에서 씀</text>
+<text x="500" y="50" font-size="34" font-weight="bold" fill="#1f2933" text-anchor="middle">나사 단자 · 푸시인 단자 — 4 · 5 · 8 · 9단계에서 씀</text>
 <rect x="20" y="75" width="960" height="910" rx="16" fill="#fff" stroke="#cbd2d9" stroke-width="3"/>
 <text x="44" y="120" font-size="28" font-weight="bold" fill="#1f2933">ㄱ. 나사 단자 (J1 · 릴레이 출력) — 잘라 본 모습</text>
 <rect x="40" y="140" width="450" height="290" rx="12" fill="#f8fafc" stroke="#d9e2ec" stroke-width="2"/>
@@ -38,6 +38,7 @@
 <rect x="664" y="376" width="66" height="10" rx="3" fill="#c87533" stroke="#7a4416" stroke-width="1.5"/>
 <line x1="664" y1="351" x2="730" y2="351" stroke="#e8590c" stroke-width="3" stroke-linecap="round" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
 <text x="697" y="339" font-size="24" font-weight="bold" fill="#e8590c" text-anchor="middle">6~7mm</text>
+<text x="572" y="222" font-size="21" font-weight="bold" fill="#e8590c">(버튼 SW2·8단계는 5~6mm · 블록 옆 구멍)</text>
 <line x1="738" y1="381" x2="776" y2="381" stroke="#e8590c" stroke-width="5" stroke-linecap="round" marker-end="url(#ae8590c)"/>
 <circle cx="72" cy="479" r="20" fill="#e8590c"/>
 <text x="72" y="488.36" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">3</text>

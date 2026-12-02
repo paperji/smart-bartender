@@ -11,13 +11,14 @@
 <text x="215" y="322" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">버튼 SW2</text>
 <rect x="185" y="446" width="16" height="50" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
 <rect x="229" y="446" width="16" height="50" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<circle cx="193" cy="462" r="7" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<line x1="188" y1="462" x2="198" y2="462" stroke="#334155" stroke-width="2"/>
+<line x1="193" y1="457" x2="193" y2="467" stroke="#334155" stroke-width="2"/>
+<circle cx="237" cy="462" r="7" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<line x1="232" y1="462" x2="242" y2="462" stroke="#334155" stroke-width="2"/>
+<line x1="237" y1="457" x2="237" y2="467" stroke="#334155" stroke-width="2"/>
 <text x="176" y="490" font-size="28" fill="#222" text-anchor="end" font-weight="bold">1</text>
 <text x="254" y="490" font-size="28" fill="#222" font-weight="bold">2</text>
-<rect x="128" y="640" width="90" height="44" fill="#e8f1fb" stroke="#334155" stroke-width="3" rx="8"/>
-<rect x="140" y="643" width="26" height="12.3" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="3"/>
-<circle cx="153" cy="667.3" r="6.5" fill="#334155"/>
-<rect x="180" y="643" width="26" height="12.3" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="3"/>
-<circle cx="193" cy="667.3" r="6.5" fill="#334155"/>
 <rect x="445" y="378" width="90" height="44" fill="#e8f1fb" stroke="#334155" stroke-width="3" rx="8"/>
 <rect x="457" y="381" width="26" height="12.3" fill="#e8590c" stroke="#9a3412" stroke-width="3" rx="3"/>
 <circle cx="470" cy="405.3" r="6.5" fill="#334155"/>
@@ -57,8 +58,8 @@
 <text x="630" y="636" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">I/O</text>
 <text x="690" y="636" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
 <text x="625" y="698" font-size="24" fill="#fde68a" text-anchor="middle" font-weight="bold">부저 (선택)</text>
-<polyline points="153,667.3 60,667.3 60,255 850,255" fill="none" stroke="#8a6d00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="153,667.3 60,667.3 60,255 850,255" fill="none" stroke="#e0a800" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193,496 193,610 60,610 60,255 850,255" fill="none" stroke="#8a6d00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193,496 193,610 60,610 60,255 850,255" fill="none" stroke="#e0a800" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="710,405.3 710,290 850,290" fill="none" stroke="#8a6d00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="710,405.3 710,290 850,290" fill="none" stroke="#e0a800" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="765,475.3 850,475.3" fill="none" stroke="#8a6d00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
@@ -66,7 +67,6 @@
 <polyline points="765,535.3 850,535.3" fill="none" stroke="#8a6d00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="765,535.3 850,535.3" fill="none" stroke="#e0a800" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="510,543.5 510,760 850,760" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="193,496 193,667.3" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="237,496 237,543.5 320,543.5" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="174" y="560.7" width="38" height="31.2" fill="#fff3bf" stroke="#8a6d00" stroke-width="3" rx="4"/>
 <text x="193" y="586.6" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">㉝</text>
@@ -84,8 +84,6 @@
 <polyline points="570,588 570,543.5" fill="none" stroke="#7e22ce" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="630,588 630,475.3 725,475.3" fill="none" stroke="#7e22ce" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="690,588 690,535.3 725,535.3" fill="none" stroke="#7e22ce" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="153" cy="667.3" r="7" fill="#334155"/>
-<circle cx="193" cy="667.3" r="7" fill="#334155"/>
 <circle cx="470" cy="405.3" r="7" fill="#334155"/>
 <circle cx="510" cy="405.3" r="7" fill="#334155"/>
 <circle cx="670" cy="405.3" r="7" fill="#334155"/>
@@ -103,7 +101,6 @@
 <text x="490" y="364" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">ⓐ</text>
 <text x="690" y="364" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">ⓑ</text>
 <text x="585" y="380" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">R1 220Ω</text>
-<text x="173" y="722" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">ⓔ</text>
 <text x="812" y="442" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">ⓓ</text>
 <text x="820" y="590" font-size="30" fill="#222" text-anchor="middle" font-weight="bold">ⓒ</text>
 <text x="355" y="415" font-size="28" fill="#222" text-anchor="end" font-weight="bold">LED</text>
@@ -114,7 +111,9 @@
 <text x="290" y="612" font-size="24" fill="#222" font-weight="bold">GND 모음 PCT-415</text>
 <text x="290" y="644" font-size="24" fill="#475569">LED 바로 아래</text>
 <text x="705" y="590" font-size="24" fill="#d62828" font-weight="bold">⚠ 3V3</text>
-<text x="60" y="780" font-size="24" fill="#222" font-weight="bold">CG0731 (검정)</text>
+<text x="60" y="700" font-size="24" fill="#222" font-weight="bold">버튼 1 · 2 = 나사 단자</text>
+<text x="60" y="734" font-size="22" fill="#475569">선을 옆 구멍에 넣고 나사를 조임</text>
+<text x="60" y="768" font-size="22" fill="#475569">㉞ = CG0731 검정 (투명 단자는 잘라 냄)</text>
 <text x="925" y="226" font-size="24" fill="#475569" text-anchor="middle" font-weight="bold">박스로</text>
 <line x1="852" y1="255" x2="888" y2="255" stroke="#8a6d00" stroke-width="3" stroke-linecap="round" marker-end="url(#ay)"/>
 <text x="895" y="266" font-size="30" fill="#222" font-weight="bold">㉝</text>
@@ -126,7 +125,7 @@
 <text x="895" y="546.3" font-size="30" fill="#222" font-weight="bold">㉙</text>
 <line x1="852" y1="760" x2="888" y2="760" stroke="#222" stroke-width="3" stroke-linecap="round" marker-end="url(#ak)"/>
 <text x="895" y="771" font-size="30" fill="#222" font-weight="bold">㉛</text>
-<text x="40" y="865" font-size="26" fill="#222" font-weight="bold">레버 커넥터 PCT-412 (5개)</text>
+<text x="40" y="865" font-size="26" fill="#222" font-weight="bold">레버 커넥터 PCT-412 (4개)</text>
 <text x="40" y="905" font-size="26" fill="#222" font-weight="bold">ⓐ</text>
 <text x="80" y="905" font-size="24" fill="#222">LED 긴 다리 + R1</text>
 <text x="40" y="943" font-size="26" fill="#222" font-weight="bold">ⓑ</text>
@@ -135,8 +134,7 @@
 <text x="80" y="981" font-size="24" fill="#d62828">부저 VCC + 노랑 ㉙ (3V3)</text>
 <text x="40" y="1019" font-size="26" fill="#222" font-weight="bold">ⓓ</text>
 <text x="80" y="1019" font-size="24" fill="#222">부저 I/O + 노랑 ㉚</text>
-<text x="40" y="1057" font-size="26" fill="#222" font-weight="bold">ⓔ</text>
-<text x="80" y="1057" font-size="24" fill="#222">CG0731(단자 1) + 노랑 ㉝</text>
+<text x="40" y="1057" font-size="24" fill="#222">버튼 1 ← 노랑 ㉝ 바로 (커넥터 없음)</text>
 <text x="40" y="1101" font-size="24" fill="#222" font-weight="bold">GND 모음: ㉛ ㉞ ㊱ ㉜ + 1칸 비움</text>
 <text x="520" y="865" font-size="26" fill="#222" font-weight="bold">박스로 — 9단계에서 꽂음</text>
 <text x="520" y="905" font-size="26" fill="#222" font-weight="bold">㉝</text>

@@ -442,6 +442,9 @@ def fig_front(var):
     for (x, y), n in ((t1, '1'), (t2, '2')):
         s.rect(x - 3, y, 6, 16, fill='#c0a060', stroke=INK, sw=0.8)
         s.text(x + (-7 if n == '1' else 7), y + 12, n, 11, anchor='end' if n == '1' else 'start', bold=True)
+        # 나사 단자 (HX16-B1): 위 나사 머리
+        s.circle(x, y + 4, 3, fill='#f1f5f9', stroke=INK, sw=0.8)
+        s.line(x - 2, y + 4, x + 2, y + 4, INK, 0.8)
     s.circle(lxc, lyc, 10, fill='#ffb3b3', stroke=DRED, sw=1.4)
     s.text(lxc, lyc - 18, 'LED', 12, anchor='middle', bold=True)
     ln, lp = (lxc - 4, lyc + 10), (lxc + 4, lyc + 10)   # 짧은 다리(−) 왼쪽, 긴 다리(+) 오른쪽
@@ -469,7 +472,7 @@ def fig_front(var):
         s.wire([ln, (ln[0] - 6, ln[1] + 30), (J[0] + 4, J[1] - 8)], 'black', 2.2)
         s.wire([J, (J[0], 372), (exit_x, 372)], 'black', 3.2, marker='arrK')
         s.circle(J[0], J[1], 7, fill=ORANGE, stroke='#b35c00', sw=1.2)
-        for x, y in ((pins['GND'][0], pins['GND'][1] + 8), (t2[0], t2[1] + 16), ln):
+        for x, y in ((pins['GND'][0], pins['GND'][1] + 8), ln):
             s.circle(x, y, 4, fill=ORANGE, stroke='#b35c00', sw=1)
         s.text(560, 340, '㉜ (약 20cm, 끝에 듀폰 F)', 11, bold=True)
         s.text(196, 330, '㉞', 12, bold=True)
@@ -480,7 +483,7 @@ def fig_front(var):
         s.wire([r1_end, (300, r1_end[1]), (300, rows['㉟']), (exit_x, rows['㉟'])], 'yellow', 3, marker='arrY')
         s.wire([(pins['VCC'][0], pins['VCC'][1] + 8), (pins['VCC'][0], rows['㉙']), (exit_x, rows['㉙'])], 'yellow', 3, marker='arrY')
         s.wire([(pins['I/O'][0], pins['I/O'][1] + 8), (pins['I/O'][0], rows['㉚']), (exit_x, rows['㉚'])], 'yellow', 3, marker='arrY')
-        for x, y in ((t1[0], t1[1] + 16), r1_end, (pins['VCC'][0], pins['VCC'][1] + 8), (pins['I/O'][0], pins['I/O'][1] + 8)):
+        for x, y in (r1_end, (pins['VCC'][0], pins['VCC'][1] + 8), (pins['I/O'][0], pins['I/O'][1] + 8)):
             s.circle(x, y, 4, fill=ORANGE, stroke='#b35c00', sw=1)
         s.text(330, 240, '주황 점 = 납땜 + 수축튜브', 11, color=SUB)
         s.text(330, 256, '부저 핀 쪽은 노랑 끝에 듀폰 F를 납땜해 꽂음', 11, color=SUB)
@@ -505,16 +508,12 @@ def fig_front(var):
         s.line(ln[0], ln[1], ln[0], hy, '#9aa5b1', 2)
         s.text(ln[0] - 4, hy - 6, '㊱', 11, anchor='end', bold=True)
         s.text(hx + 60, 340, 'GND 모음 PCT-415 — LED 바로 아래', 11, anchor='middle', bold=True)
-        # 버튼: CG0731 (약 10cm로 자름)
-        for (x, y) in (t1, t2):
-            s.rect(x - 5, y + 8, 10, 12, fill='#495057', stroke=INK, sw=0.8, rx=2)
-        small(96, 300, 'ⓔ')
-        s.wire([(t1[0], t1[1] + 20), (t1[0], 310), (136, 310)], 'black', 2.2)
+        # 버튼 = 나사 단자: 노랑 ㉝(45cm)은 단자 1에 바로(커넥터 없음), ㉞ = CG0731(투명 단자 잘라 냄)
+        s.wire([(t1[0], t1[1] + 16), (t1[0], 310), (76, 310), (76, rows['㉝']), (exit_x, rows['㉝'])], 'yellow', 3, marker='arrY')
         s.rect(t1[0] - 26, 290, 16, 9, fill='#fff3bf', stroke='#c9a227', sw=0.8)
         s.text(t1[0] - 30, 298, '㉝', 10, anchor='end', bold=True)
-        s.wire([(96, 310), (76, 310), (76, rows['㉝']), (exit_x, rows['㉝'])], 'yellow', 3, marker='arrY')
-        s.wire([(t2[0], t2[1] + 20), (t2[0], 302), (216, 302), (216, hy + 26)], 'black', 2.2)
-        s.text(222, 320, '㉞ CG0731', 11, bold=True)
+        s.wire([(t2[0], t2[1] + 16), (t2[0], 302), (216, 302), (216, hy + 26)], 'black', 2.2)
+        s.text(222, 320, '㉞ CG0731 (투명 단자 잘라 냄)', 11, bold=True)
         # 부저: VCC → ⓒ, I/O → ⓓ (듀폰 F/F), GND → 허브
         small(640, 202, 'ⓒ', below=False)
         small(640, 230, 'ⓓ')
@@ -541,10 +540,11 @@ def fig_front(var):
                '박스 쪽 끝은 STEP10 절차 4에서 앞 벽 Ø10 구멍으로']
     s.note_box(800, 90, 320, 260, '→ 전장 박스로 (STEP10)', summary, size=11)
     if var == 'S':
-        foot = ['학교 실습실(2차 방문)에서 납땜 · 납땜 전에 수축튜브부터 끼우기 · 버튼 단자 1·2는 납땜 전에 고르기',
+        foot = ['학교 실습실(2차 방문)에서 납땜 · 납땜 전에 수축튜브부터 끼우기 · 버튼 단자 1·2는 나사 단자(납땜 없음 — 5~6mm 벗겨 조이고 절연테이프)',
                 '점검: ㉝–㉛은 버튼을 누를 때만 "삐", ㉙–㉛·㉟–㉛은 계속 "삐"면 단락']
     else:
-        foot = ['버튼 단자 1·2: CG0731을 약 10cm로 잘라 단자를 꽂고 절연테이프 (단자 1 쪽 선은 양 끝 ㉝ 테이프)',
+        foot = ['버튼 단자 1·2 = 나사 단자: 노랑 ㉝(45cm)은 단자 1에 바로, ㉞(CG0731 약 10cm, 투명 단자 잘라 냄)는 단자 2에',
+                '  → 피복 5~6mm 꼬아 옆 구멍에 넣고 나사 조임, 당겨 본 뒤 두 단자를 절연테이프로 감쌈',
                 'LED 다리는 뒤로 약 2cm뿐(추정) — ⓐ와 PCT-415를 LED에서 1cm 안에 붙임',
                 '점검: ㉝–㉛은 버튼을 누를 때만 "삐", ㉙–㉛·㉟–㉛은 계속 "삐"면 단락']
     s.note_box(40, 450, 1080, 140, '알아 둘 것', foot + ['F와 전장 박스 사이는 약 35mm — 부품·커넥터가 튀어나오지 않게'], size=12)
