@@ -137,7 +137,7 @@
 
 > **v3.0 참고**: 앱은 서버를 거치지 않습니다. 앱은 아래 §3.1 요청 객체를 **앱 안에서** 만들어 Gemini 프롬프트·응답 스키마(`responseJsonSchema`, JSON 모드)의 입력으로 쓰고,
 > Gemini 응답(`{recipe, explore}`)을 §3.2 모양으로 정리한 뒤 §3.3·§5.4 규칙으로 검증·보정합니다(앱 `src/lib/ai/recommend.ts`·`normalize.ts`·`explore.ts`).
-> 호출: `POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent`, 헤더 `x-goog-api-key: <사용자 키>`, 기본 모델 `gemini-3.6-flash`, 시간 한도 25초.
+> 호출: `POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent`, 헤더 `x-goog-api-key: <사용자 키>`, 기본 모델 `gemini-3.6-flash`, 시간 한도 25초. v3.2.1 부터 고른 모델이 붐빔(503 등)·시간 초과·사용량 한도(429)·모델 없음(404)·빈 응답이면 대신 모델 `gemini-2.5-flash` → `gemini-3.5-flash-lite` → `gemini-flash-lite-latest` 를 차례로 쓰고(25초 안), 고른 모델이 10초(pro 모델 18초) 안에 답이 없으면 대신 모델도 함께 불러 먼저 온 올바른 답을 씀. 키 오류(400·401·403)·결제(402)·인터넷 끊김은 바꾸지 않고 바로 오프라인 추천.
 > 키가 없거나(앱 안 `NO_API_KEY` 와 같은 뜻) Gemini 가 실패하면 §3.2 `warningCode` 와 같은 분류로 안내하고 앱 내장 규칙기반(오프라인) 추천으로 대체합니다.
 > **v3.1**: 다른 AI 회사도 같은 프롬프트·같은 `{recipe, explore}` 응답을 받아 같은 규칙으로 보정합니다(OpenAI 호환 `chat/completions` 또는 Claude `messages`, `app/src/lib/ai/aiClient.ts`). 오류 분류 코드도 같음(`classifyAiError`).
 > 아래의 `POST {AI_SERVER}/api`·서버 시간 한도·HTTP 상태 코드는 기준 구현(`backend/`, v2.1 서버)의 동작이며, 앱과 백엔드의 보정 결과는 `app/tests/parity.test.ts` 가 같음을 확인합니다.
@@ -298,3 +298,4 @@
 - v3.1.0 (2026-11-08): AI 키를 8곳(Gemini·ChatGPT·Claude·Grok·DeepSeek·Mistral·Groq·OpenRouter)으로 넓힘·화면 문구 "Gemini" → "AI"·AI 별 키 발급 안내(§4-7), 모두의 레시피(공유·실제로 많이 만든 순 TOP 5·검색·신고, §4-9), 업데이트 창 갤럭시 안내, 설정 화면에서 톱니바퀴 숨김(같은 화면 중복 이동 방지). 펌웨어·프로토콜·보정 규칙은 그대로.
 - v3.0.3 · 펌웨어 2.1.2 (2026-11-07, 실제 갤럭시 S20 Ultra(안드로이드 13) ↔ ESP32 연결 시험 뒤): 앱이 연결 단계 실패(안드로이드 GATT 133 / HCI 0x3E — 기기가 첫 연결 패킷을 놓침)면 4번까지 자동으로 다시 연결(APK·웹), 펌웨어는 블루투스 컨트롤러를 BLE 전용으로 시작(`BLE_ONLY_CONTROLLER`). 프로토콜은 그대로(`info.fw` 만 `"2.1.2"`). 앱 업데이트 추천·내려받기·설치(§4-8) 추가(APK·EXE).
 - v3.2.0 (2026-12-02, 펌웨어·명령 형식 그대로): 처음 쓰는 사람을 위한 **사용법 안내**(환영 창 → 실제 화면을 비추는 9단계, 설정 › 사용법·바텐더 `?` 로 다시 보기), 숫자 칸(용기 용량·남은 양·알코올 도수·잔 용량)을 눌러 **값을 직접 입력**(범위 밖 값은 자르지 않고 경고 + 저장·만들기를 막음, 안드로이드 뒤로 = 입력 취소). 버전 번호를 올려 APK·EXE 앱 안 업데이트와 웹 화면의 버전 표시가 새 기능을 반영하게 함.
+- v3.2.1 (2026-12-02, 펌웨어·명령 형식 그대로): 실제 사용에서 AI 추천이 "Gemini 오류(TIMEOUT)"·"(UPSTREAM) high demand" 로 오프라인 추천으로 넘어감 — 키는 정상, 기본 모델 `gemini-3.6-flash` 가 붐벼 29~71초 걸리거나 503. 고른 모델이 붐빔·시간 초과·사용량 한도·모델 없음·빈 응답이면 **대신 모델**로 자동 전환하고, 10초(pro 18초) 안에 답이 없으면 대신 모델도 함께 불러 먼저 온 올바른 답을 씀(§4-7, 전체 25초 그대로). 붐빈 모델은 5분 동안 기억해 처음부터 함께 부름(함께 부른 요청에서 진 것만으로는 늘리지 않음). 대신 모델을 쓰면 쓴 모델과 이유(붐빔·늦음·한도·모델 이름 확인)를 레시피 위에 안내. 공유 서버(Supabase 무료)가 1주일 쉬어 TOP 5 가 "연결하지 못했어요" 로 나오던 것은 서버를 다시 켜서 해결, 앱 문구에 "서버가 쉬는 중일 수 있음" 안내 추가.

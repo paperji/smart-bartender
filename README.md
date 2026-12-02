@@ -62,8 +62,8 @@
 |---|---|---|
 | 웹앱 | 위 웹 주소를 **Chrome·Edge** 로 열기 | Web Bluetooth — 연결할 때마다 브라우저 기기 선택 창. **아이폰(사파리)은 블루투스 불가**(데모·AI 추천만) |
 | 설치형 웹앱(PWA) | 웹앱에서 **설정 → 앱 정보 → 앱 설치** (또는 Chrome 메뉴 "앱 설치"·"홈 화면에 추가") | 웹앱과 같음. 인터넷 없이도 열림(AI·날씨만 인터넷 필요) |
-| 안드로이드 APK | Releases 의 `SmartBartender-3.2.0.apk` → 휴대폰에서 열어 설치("출처를 알 수 없는 앱" 허용) | 네이티브 BLE, 앱 안 검색 목록, 마지막 기기 자동 재연결 |
-| Windows EXE | Releases 의 `SmartBartender-3.2.0-portable.exe` → 더블클릭(설치 없음). SmartScreen 경고 → "추가 정보" → "실행" | PC 블루투스(4.0 이상) 어댑터 필요, 앱 안 기기 선택 창 |
+| 안드로이드 APK | Releases 의 `SmartBartender-3.2.1.apk` → 휴대폰에서 열어 설치("출처를 알 수 없는 앱" 허용) | 네이티브 BLE, 앱 안 검색 목록, 마지막 기기 자동 재연결 |
+| Windows EXE | Releases 의 `SmartBartender-3.2.1-portable.exe` → 더블클릭(설치 없음). SmartScreen 경고 → "추가 정보" → "실행" | PC 블루투스(4.0 이상) 어댑터 필요, 앱 안 기기 선택 창 |
 
 처음 켜면 데모 모드(가상 기기)가 켜져 있어요. 실제 기기는 **기기 탭 → 데모 모드 끄기 → 기기 검색(선택)** 으로 연결해요
 ([`app/README.md`](app/README.md) 4-2).
@@ -84,8 +84,8 @@ npm run dev            # http://localhost:5173 — 데모 기기(가상 ESP32)�
 npm test               # 자동 테스트 (실제 AI·공유 서버 호출 없음, 가짜 fetch)
 npm run typecheck      # 타입 검사
 npm run build          # 타입 검사 → vite build(dist/, PWA) → 키 검사(check-no-secrets)
-npm run build:android  # release/SmartBartender-3.2.0.apk  (Windows · JDK 21 · Android SDK — app/README.md 3-3)
-npm run build:exe      # release/SmartBartender-3.2.0-portable.exe (app/README.md 3-4)
+npm run build:android  # release/SmartBartender-3.2.1.apk  (Windows · JDK 21 · Android SDK — app/README.md 3-3)
+npm run build:exe      # release/SmartBartender-3.2.1-portable.exe (app/README.md 3-4)
 ```
 
 ---
@@ -97,7 +97,7 @@ npm run build:exe      # release/SmartBartender-3.2.0-portable.exe (app/README.m
 2. 그다음 `main` 에 `app/` 변경을 push 하거나, **Actions → "Deploy web app to GitHub Pages" → Run workflow** 를 눌러요.
    워크플로가 `npm ci` → `npm test` → `npm run build`(키 검사 포함) → 배포까지 해요. 빌드에는 API 키가 들어가지 않아요.
 3. **APK·EXE**: 팀 PC 에서 `npm run build:android`, `npm run build:exe` 로 만든 `app/release/` 의 두 파일을
-   GitHub **Releases**(예: 태그 `v3.2.0`)에 올려요. 깃에는 올리지 않아요(`.gitignore`).
+   GitHub **Releases**(예: 태그 `v3.2.1`)에 올려요. 깃에는 올리지 않아요(`.gitignore`).
    APK 서명 키(`app/android/keystore/`)는 커밋되지 않으니 **팀 드라이브에 따로 백업**하세요 — 잃어버리면 기존 앱 위에 업데이트 설치가 안 돼요.
 
 ---
@@ -106,9 +106,10 @@ npm run build:exe      # release/SmartBartender-3.2.0-portable.exe (app/README.m
 
 | 항목 | 검증된 것 | 아직 안 된 것 |
 |---|---|---|
+| 앱 v3.2.1 | **AI 추천이 오프라인으로 넘어가던 문제 해결**: 고른 Gemini 모델이 붐비거나(503)·늦거나(25초 넘음)·사용량 한도(429)에 걸리면 **대신 모델**(gemini-2.5-flash → 3.5-flash-lite → flash-lite-latest)로 자동 전환, 고른 모델이 10초(pro 모델 18초) 안에 답이 없으면 대신 모델도 함께 불러 먼저 온 올바른 답을 씀, 쓴 모델과 이유를 레시피 위에 안내. 공유 서버가 쉬는 중이면 그렇다고 안내. `npm test` **451개** 통과(Node 22), 실제 Gemini 로 앱 코드 시험 4/4 AI 레시피(2~5초) | 3.2.1 실기 시험(앱 안 업데이트로 받기) |
 | 앱 v3.2.0 | **사용법 안내**(처음 쓰는 사람용 9단계)·숫자 칸을 눌러 **직접 입력** 추가. `npm test` **421개** 통과(Node 22), APK·EXE 빌드(서명 키 같음·EXE 실행 시험·키 검사 통과) | 3.2.0 실기 시험(앱 안 업데이트로 받기·실제 기기 제조) |
 | 앱 v3.1.0 | **v3.1 실기 시험**: 모두의 레시피 공유(EXE) → 다른 기기에서 그 레시피로 실제 제조(APK·휴대폰 크롬·PC 크롬) → 만든 수 1·2·3·TOP 1, 여러 AI 키(가짜 키 거절·Gemini 실제 호출), 설정 톱니바퀴 문제 해결 (`docs/프로젝트_정리.md` 10장). `npm test` **383개** 통과(Windows 기준 — Linux CI 에서는 PowerShell 빌드 스크립트 시험 1개를 건너뜀)(가짜 AI·가짜 공유 서버·가짜 BLE, 앱↔백엔드 보정 규칙 비교 포함), `npm run typecheck` 0 오류, 웹·PWA 빌드와 키 검사 통과, APK(약 6MB)·EXE(약 108MB, 창 없이 실행 점검 통과) 빌드, **Windows 앱·휴대폰 APK ↔ 실제 ESP32** 연결·제조·비상 정지·재부팅 뒤 자동 재연결(2026-11-07, 갤럭시 S20 Ultra(안드로이드 13)), **v3.0.3 실기 시험**: 앱 안 업데이트 3.0.2 → 3.0.3(APK·EXE)·웹 자동 업데이트(PC·휴대폰 크롬), 페어링 PC 크롬 5/5·휴대폰 크롬 6/6·APK 8/8(모두 첫 시도)·EXE 5/5 (`docs/프로젝트_정리.md` 9.1) | 휴대폰 첫 연결이 가끔 실패할 수 있음(앱이 4번까지 자동으로 다시 시도 — v3.0.3 시험에서는 0번) |
-| 펌웨어 v2.1.2 | PC 단위 테스트 **213/213**(펌프 4개 180 + 8개 11 + BLE 송신 링버퍼·연결 감지 22), 컴파일 경고 0, **실제 보드(ESP32-D0WD-V3)에 업로드**, PC 블루투스 자동 시험 **32/32**(`firmware/test/ble_e2e.py`) | 릴레이·펌프를 단 실물 구동, 캘리브레이션 실측 |
+| 펌웨어 v2.1.2 | PC 단위 테스트 **213/213**(펌프 4개 180 + 8개 11 + BLE 송신 링버퍼·연결 감지 22), 컴파일 경고 0, **실제 보드(ESP32-D0WD-V3)에 업로드**, PC 블루투스 자동 시험 **32/32**(`firmware/test/ble_e2e.py`) | — (**실물 완성**·펌프 4개 캘리브레이션 완료 2026-12-02: 1번 2.5·2번 5·3번 2.5·4번 5.8 mL/s, 식용색소 물) |
 | 백엔드(기준 구현) v2.1 | 로컬 테스트 **68/68**(가짜 Gemini 응답, 2026-11-07 다시 실행) | 배포하지 않음(앱이 쓰지 않음) |
 | 회로·BOM·가이드 | BOM 검증 **78/0**·엑셀 수식 오류 0(2026-11-07 다시 실행), 문서 간 교차 검증, 연결 36개 일치 | 실물 조립, 릴레이 3.3V 동작(A안/B안) 확인 |
 

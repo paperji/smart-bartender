@@ -15,7 +15,17 @@ import { buildResponseSchema, buildUserPrompt, DEFAULT_GEMINI_MODEL, jsonShapeHi
 import { guessProvider, providerLabel, providerOf, withJosa, type AiProvider, type AiProviderId } from './providers';
 import type { RecipeRequest } from '../types';
 
-export type AiRaw = { recipe: unknown | null; explore: unknown };
+/**
+ * 고른 Gemini 모델 대신 다른 모델이 답한 이유 (v3.2.1, 안내 문구용)
+ *  BUSY: 503 등 서버 붐빔 · RATE_LIMIT: 429 사용량 한도 · MODEL: 404 모델 없음(이름 확인 필요) · FAILED: 빈 응답·해석 실패
+ *  SLOW: 고른 모델이 기다리는 시간 안에 답하지 않음(시간 초과 포함) · RECENT: 조금 전 붐벼서 처음부터 함께 불렀더니 대신 모델이 먼저 답함
+ */
+export type GeminiSwitchReason = 'BUSY' | 'RATE_LIMIT' | 'MODEL' | 'FAILED' | 'SLOW' | 'RECENT';
+/**
+ * model: 실제로 답한 Gemini 모델 (v3.2.1, 다른 회사는 비움)
+ * switchReason: 고른 모델 대신 다른 모델이 답했을 때 그 이유
+ */
+export type AiRaw = { recipe: unknown | null; explore: unknown; model?: string; switchReason?: GeminiSwitchReason };
 
 /** 응답 토큰 상한 (생각 토큰을 함께 세는 회사가 있어 넉넉히) */
 export const MAX_OUTPUT_TOKENS = 4096;
@@ -33,7 +43,13 @@ function geminiMajor(model: string): number | null {
  * temperature 는 Gemini 2.x 이하에만 보냄 (3 이상은 공식 문서 권장대로 보내지 않음 — 백엔드와 같음).
  * 실패하면 AiError(code = classifyGeminiError 결과)
  */
-export async function callGemini(apiKey: string, req: RecipeRequest, model = DEFAULT_GEMINI_MODEL, timeoutMs = AI_TIMEOUT_MS): Promise<AiRaw> {
+export async function callGemini(
+  apiKey: string,
+  req: RecipeRequest,
+  model = DEFAULT_GEMINI_MODEL,
+  timeoutMs = AI_TIMEOUT_MS,
+  signal?: AbortSignal,
+): Promise<AiRaw> {
   const m0 = model || DEFAULT_GEMINI_MODEL;
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m0)}:generateContent`;
   const major = geminiMajor(m0);
@@ -57,7 +73,12 @@ export async function callGemini(apiKey: string, req: RecipeRequest, model = DEF
   try {
     ({ status, body } = await fetchJson(
       url,
-      { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(payload) },
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify(payload),
+        ...(signal ? { signal } : {}),
+      },
       timeoutMs,
     ));
   } catch (e: any) {
@@ -82,6 +103,177 @@ export async function callGemini(apiKey: string, req: RecipeRequest, model = DEF
   const split = splitGeminiJson(extractJson(text));
   if (req.mode === 'normal' && !split.recipe) throw new AiError('Gemini 응답에 레시피가 없어요');
   return split;
+}
+
+// ───────────────────────── Gemini 붐빌 때 다른 모델로 (v3.2.1) ─────────────────────────
+
+/**
+ * 고른 Gemini 모델이 붐빌 때(503 high demand·429·시간 초과·빈 응답 등) 대신 부를 모델 — 빠른 순.
+ * 2026-12-02 실측(앱 요청 그대로): 고른 gemini-3.6-flash 는 29~71초 또는 503, 2.5-flash 3초, 3.5-flash-lite 2.5~5초,
+ * flash-lite-latest 8초. 키로 쓸 수 없는 모델(404)이면 그냥 다음 모델로 넘어감
+ */
+export const GEMINI_FALLBACK_MODELS: readonly string[] = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest'];
+/** 고른 모델이 이 시간 안에 답하지 않으면 다른 모델도 함께 부름 (고른 모델은 계속 기다리고, 먼저 온 답을 씀) */
+export const GEMINI_HEDGE_MS = 10000;
+/** pro 모델(원래 느림 — 일부러 고른 것)은 더 기다림. 그래도 전체 25초 안에 대신 모델(약 3초)이 답할 시간은 남김 */
+export const GEMINI_HEDGE_SLOW_MS = 18000;
+/** 고른 모델을 혼자 기다리는 기본 시간 — pro 모델은 GEMINI_HEDGE_SLOW_MS */
+export function geminiHedgeMsFor(model: string): number {
+  return /(^|-)pro(-|$)/i.test(model) ? GEMINI_HEDGE_SLOW_MS : GEMINI_HEDGE_MS;
+}
+/** 다른 모델이 남은 시간이 이보다 짧으면 새로 부르지 않음 (보내 봐야 시간 안에 못 옴) */
+const MIN_ATTEMPT_MS = 1500;
+/**
+ * 고른 모델이 붐볐던 뒤 이 시간 동안은 기다리지 않고 바로 대신 모델도 함께 부름 ("다른 추천"을 누를 때마다 10초씩 기다리지 않게).
+ * 붐빔으로 기억하는 때: 고른 모델이 503·429·시간 초과로 실패, 또는 기다리는 시간을 다 채운 뒤 대신 모델에 짐.
+ * 처음부터 함께 부른 요청에서 대신 모델이 먼저 답한 것은 붐빔의 증거가 아니므로 기억을 늘리지 않음(5분 뒤 다시 고른 모델부터)
+ */
+export const GEMINI_BUSY_MEMORY_MS = 5 * 60_000;
+/** 모델 → 이 시각(ms)까지 붐빔으로 봄 (앱을 끄면 잊음) */
+const busyUntil = new Map<string, number>();
+/** 붐빔 기억 지우기 (테스트용) */
+export function resetGeminiBusy(): void {
+  busyUntil.clear();
+}
+/** 이 모델이 최근에 붐볐는지 */
+export function geminiRecentlyBusy(model: string, now = Date.now()): boolean {
+  return (busyUntil.get(model) ?? 0) > now;
+}
+
+/**
+ * 모델을 바꿔 다시 부를 만한 실패인지 — 키(AUTH)·크레딧(BILLING)·인터넷(NETWORK)·요청 형식(BAD_REQUEST) 문제는
+ * 모델을 바꿔도 같으므로 바로 실패. code 가 없는 AiError(빈 응답·JSON 해석 실패·레시피 없음)는 다른 모델로
+ */
+export function geminiRetryable(e: unknown): boolean {
+  if (!(e instanceof AiError)) return true;
+  return e.code === undefined || e.code === 'UPSTREAM' || e.code === 'RATE_LIMIT' || e.code === 'MODEL' || e.code === 'TIMEOUT';
+}
+
+export interface GeminiFallbackOptions {
+  /** 대신 부를 모델 (기본 GEMINI_FALLBACK_MODELS, 고른 모델과 같은 것은 뺌). [] 이면 고른 모델만 */
+  fallbacks?: readonly string[];
+  /** 고른 모델을 혼자 기다리는 시간 (기본 geminiHedgeMsFor(모델), 고른 모델이 최근 붐볐으면 0) */
+  hedgeMs?: number;
+}
+
+/** 고른 모델의 실패 → 대신 모델을 쓴 이유 */
+function switchReasonOf(e: AiError): GeminiSwitchReason {
+  switch (e.code) {
+    case 'RATE_LIMIT':
+      return 'RATE_LIMIT';
+    case 'MODEL':
+      return 'MODEL';
+    case 'TIMEOUT':
+      return 'SLOW';
+    case undefined:
+      return 'FAILED';
+    default:
+      return 'BUSY';
+  }
+}
+/** 붐빔으로 기억할 실패 (서버 붐빔·사용량 한도·시간 초과). 모델 없음(404)·빈 응답은 붐빔이 아님 */
+const busyCode = (e: AiError) => e.code === 'UPSTREAM' || e.code === 'RATE_LIMIT' || e.code === 'TIMEOUT';
+
+/**
+ * Gemini 레시피 요청 — 고른 모델이 붐비면 다른 모델로 (v3.2.1, 2026-12-02 '오프라인 추천만 나옴' 문제)
+ *  1. 고른 모델을 먼저 부름
+ *  2. 고른 모델이 바꿔 볼 만한 오류(geminiRetryable)로 실패하면 바로, 또는 hedgeMs 안에 답이 없으면 대신 모델을 하나씩 부름
+ *     (고른 모델은 끊지 않고 계속 기다림 — 둘 중 먼저 온 올바른 답을 쓰고 나머지 요청은 끊음)
+ *  3. 대신 모델이 실패하면 다음 대신 모델로. 키·크레딧·인터넷 문제(바꿔 봐야 같음)는 고른 모델에서 나면 바로 실패
+ *  4. 전체 시간(timeoutMs)이 지나면 모두 끊고 TIMEOUT. 모두 실패하면 고른 모델의 오류(없으면 마지막 오류)
+ *  5. 고른 모델이 503·429·시간 초과로 실패했거나, 기다리는 시간을 다 채운 뒤 대신 모델에 졌으면 GEMINI_BUSY_MEMORY_MS 동안
+ *     '붐빔'으로 기억 → 그동안은 기다리지 않고 처음부터 대신 모델도 함께 부름(고른 모델도 함께 — 먼저 답하면 기억을 지움).
+ *     함께 부른 요청에서 대신 모델이 먼저 답한 것만으로는 기억을 늘리지 않음(5분 뒤에는 다시 고른 모델을 기다려 봄)
+ * 돌려준 AiRaw.model = 실제로 답한 모델, switchReason = 고른 모델 대신 다른 모델이 답했을 때 그 이유
+ */
+export function callGeminiWithFallback(
+  apiKey: string,
+  req: RecipeRequest,
+  model = DEFAULT_GEMINI_MODEL,
+  timeoutMs = AI_TIMEOUT_MS,
+  opts: GeminiFallbackOptions = {},
+): Promise<AiRaw> {
+  const primary = (model || DEFAULT_GEMINI_MODEL).trim() || DEFAULT_GEMINI_MODEL;
+  const queue = [...new Set((opts.fallbacks ?? GEMINI_FALLBACK_MODELS).map((m) => String(m || '').trim()))].filter((m) => m && m !== primary);
+  const normalHedgeMs = Math.max(0, opts.hedgeMs ?? geminiHedgeMsFor(primary));
+  const recent = opts.hedgeMs === undefined && geminiRecentlyBusy(primary);
+  const hedgeMs = recent ? 0 : normalHedgeMs;
+  const t0 = Date.now();
+  const deadline = t0 + timeoutMs;
+  const markBusy = () => busyUntil.set(primary, Date.now() + GEMINI_BUSY_MEMORY_MS);
+  return new Promise<AiRaw>((resolve, reject) => {
+    const ctrls: AbortController[] = [];
+    let done = false;
+    let running = 0;
+    let primaryErr: AiError | null = null;
+    let lastErr: AiError | null = null;
+    let hedgeTimer: ReturnType<typeof setTimeout> | undefined;
+    const settle = (fn: () => void) => {
+      if (done) return;
+      done = true;
+      clearTimeout(hedgeTimer);
+      clearTimeout(deadlineTimer);
+      for (const c of ctrls) c.abort();
+      fn();
+    };
+    const failAll = () => settle(() => reject(primaryErr ?? lastErr ?? new AiError(`Gemini 오류(UPSTREAM): ${AI_ERROR_TEXT.UPSTREAM}`, 'UPSTREAM')));
+    const start = (m: string, isPrimary: boolean) => {
+      const left = deadline - Date.now();
+      const ctrl = new AbortController();
+      ctrls.push(ctrl);
+      running++;
+      callGemini(apiKey, req, m, Math.max(1, left), ctrl.signal).then(
+        (raw) => {
+          if (done) return;
+          if (isPrimary) {
+            // 고른 모델이 답함 → 붐빔 기억을 지움
+            busyUntil.delete(primary);
+            return settle(() => resolve({ ...raw, model: m }));
+          }
+          // 대신 모델이 답함. 고른 모델이 실패했으면 그 이유, 아직 기다리는 중이면 늦음(SLOW) 또는 조금 전 붐빔(RECENT)
+          let switchReason: GeminiSwitchReason;
+          if (primaryErr) switchReason = switchReasonOf(primaryErr);
+          else if (Date.now() - t0 >= normalHedgeMs) {
+            // 기다리는 시간을 다 채우고도 답이 없었음 → 붐빔으로 기억 (처음부터 함께 부른 경우는 늘리지 않음)
+            markBusy();
+            switchReason = 'SLOW';
+          } else switchReason = recent ? 'RECENT' : 'SLOW';
+          settle(() => resolve({ ...raw, model: m, switchReason }));
+        },
+        (e: unknown) => {
+          running--;
+          if (done) return;
+          const err = e instanceof AiError ? e : new AiError(String((e as { message?: unknown })?.message ?? e));
+          if (isPrimary) {
+            primaryErr = err;
+            clearTimeout(hedgeTimer);
+            if (busyCode(err)) markBusy();
+            // 키·크레딧·인터넷 문제는 다른 모델로 바꿔도 같음 → 바로 실패
+            if (!geminiRetryable(err)) return settle(() => reject(err));
+            // 대신 모델이 아직 하나도 안 떴으면 지금 띄움 (떠 있으면 그 결과를 기다림)
+            if (running === 0) next();
+            return;
+          }
+          lastErr = err;
+          next();
+        },
+      );
+    };
+    /** 다음 대신 모델을 띄움 — 남은 모델·시간이 없고 기다리는 요청도 없으면 실패 */
+    const next = () => {
+      if (done) return;
+      const m = deadline - Date.now() >= MIN_ATTEMPT_MS ? queue.shift() : undefined;
+      if (m) return start(m, false);
+      if (running === 0) failAll();
+    };
+    const deadlineTimer = setTimeout(() => {
+      // 고른 모델이 시간 안에 답하지 못했음 → 다음 요청은 처음부터 대신 모델도 함께
+      if (!done && !primaryErr) markBusy();
+      settle(() => reject(new AiError(`Gemini 오류(TIMEOUT): ${AI_ERROR_TEXT.TIMEOUT}`, 'TIMEOUT')));
+    }, timeoutMs);
+    start(primary, true);
+    if (queue.length) hedgeTimer = setTimeout(next, hedgeMs);
+  });
 }
 
 // ───────────────────────── 오류 분류 (Gemini 밖) ─────────────────────────
@@ -256,7 +448,8 @@ export async function callAi(providerId: AiProviderId, apiKey: string, req: Reci
   const key = (apiKey ?? '').trim();
   const owner = keyOwnerProblem(p.id, key);
   if (owner) throw new AiError(`${label} 오류(AUTH): ${AI_ERROR_TEXT.AUTH} — ${owner}`, 'AUTH');
-  if (p.kind === 'gemini') return callGemini(key, req, model || p.defaultModel, timeoutMs);
+  // Gemini: 고른 모델이 붐비면(503·429·시간 초과 등) 다른 Gemini 모델로 (v3.2.1)
+  if (p.kind === 'gemini') return callGeminiWithFallback(key, req, model || p.defaultModel, timeoutMs);
   const m0 = (model || p.defaultModel).trim();
   if (hasInvalidKeyChars(key)) {
     throw new AiError(`${label} 오류(AUTH): ${AI_ERROR_TEXT.AUTH} — 키에 쓸 수 없는 문자(보이지 않는 문자·한글 등)가 있어요`, 'AUTH');

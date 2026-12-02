@@ -18,8 +18,18 @@ export class AiError extends Error {
   }
 }
 
+/**
+ * fetch + 시간 제한 + JSON 해석. init.signal(밖에서 넘긴 취소 신호)이 있으면 그것으로도 요청을 끊음
+ * (v3.2.1 — Gemini 모델을 여러 개 함께 부를 때 먼저 답한 쪽이 나머지를 끊으려고)
+ */
 export async function fetchJson(url: string, init: RequestInit, timeoutMs: number): Promise<{ status: number; body: any }> {
   const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const outer = init.signal ?? null;
+  const onOuterAbort = () => ctrl?.abort();
+  if (outer) {
+    if (outer.aborted) ctrl?.abort();
+    else outer.addEventListener('abort', onOuterAbort, { once: true });
+  }
   let timer: ReturnType<typeof setTimeout> | null = null;
   const timeout = new Promise<never>((_, reject) => {
     timer = setTimeout(() => {
@@ -43,6 +53,7 @@ export async function fetchJson(url: string, init: RequestInit, timeoutMs: numbe
     throw new AiError(`네트워크 오류: ${e?.message ?? e}`);
   } finally {
     if (timer) clearTimeout(timer);
+    outer?.removeEventListener('abort', onOuterAbort);
   }
 }
 

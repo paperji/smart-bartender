@@ -30,7 +30,7 @@ import type {
   UserInput,
 } from '../types';
 import { AiError, AI_TIMEOUT_MS, NO_KEY_TEXT } from './aiCommon';
-import { callAi } from './aiClient';
+import { callAi, type GeminiSwitchReason } from './aiClient';
 import { exploreToRawRecipe, filterNoMixerExplore, nameKey, parseExplore } from './explore';
 import { clampCup, cleanText, noMixerMessage, normalizeRecipe, RecipeError, STRENGTH_ABV, STRENGTH_KO } from './normalize';
 import { offlineRecipe } from './offline';
@@ -222,6 +222,27 @@ export function targetHint(input: UserInput, target: ExploreItem): UserInput {
   return { ...input, preference: (pref ? `${pref} / ${hint}` : hint).slice(0, 300) };
 }
 
+/**
+ * 고른 AI 모델 대신 다른 모델이 답했을 때 안내 (v3.2.1 — Gemini 가 붐빌 때). 이유마다 문구를 다르게:
+ * 모델 이름이 틀렸거나 없어진 경우(MODEL)는 붐빔이 아니므로 설정에서 이름을 확인하라고 알려 줌
+ */
+export function busyModelNotice(chosen: string, used: string, reason: GeminiSwitchReason = 'BUSY'): string {
+  switch (reason) {
+    case 'MODEL':
+      return `고른 모델(${chosen})을 이 키로 찾을 수 없어서 ${used} 로 만들었어요. 설정에서 모델 이름을 확인해 주세요.`;
+    case 'RATE_LIMIT':
+      return `고른 모델(${chosen})의 사용량 한도에 걸려서 ${used} 로 만들었어요.`;
+    case 'SLOW':
+      return `고른 모델(${chosen})의 답이 늦어서 ${used} 로 만들었어요.`;
+    case 'RECENT':
+      return `고른 모델(${chosen})이 조금 전까지 붐벼서, 먼저 답한 ${used} 로 만들었어요.`;
+    case 'FAILED':
+      return `고른 모델(${chosen})이 레시피를 주지 않아서 ${used} 로 만들었어요.`;
+    default:
+      return `고른 모델(${chosen})이 붐벼서 ${used} 로 만들었어요.`;
+  }
+}
+
 export async function generateRecipe(opts: GenerateOptions): Promise<RecipeResult> {
   const mode: RecommendMode = opts.mode ?? 'normal';
   const reqInput = opts.target ? targetHint(opts.input, opts.target) : opts.input;
@@ -313,7 +334,11 @@ export async function generateRecipe(opts: GenerateOptions): Promise<RecipeResul
       if (!opts.aiKey) throw new AiError(NO_KEY_TEXT, 'NO_KEY');
       const model = opts.aiModel || provider.defaultModel;
       const raw = await callAi(provider.id, opts.aiKey, req, model, opts.timeoutMs ?? AI_TIMEOUT_MS);
-      return { ...finish(raw, 'direct', model), provider: provider.id };
+      // Gemini 는 고른 모델이 붐비면 다른 모델이 답할 수 있음 (v3.2.1) — 실제로 답한 모델을 기록하고 알려 줌
+      const used = raw.model || model;
+      const res = finish(raw, 'direct', used);
+      if (used !== model) res.warnings = [busyModelNotice(model, used, raw.switchReason), ...res.warnings];
+      return { ...res, provider: provider.id };
     } catch (e: any) {
       if (e instanceof AiError && e.code === 'TIMEOUT') timedOut = true;
       fallbackCode = e instanceof AiError ? e.code : e instanceof RecipeError ? 'INVALID_RECIPE' : undefined;
